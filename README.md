@@ -13,6 +13,23 @@ An AI tutor, "Didi", answers doubts by voice or text.
 </p>
 <img src="docs/screenshots/home-desktop.jpg" width="640" alt="Home screen on a wide screen">
 
+<!-- Screen recording goes here: a lesson, sending an answer, the examiner's reply, asking Didi. -->
+
+## Try it
+
+Student accounts are made by a mentor (a parent or teacher), so there is no open student sign-up. To try the whole app:
+
+1. Open https://pathsala-bay.vercel.app and press **I teach** (or go to `/#/mentor`).
+2. Choose **New mentor? Create an account** and sign up with any email and password.
+3. On **Students**, press **+ New student** and pick a username and password.
+4. Log out (name menu, top right), press **Start studying** on the front page and log in as that student. The lessons
+   and figures work right away.
+5. To have answers graded and to ask Didi, add your own key on the mentor page under **AI keys**
+   (an [OpenRouter](https://openrouter.ai) key is enough). Each mentor pays for his own students' AI use; the cost is
+   shown on the mentor page.
+
+Or run it on your own computer in a minute, with no account at all: see [Run it](#run-it).
+
 ## What it does
 
 - **Lessons as pictures.** Each page has one drawn figure (React SVG, no photos), a short explanation, a real-life
