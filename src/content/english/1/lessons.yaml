@@ -1,0 +1,2010 @@
+subjectId: english
+chapterId: '1'
+glossary:
+- id: folklore
+  termBn: লোককথা
+  termEn: Folklore
+  meaningBn: মানুষের মুখে মুখে প্রচলিত পুরোনো গল্প, রূপকথা ও বিশ্বাস।
+- id: idiom
+  termBn: বাগধারা
+  termEn: Idiom
+  meaningBn: একসঙ্গে বসা কয়েকটি শব্দ, যাদের পুরো দলটির অর্থ প্রতিটি আলাদা শব্দের সাধারণ অর্থের চেয়ে ভিন্ন হয়।
+- id: antonym
+  termBn: বিপরীত শব্দ
+  termEn: Antonym
+  meaningBn: যে শব্দের অর্থ মূল শব্দের ঠিক উলটো, যেমন good ও bad বা fast ও slow।
+- id: prefix
+  termBn: উপসর্গ
+  termEn: Prefix
+  meaningBn: মূল শব্দের শুরুতে বসে নতুন শব্দ বা বিপরীত অর্থ তৈরি করে এমন অংশ, যেমন dis-, un- ও im-।
+- id: verb
+  termBn: ক্রিয়াপদ
+  termEn: Verb
+  meaningBn: যে শব্দ দিয়ে কোনো কাজ করা, হওয়া বা থাকা বোঝায়, যেমন walk, whirl বা sleep।
+- id: tense
+  termBn: কাল
+  termEn: Tense
+  meaningBn: কাজটি বর্তমান, অতীত বা ভবিষ্যতে কখন ঘটেছে এবং কতক্ষণ চলেছে, তা বোঝাতে ক্রিয়ার রূপ।
+lessons:
+- id: eng-1-l1
+  titleBn: 'গল্পের শুরু: জন, মা আর কচ্ছপ'
+  titleEn: 'The Beginning: Jon, Mother and the Turtle'
+  bookPages:
+  - 6
+  - 8
+  estimatedMinutes: 15
+  cards:
+  - id: eng-1-l1-c1
+    kind: explain
+    title: লেখিকা ও গল্পের জগৎ
+    visual: fig-farm-sea
+    bookPage: 6
+    bilingual:
+      lines:
+      - en: Jane Hyatt Yolen (1939–) is an American author and editor of folklore, fantasy, science fiction, and children's books.
+        pronBn: জেন হায়াট ইয়োলেন (নাইনটিন থার্টি নাইন–) ইজ অ্যান আমেরিকান অথর অ্যান্ড এডিটর অফ ফোকলোর, ফ্যান্টাসি, সায়েন্স ফিকশন, অ্যান্ড চিলড্রেনস বুকস।
+        bn: জেন হায়াট ইয়োলেন (1939–) একজন আমেরিকান লেখিকা ও সম্পাদক; তিনি লোককথা, কল্পকথা, কল্পবিজ্ঞান ও ছোটোদের বই লেখেন।
+      - en: She has written over 280 books, the best known of which are The Holocaust Novella and The Devil's Arithmetic.
+        pronBn: শি হ্যাজ রিটেন ওভার টু হানড্রেড এইটি বুকস, দ্য বেস্ট নোন অফ হুইচ আর দ্য হলোকস্ট নভেলা অ্যান্ড দ্য ডেভিলস অ্যারিথমেটিক।
+        bn: তিনি 280টিরও বেশি বই লিখেছেন, যার মধ্যে দ্য হলোকস্ট নভেলা ও দ্য ডেভিলস অ্যারিথমেটিক সবচেয়ে পরিচিত।
+      - en: The present text is an edited version of her popular short story of the same name.
+        pronBn: দ্য প্রেজেন্ট টেক্সট ইজ অ্যান এডিটেড ভার্শন অফ হার পপুলার শর্ট স্টোরি অফ দ্য সেম নেম।
+        bn: পাঠ্য অংশটি তাঁর একই নামের একটি জনপ্রিয় ছোটোগল্পের সম্পাদিত রূপ।
+      - en: Do you think living on a ship on the sea is more enjoyable than living on land?
+        pronBn: ডু ইউ থিঙ্ক লিভিং অন আ শিপ অন দ্য সি ইজ মোর এনজয়েবল দ্যান লিভিং অন ল্যান্ড?
+        bn: তোমার কি মনে হয় ডাঙায় থাকার চেয়ে সমুদ্রে জাহাজে থাকা বেশি আনন্দের?
+      - en: How do you think our lives would change if we have magic power to control the weather?
+        pronBn: হাউ ডু ইউ থিঙ্ক আওয়ার লাইভস উড চেঞ্জ ইফ উই হ্যাভ ম্যাজিক পাওয়ার টু কনট্রোল দ্য ওয়েদার?
+        bn: আবহাওয়াকে বশে রাখার জাদু-ক্ষমতা থাকলে আমাদের জীবন কেমন বদলে যেত বলে তোমার মনে হয়?
+      vocab:
+      - word: author
+        pronunciationBn: অথর
+        meaningBn: লেখক বা লেখিকা
+      - word: editor
+        pronunciationBn: এডিটর
+        meaningBn: সম্পাদক
+      - word: folklore
+        pronunciationBn: ফোকলোর
+        meaningBn: লোককথা ও প্রচলিত গল্প
+      - word: fantasy
+        pronunciationBn: ফ্যান্টাসি
+        meaningBn: কল্পকথা বা রূপকথার জগৎ
+      - word: science fiction
+        pronunciationBn: সায়েন্স ফিকশন
+        meaningBn: কল্পবিজ্ঞান কাহিনি
+      - word: best known
+        pronunciationBn: বেস্ট নোন
+        meaningBn: সবচেয়ে পরিচিত
+      - word: present
+        pronunciationBn: প্রেজেন্ট
+        meaningBn: বর্তমান বা আলোচ্য
+      - word: edited
+        pronunciationBn: এডিটেড
+        meaningBn: 'edit-এর রূপ: সম্পাদিত বা পরিমার্জিত'
+      - word: version
+        pronunciationBn: ভার্শন
+        meaningBn: রূপ বা সংস্করণ
+      - word: popular
+        pronunciationBn: পপুলার
+        meaningBn: জনপ্রিয়
+      - word: enjoyable
+        pronunciationBn: এনজয়েবল
+        meaningBn: আনন্দদায়ক
+      - word: magic power
+        pronunciationBn: ম্যাজিক পাওয়ার
+        meaningBn: জাদু-ক্ষমতা
+      - word: control
+        pronunciationBn: কনট্রোল
+        meaningBn: বশে রাখা বা নিয়ন্ত্রণ করা
+      - word: weather
+        pronunciationBn: ওয়েদার
+        meaningBn: আবহাওয়া
+      - word: lives
+        pronunciationBn: লাইভস
+        meaningBn: 'life-এর বহুবচন: জীবন বা জীবনযাত্রা'
+    bodyBn: 'আমেরিকার লেখিকা জেন ইয়োলেন [[folklore]], কল্পকাহিনি ও ছোটোদের বহু বই লিখেছেন।
+
+
+      এই গল্পের শুরুতে মুখোমুখি দুটি জগৎ—একদিকে মাটির চাষবাস, খামার আর ঋতুবদল; অন্যদিকে সমুদ্রে নাবিকের জীবন। আবহাওয়াকে বশ করার **জাদু-ক্ষমতা** থাকলে মানুষের জীবন কীভাবে বদলে যায়, এই কাহিনি সেই ভাবনা নিয়েই গড়ে উঠেছে।
+
+      '
+    realLifeBn: চেনা ঘর-বাড়ি ছেড়ে নতুন জায়গায় বা অজানা পথে পা বাড়ানোর কৌতূহল অনেকের মনেই জাগে।
+    keyIdeaBn: চেনা খামার আর অজানা সমুদ্র—এই দুই জগতের টানাপোড়েন দিয়েই জাদু-টুপির গল্প শুরু।
+  - id: eng-1-l1-c2
+    kind: explain
+    title: জনের ইচ্ছা আর মায়ের বারণ
+    bookPage: 6
+    bilingual:
+      lines:
+      - en: There was once a lad who wanted to be a sailor but his mother would not let him go to the sea.
+        pronBn: দেয়ার ওয়াজ ওয়ান্স আ ল্যাড হু ওয়ান্টেড টু বি আ সেলার বাট হিজ মাদার উড নট লেট হিম গো টু দ্য সি।
+        bn: একসময় এক কিশোর নাবিক হতে চাইত, কিন্তু তার মা তাকে সমুদ্রে যেতে দিতেন না।
+      - en: '"Child, what do you know of sailing?" she would say.'
+        pronBn: '"চাইল্ড, হোয়াট ডু ইউ নো অফ সেলিং?" শি উড সে।'
+        bn: তিনি বলতেন, "বাছা, পাল তুলে জাহাজ চালানোর তুমি কী জানো?"
+      - en: '"You''re a farmer''s son, you know the turn of the seasons and the smell of the soil but you do not know the sea."'
+        pronBn: '"ইউর আ ফার্মার্স সান, ইউ নো দ্য টার্ন অফ দ্য সিজনস অ্যান্ড দ্য স্মেল অফ দ্য সয়েল বাট ইউ ডু নট নো দ্য সি।"'
+        bn: '"তুমি তো চাষির ছেলে, ঋতুবদল আর মাটির গন্ধ চেনো—সমুদ্রের কিছুই তো তুমি জানো না।"'
+      - en: Now the boy whose name was Jon, had always obeyed his mother.
+        pronBn: নাউ দ্য বয় হুজ নেম ওয়াজ জন, হ্যাড অলওয়েজ ওবেড হিজ মাদার।
+        bn: জন নামের ছেলেটি চিরকালই মায়ের কথা মেনে চলত।
+      - en: So he went about his farm work with a heavy heart but did not again **mention** the sea.
+        pronBn: সো হি ওয়েন্ট অ্যাবাউট হিজ ফার্ম ওয়ার্ক উইথ আ হেভি হার্ট বাট ডিড নট অ্যাগেইন মেনশন দ্য সি।
+        bn: তাই সে ভারাক্রান্ত মনে খামারের কাজ চালিয়ে গেল, কিন্তু সমুদ্রের কথা আর মুখে আনল না।
+      vocab:
+      - word: mention
+        pronunciationBn: মেনশন
+        meaningBn: কারও বা কোনো কিছুর কথা উল্লেখ করা
+        meaningEn: write or speak about without giving much information
+      - word: lad
+        pronunciationBn: ল্যাড
+        meaningBn: কিশোর বা অল্পবয়সি ছেলে
+      - word: sailor
+        pronunciationBn: সেলার
+        meaningBn: নাবিক
+      - word: sailing
+        pronunciationBn: সেলিং
+        meaningBn: পাল তুলে সমুদ্রে জাহাজ চালানো
+      - word: turn of the seasons
+        pronunciationBn: টার্ন অফ দ্য সিজনস
+        meaningBn: ঋতু পরিবর্তন বা ঋতুবদল
+      - word: soil
+        pronunciationBn: সয়েল
+        meaningBn: মাটি
+      - word: obeyed
+        pronunciationBn: ওবেড
+        meaningBn: 'obey-এর অতীত রূপ: কথা মেনে চলা'
+      - word: went about
+        pronunciationBn: ওয়েন্ট অ্যাবাউট
+        meaningBn: 'go about-এর অতীত রূপ: দৈনন্দিন কাজ চালিয়ে যাওয়া'
+      - word: with a heavy heart
+        pronunciationBn: উইথ আ হেভি হার্ট
+        meaningBn: ভারাক্রান্ত বা দুঃখিত মনে
+    bodyBn: 'জনের মা বলতেন, চাষির ছেলে শুধু মাটি ও ঋতুবদল চেনে, সমুদ্রের কোনো কিছুই তার জানা নেই।
+
+
+      মা-কে জন মান্য করত বলেই মন খারাপ নিয়ে খামারের কাজে ফিরে গেল—গল্পের [[idiom]] **with a heavy heart**-এর মানে গভীর মন-খারাপ। তবু বাধ্য ছেলে বলে সে আর সমুদ্রের কথা মুখে আনল না।
+
+      '
+    realLifeBn: আমাদের ভালোর কথা ভেবেই মা-বাবা অনেক সময় অচেনা পথে যেতে বারণ করেন।
+    keyIdeaBn: সমুদ্র অচেনা বলে মা বারণ করায় বাধ্য জন **মন খারাপ করেও** খামারে থেকে গেল।
+    visual: fig-scene-mother-warning
+  - id: eng-1-l1-c3
+    kind: explain
+    title: লাঙলের সামনে সবুজ কচ্ছপ
+    visual: fig-scene-plough-turtle
+    bookPage: 7
+    bilingual:
+      lines:
+      - en: One day, he had been walking behind the plough.
+        pronBn: ওয়ান ডে, হি হ্যাড বিন ওয়াকিং বিহাইন্ড দ্য প্লাউ।
+        bn: একদিন সে লাঙলের পেছন পেছন হেঁটে চলেছিল।
+      - en: He all but ran over a tiny green turtle on a **clod** of dirt.
+        pronBn: হি অল বাট র‍্যান ওভার আ টাইনি গ্রিন টার্টল অন আ ক্লড অফ ডার্ট।
+        bn: মাটির এক ঢেলার ওপর থাকা ছোট্ট এক সবুজ কচ্ছপকে সে প্রায় চাপা দিয়েই ফেলছিল।
+      - en: He picked the turtle up and set it on his head where he knew it would be safe.
+        pronBn: হি পিক্‌ট দ্য টার্টল আপ অ্যান্ড সেট ইট অন হিজ হেড হোয়্যার হি নিউ ইট উড বি সেফ।
+        bn: সে কচ্ছপটিকে তুলে নিজের মাথায় বসিয়ে রাখল, যেখানে থাকলে সেটি নিরাপদ থাকবে বলে সে জানত।
+      - en: When he was done with ploughing, Jon **plucked** the turtle from his head.
+        pronBn: হোয়েন হি ওয়াজ ডান উইথ প্লাউইং, জন প্লাক্‌ট দ্য টার্টল ফ্রম হিজ হেড।
+        bn: লাঙল দেওয়া শেষ হলে জন মাথা থেকে কচ্ছপটিকে তুলে নিল।
+      - en: To his utter surprise he found that it had turned into a tiny green fairy man that stood upon his palm and bowed.
+        pronBn: টু হিজ আটার সারপ্রাইজ হি ফাউন্ড দ্যাট ইট হ্যাড টার্নড ইনটু আ টাইনি গ্রিন ফেয়ারি ম্যান দ্যাট স্টুড আপন হিজ পাম অ্যান্ড বাউড।
+        bn: সে ভীষণ অবাক হয়ে দেখল, সেটি ছোট্ট এক সবুজ পরি-মানুষে পরিণত হয়ে তার হাতের তালুতে দাঁড়িয়ে মাথা নুইয়ে অভিবাদন জানাল।
+      vocab:
+      - word: clod
+        pronunciationBn: ক্লড
+        meaningBn: মাটির ঢেলা বা দলা
+        meaningEn: lump of earth or clay
+      - word: plucked
+        pronunciationBn: প্লাক্‌ট
+        meaningBn: হাত দিয়ে তুলে নেওয়া বা সরানো
+        meaningEn: to remove from a place or position
+      - word: plough
+        pronunciationBn: প্লাউ
+        meaningBn: লাঙল (মাটি চষার যন্ত্র)
+      - word: dirt
+        pronunciationBn: ডার্ট
+        meaningBn: মাটি বা ধুলো
+      - word: all but
+        pronunciationBn: অল বাট
+        meaningBn: প্রায় (আর একটু হলেই ঘটত এমন)
+      - word: ran over
+        pronunciationBn: র‍্যান ওভার
+        meaningBn: 'run over-এর অতীত রূপ: চাপা দেওয়া বা গায়ের ওপর দিয়ে যাওয়া'
+      - word: tiny
+        pronunciationBn: টাইনি
+        meaningBn: খুব ছোটো
+      - word: done with
+        pronunciationBn: ডান উইথ
+        meaningBn: কাজ শেষ করে ফেলা
+      - word: ploughing
+        pronunciationBn: প্লাউইং
+        meaningBn: 'plough-এর চলমান রূপ: লাঙল দেওয়া বা চাষ করা'
+      - word: utter
+        pronunciationBn: আটার
+        meaningBn: সম্পূর্ণ বা চরম
+      - word: surprise
+        pronunciationBn: সারপ্রাইজ
+        meaningBn: বিস্ময় বা অবাক ভাব
+      - word: turned into
+        pronunciationBn: টার্নড ইনটু
+        meaningBn: 'turn into-এর অতীত রূপ: বদলে অন্য কিছু হওয়া'
+      - word: fairy man
+        pronunciationBn: ফেয়ারি ম্যান
+        meaningBn: ছোটো পরি-মানুষ
+      - word: upon
+        pronunciationBn: আপন
+        meaningBn: ওপরে
+      - word: palm
+        pronunciationBn: পাম
+        meaningBn: হাতের তালু
+      - word: bowed
+        pronunciationBn: বাউড
+        meaningBn: 'bow-এর অতীত রূপ: মাথা নুইয়ে অভিবাদন জানানো'
+    bodyBn: 'লাঙল চালাতে গিয়ে ছোট্ট কচ্ছপটাকে জন **প্রায় চাপা দিয়েই ফেলছিল**—[[idiom]] **all but ran over** মানে আর একটু হলেই চাপা দিয়ে ফেলা বা সামান্যর জন্য বেঁচে যাওয়া।
+
+
+      মাটিতে রাখলে আবার পায়ের বা লাঙলের আঘাত লাগতে পারত, তাই নিজের মাথাকে নিরাপদ ভেবে জন তাকে সেখানে বসাল। এই দয়ার ফলেই কচ্ছপটি **সবুজ পরি-মানুষ** রূপে কৃতজ্ঞতা জানাল।
+
+      '
+    realLifeBn: খেলার মাঠে বা রাস্তায় ছোটো কোনো প্রাণী বিপদে পড়লে তাকে নিরাপদ জায়গায় সরিয়ে দেওয়া উচিত।
+    keyIdeaBn: বিপদ থেকে বাঁচাতে কচ্ছপকে **মাথায় নিরাপদে রাখার** দয়াতেই পরির সঙ্গে জনের দেখা হলো।
+  - id: eng-1-l1-c4
+    kind: explain
+    title: না বলা মনের ইচ্ছা
+    bookPage: 7
+    bilingual:
+      lines:
+      - en: '"I thank you for your kindness, tell me your heart''s desire and I''ll grant it to you for saving my life," said the fairy.'
+        pronBn: '"আই থ্যাঙ্ক ইউ ফর ইয়োর কাইন্ডনেস, টেল মি ইয়োর হার্টস ডিজায়ার অ্যান্ড আইল গ্র্যান্ট ইট টু ইউ ফর সেভিং মাই লাইফ," সেড দ্য ফেয়ারি।'
+        bn: '"তোমার দয়ার জন্য ধন্যবাদ, আমার প্রাণ বাঁচিয়েছ বলে বলো তোমার মনের ইচ্ছা কী—আমি তা পূরণ করব," পরি বলল।'
+      - en: Jon bowed back but said nothing.
+        pronBn: জন বাউড ব্যাক বাট সেড নাথিং।
+        bn: জনও পালটা মাথা নুইয়ে অভিবাদন করল, কিন্তু কিছু বলল না।
+      - en: Although his heart **yearned** to go out to the sea, he did not express his wish.
+        pronBn: অলদো হিজ হার্ট ইয়ার্নড টু গো আউট টু দ্য সি, হি ডিড নট এক্সপ্রেস হিজ উইশ।
+        bn: সমুদ্রে পাড়ি দিতে তার মন ব্যাকুল হলেও সে নিজের ইচ্ছা প্রকাশ করল না।
+      - en: The green fairy man could read a heart easily so he said, "I see you wish to go sailing".
+        pronBn: দ্য গ্রিন ফেয়ারি ম্যান কুড রিড আ হার্ট ইজিলি সো হি সেড, "আই সি ইউ উইশ টু গো সেলিং"।
+        bn: সবুজ পরি-মানুষ সহজেই মন পড়তে পারত, তাই সে বলল, "দেখছি তুমি পাল তুলে সমুদ্রে যেতে চাও।"
+      - en: Jon's face answered for him.
+        pronBn: জন্স ফেস অ্যানসার্ড ফর হিম।
+        bn: জনের মুখই তার হয়ে উত্তর দিয়ে দিল।
+      vocab:
+      - word: yearned
+        pronunciationBn: ইয়ার্নড
+        meaningBn: প্রবলভাবে কিছু চাওয়া বা ব্যাকুল হওয়া
+        meaningEn: had strong desire
+      - word: kindness
+        pronunciationBn: কাইন্ডনেস
+        meaningBn: দয়া বা সহানুভূতি
+      - word: heart's desire
+        pronunciationBn: হার্টস ডিজায়ার
+        meaningBn: মনের গভীর ইচ্ছা
+      - word: grant
+        pronunciationBn: গ্র্যান্ট
+        meaningBn: মঞ্জুর করা বা পূরণ করে দেওয়া
+      - word: saving
+        pronunciationBn: সেভিং
+        meaningBn: 'save-এর রূপ: বাঁচানো বা রক্ষা করা'
+      - word: bowed back
+        pronunciationBn: বাউড ব্যাক
+        meaningBn: 'bow back-এর অতীত রূপ: পালটা মাথা নুইয়ে অভিবাদন জানানো'
+      - word: although
+        pronunciationBn: অলদো
+        meaningBn: যদিও
+      - word: express
+        pronunciationBn: এক্সপ্রেস
+        meaningBn: মুখে বা ভাষায় প্রকাশ করা
+      - word: read a heart
+        pronunciationBn: রিড আ হার্ট
+        meaningBn: মনের ভাব বা গোপন ইচ্ছা বুঝতে পারা
+      - word: easily
+        pronunciationBn: ইজিলি
+        meaningBn: সহজে
+      - word: answered for him
+        pronunciationBn: অ্যানসার্ড ফর হিম
+        meaningBn: 'answer for-এর অতীত রূপ: তার হয়ে উত্তর দেওয়া বা ভাব বুঝিয়ে দেওয়া'
+    bodyBn: 'আগে মা-কে মান্য করে সমুদ্রের কথা না তোলার মতোই জন নিজের ইচ্ছা চেপে চুপ করে রইল।
+
+
+      কিন্তু পরি মন পড়তে পারত, আর সমুদ্রযাত্রার কথা শুনতেই জনের মুখের ভাব সব প্রকাশ করে দিল—তাকেই বলা হয়েছে **Jon''s face answered for him**। অর্থাৎ কথা না বললেও জনের মুখই পরির কাছে তার **আসল ইচ্ছাটা** জানিয়ে দিল।
+
+      '
+    keyIdeaBn: মুখ ফুটে না বললেও **জনের মুখের ভাবই** পরির কাছে সমুদ্রে যাওয়ার গোপন ইচ্ছা জানিয়ে দিল।
+    visual: fig-wind-cap-fairy
+  - id: eng-1-l1-c5
+    kind: explain
+    title: প্রথম অংশের ঘটনাক্রম
+    visual: fig-story-timeline-part1
+    bookPage: 7
+    bodyBn: 'গল্পের প্রথম অংশের প্রতিটি ঘটনা পরের ঘটনার কারণ হয়েছে। মা সমুদ্র অচেনা বলে বারণ করলেন বলেই জন চুপচাপ চাষের কাজ করছিল।
+
+
+      লাঙল দেওয়ার সময় সে ছোট্ট কচ্ছপকে বাঁচাল বলেই কচ্ছপটি পরি-মানুষ হয়ে মনের বর দিতে চাইল। আর মুখের ভাবে চাপা ইচ্ছা ধরা পড়াতেই **পরের জাদু-উপহারের** পথ খুলল।
+
+      '
+    keyIdeaBn: 'মায়ের বারণ → মন দিয়ে চাষ → কচ্ছপ বাঁচানো → পরির মন পড়া: এই ধাপেই এগোয় গল্প।'
+  assignment:
+    questions:
+    - id: eng-1-l1-q1
+      promptBn: জন নাবিক হতে চাইলেও কেন সে মায়ের কথা মেনে খামারের কাজ চালিয়ে গিয়েছিল, আর গল্পের শুরুতে খামার ও সমুদ্রের জগতের মধ্যে পার্থক্য কী? গল্পের তথ্য দিয়ে দুটি বা তিনটি বাক্যে উত্তর ইংরেজিতে লেখো।
+      marks: 3
+      bookPage: 6
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-1-l1-c1
+      - eng-1-l1-c2
+      modelAnswerBn: At the start, the farm is a world of soil and the turn of the seasons, while the sea is the unknown world of sailors. Because Jon had always obeyed his mother, he went about his farm work and did not mention the sea again.
+      keyPointsBn:
+      - জন চাষির ছেলে—মাটি ও ঋতুবদল চেনে কিন্তু সমুদ্র চেনে না, তা লেখা আছে
+      - মায়ের কথা মেনে খামারের কাজ চালিয়ে যাওয়ার কারণ (যেমন সে বরাবর মায়ের কথা শুনত) ইংরেজিতে লেখা আছে
+    - id: eng-1-l1-q2
+      promptBn: 'গল্পের ঘটনা অনুযায়ী নিচের দুটি বাক্যাংশের অর্থ বাংলায় লেখো: (ক) with a heavy heart, (খ) all but ran over। এরপর plough এবং yearned — এই দুটি শব্দ ব্যবহার করে নিজের তৈরি দুটি নতুন বাক্য ইংরেজিতে লেখো।'
+      marks: 2
+      bookPage: 7
+      answerOn: any
+      kind: apply
+      covers:
+      - eng-1-l1-c2
+      - eng-1-l1-c3
+      - eng-1-l1-c4
+      modelAnswerBn: '(ক) with a heavy heart মানে গভীর মন-খারাপ নিয়ে; (খ) all but ran over মানে সামান্যর জন্য চাপা না পড়া বা প্রায় চাপা দিয়েই ফেলা। বাক্য: 1. The farmer walked behind the plough in the morning. 2. The boy yearned to see the open sea.'
+      keyPointsBn:
+      - with a heavy heart ও all but ran over-এর সঠিক বাংলা অর্থ লেখা আছে
+      - plough ও yearned ব্যবহার করে দুটি সঠিক ও নতুন ইংরেজি বাক্য লেখা আছে
+    - id: eng-1-l1-q3
+      promptBn: সবুজ পরি-মানুষ কেন জনকে তার মনের ইচ্ছা পূরণ করার বর দিতে চাইল, আর জন মুখে কিছু না বললেও পরি কীভাবে তার গোপন ইচ্ছা জেনে গেল? গল্পের তথ্য দিয়ে উত্তর ইংরেজিতে লেখো।
+      marks: 2
+      bookPage: 7
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-1-l1-c3
+      - eng-1-l1-c4
+      modelAnswerBn: The green fairy man wanted to grant Jon's heart's desire to thank him for saving his life. Although Jon bowed back and did not express his wish, the fairy could read a heart easily and Jon's face answered for him when the fairy spoke of sailing.
+      keyPointsBn:
+      - প্রাণ বাঁচানোর কৃতজ্ঞতা হিসেবে বর দেওয়ার কথা লেখা আছে
+      - পরি মন পড়তে পারত ও জনের মুখই উত্তর দিয়ে দিয়েছিল—এই তথ্য ইংরেজিতে লেখা আছে
+    - id: eng-1-l1-q4
+      promptBn: 'খামারের মাটির ঢেলার ওপর ছোট্ট সবুজ কচ্ছপ অথবা হাতের তালুতে মাথা নুইয়ে থাকা সবুজ পরি-মানুষের একটি দৃশ্য আঁকো। ছবিতে অন্তত চারটি ইংরেজি লেবেল লেখো (যেমন plough, clod, turtle, palm, fairy man) এবং নিচে নিজের বানানো একটি বাক্য ইংরেজিতে লেখো।'
+      marks: 3
+      bookPage: 7
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-1-l1-c3
+      - eng-1-l1-c5
+      modelAnswerBn: খাতায় লাঙল ও ঢেলার ওপর কচ্ছপ অথবা হাতের তালুতে সবুজ পরি-মানুষের ছবি আঁকা থাকবে এবং plough, clod, turtle, palm বা fairy man-এর মতো চারটি ইংরেজি লেবেল দেওয়া থাকবে। নিচে বাক্য লেখা থাকবে, যেমন "Jon set the tiny green turtle safely on his head while ploughing."
+      keyPointsBn:
+      - গল্পের প্রথম অংশের একটি স্পষ্ট দৃশ্য হাতে আঁকা আছে
+      - ছবিতে অন্তত চারটি প্রাসঙ্গিক ইংরেজি লেবেল লেখা আছে
+      - ছবির নিচে নিজের বানানো একটি সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-1-l1-q5
+      promptBn: ধরো তুমি জনের জায়গায় থাকতে এবং কচ্ছপটি পরি-মানুষ হয়ে তোমাকে একটি বর চাইতে বলত। তুমি কোন ইচ্ছার কথা বলতে আর কেন—সে বিষয়ে grant বা desire শব্দটি ব্যবহার করে দুটি নতুন বাক্য ইংরেজিতে লেখো।
+      marks: 2
+      bookPage: 6
+      answerOn: any
+      kind: creative
+      covers:
+      - eng-1-l1-c1
+      - eng-1-l1-c4
+      - eng-1-l1-c5
+      modelAnswerBn: If I met the fairy man, my heart's desire would be to travel far across the rivers and seas. I would ask him to grant me a strong boat so that I could return safely to my home.
+      keyPointsBn:
+      - পরির কাছে কোন ইচ্ছা চাইত ও কেন—তা নিজের কল্পনায় লেখা আছে
+      - grant বা desire শব্দ ব্যবহার করে দুটি নতুন সঠিক ইংরেজি বাক্য লেখা আছে
+- id: eng-1-l2
+  titleBn: হাওয়া-টুপি
+  titleEn: The Wind Cap
+  bookPages:
+  - 8
+  - 10
+  estimatedMinutes: 16
+  cards:
+  - id: eng-1-l2-c1
+    kind: explain
+    title: টুপির বদলে হাওয়া-টুপি ও শর্ত
+    bookPage: 8
+    bilingual:
+      lines:
+      - en: '"Since you put me on your head like a hat to keep me safe, I shall give you a different kind of cap in return, the kind sailors most desire. A cap full of wind.'
+        pronBn: '"সিন্স ইউ পুট মি অন ইয়োর হেড লাইক আ হ্যাট টু কিপ মি সেফ, আই শ্যাল গিভ ইউ আ ডিফারেন্ট কাইন্ড অফ ক্যাপ ইন রিটার্ন, দ্য কাইন্ড সেলার্স মোস্ট ডিজায়ার। আ ক্যাপ ফুল অফ উইন্ড।'
+        bn: '"আমাকে নিরাপদে রাখতে তুমি টুপির মতো নিজের মাথায় রেখেছিলে, তাই বদলে আমি তোমাকে অন্য রকম এক টুপি দেব—নাবিকরা যে রকম টুপি সবচেয়ে বেশি চায়। বাতাসে ভরা একটি টুপি।'
+      - en: But there's one warning, no human hand will ever be able to take it off."
+        pronBn: বাট দেয়ার্স ওয়ান ওয়ার্নিং, নো হিউম্যান হ্যান্ড উইল এভার বি এবল টু টেক ইট অফ।"
+        bn: তবে একটি সতর্কবাণী আছে—কোনো মানুষের হাত কখনোই এটি খুলতে পারবে না।"
+      - en: Then with a **blink**, the fairy man disappeared leaving a striped cap behind.
+        pronBn: দেন উইথ আ ব্লিঙ্ক, দ্য ফেয়ারি ম্যান ডিসঅ্যাপিয়ার্ড লিভিং আ স্ট্রাইপ্‌ট ক্যাপ বিহাইন্ড।
+        bn: তারপর চোখের পলকে পরি-মানুষ অদৃশ্য হয়ে গেল, রেখে গেল একটি ডোরাকাটা টুপি।
+      - en: Young Jon put the cap on his head and ran home to tell his mother.
+        pronBn: ইয়াং জন পুট দ্য ক্যাপ অন হিজ হেড অ্যান্ড র‍্যান হোম টু টেল হিজ মাদার।
+        bn: তরুণ জন টুপিটি মাথায় পরে মাকে জানাতে বাড়ি ছুটে গেল।
+      vocab:
+      - word: blink
+        pronunciationBn: ব্লিঙ্ক
+        meaningBn: চোখের পলক ফেলা
+        meaningEn: open and shut the eyes very quickly
+      - word: since
+        pronunciationBn: সিন্স
+        meaningBn: যেহেতু
+      - word: in return
+        pronunciationBn: ইন রিটার্ন
+        meaningBn: বদলে বা প্রতিদান হিসেবে
+      - word: desire
+        pronunciationBn: ডিজায়ার
+        meaningBn: কামনা করা বা প্রবলভাবে চাওয়া
+      - word: warning
+        pronunciationBn: ওয়ার্নিং
+        meaningBn: সতর্কবাণী বা সাবধানবাণী
+      - word: human
+        pronunciationBn: হিউম্যান
+        meaningBn: মানুষ বা মানবজাতি সংক্রান্ত
+      - word: take it off
+        pronunciationBn: টেক ইট অফ
+        meaningBn: খুলে ফেলা
+      - word: disappeared
+        pronunciationBn: ডিসঅ্যাপিয়ার্ড
+        meaningBn: 'disappear-এর অতীত রূপ: অদৃশ্য হয়ে যাওয়া'
+      - word: leaving
+        pronunciationBn: লিভিং
+        meaningBn: 'leave-এর চলমান রূপ: পেছনে রেখে যাওয়া'
+      - word: striped
+        pronunciationBn: স্ট্রাইপ্‌ট
+        meaningBn: ডোরাকাটা দাগযুক্ত
+    bodyBn: 'পরি-মানুষের উপহারে ছিল চমৎকার এক মিল—জন তাকে মাথায় **টুপির মতো** রেখে বাঁচিয়েছিল বলেই পরি বদলে দিল **হাওয়া-টুপি**।
+
+
+      নাবিকদের জন্য বাতাস খুব দরকার, তাই এমন টুপি অমূল্য। তবে পরি স্পষ্ট শর্ত দিল: **কোনো মানুষের হাত** এটি খুলতে পারবে না। চোখের পলকে সে ডোরাকাটা টুপি রেখে অদৃশ্য হলো।
+
+      '
+    keyIdeaBn: কচ্ছপকে মাথায় রাখায় পরি বাতাসের টুপি দিল, কিন্তু শর্ত—**কোনো মানুষের হাত তা খুলতে পারবে না**।
+    visual: fig-scene-fairy-cap
+  - id: eng-1-l2-c2
+    kind: explain
+    title: মায়ের বারণ না শুনে প্রথম সমুদ্রযাত্রা
+    bookPage: 8
+    bilingual:
+      lines:
+      - en: '"No good will come of the wind cap," she said.'
+        pronBn: '"নো গুড উইল কাম অফ দ্য উইন্ড ক্যাপ," শি সেড।'
+        bn: '"এই হাওয়া-টুপি থেকে কোনো ভালো ফল আসবে না," মা বললেন।'
+      - en: But the lad would have none of her **cautions**.
+        pronBn: বাট দ্য ল্যাড উড হ্যাভ নান অফ হার কশন্স।
+        bn: কিন্তু ছেলেটি তাঁর কোনো সতর্কবাণীতেই কান দিল না।
+      - en: The very next day, putting on the sailor's cap, he ran off to the sea.
+        pronBn: দ্য ভেরি নেক্সট ডে, পুটিং অন দ্য সেলার্স ক্যাপ, হি র‍্যান অফ টু দ্য সি।
+        bn: ঠিক পরের দিনই নাবিকের টুপি পরে সে সমুদ্রের দিকে ছুটে চলে গেল।
+      - en: On seeing a ship **anchored** near the shore, he requested the captain to take him along.
+        pronBn: অন সিইং আ শিপ অ্যাঙ্কার্ড নিয়ার দ্য শোর, হি রিকোয়েস্টেড দ্য ক্যাপ্টেন টু টেক হিম অ্যালং।
+        bn: তীরের কাছে নোঙর-করা একটি জাহাজ দেখে সে ক্যাপ্টেনকে অনুরোধ করল তাকে সঙ্গে নিতে।
+      - en: Thus began his first ever sea voyage!
+        pronBn: দাস বিগ্যান হিজ ফার্স্ট এভার সি ভয়েজ!
+        bn: এভাবেই শুরু হলো তার একেবারে প্রথম সমুদ্রযাত্রা!
+      vocab:
+      - word: cautions
+        pronunciationBn: কশন্স
+        meaningBn: সতর্কবাণী বা সাবধানবাণী
+        meaningEn: warnings
+      - word: anchored
+        pronunciationBn: অ্যাঙ্কার্ড
+        meaningBn: জাহাজ নোঙর করে স্থির রাখা
+        meaningEn: held a ship firmly in position
+      - word: would have none of
+        pronunciationBn: উড হ্যাভ নান অফ
+        meaningBn: একটুও পাত্তা বা কান না দেওয়া
+      - word: ran off
+        pronunciationBn: র‍্যান অফ
+        meaningBn: 'run off-এর অতীত রূপ: ছুটে চলে যাওয়া'
+      - word: shore
+        pronunciationBn: শোর
+        meaningBn: সমুদ্রের তীর বা উপকূল
+      - word: requested
+        pronunciationBn: রিকোয়েস্টেড
+        meaningBn: 'request-এর অতীত রূপ: অনুরোধ করা'
+      - word: take him along
+        pronunciationBn: টেক হিম অ্যালং
+        meaningBn: নিজের সঙ্গে নিয়ে যাওয়া
+      - word: thus
+        pronunciationBn: দাস
+        meaningBn: এভাবেই বা তাই
+      - word: first ever
+        pronunciationBn: ফার্স্ট এভার
+        meaningBn: জীবনের একেবারে প্রথম
+      - word: voyage
+        pronunciationBn: ভয়েজ
+        meaningBn: সমুদ্রযাত্রা
+    bodyBn: 'মা সাবধান করে বলেছিলেন, এই হাওয়া-টুপি থেকে কোনো ভালো ফল আসবে না।
+
+
+      কিন্তু সমুদ্রের নেশায় জন মায়ের কথায় **একটুও কান দিল না বা তা মেনে নিল না**—[[idiom]] **would have none of**-এর অর্থ এটাই। পরদিনই তীরে নোঙর-করা জাহাজের ক্যাপ্টেনকে অনুরোধ করে সে পাড়ি দিল প্রথম সমুদ্রযাত্রায়।
+
+      '
+    realLifeBn: লোভনীয় সুযোগ পেলে আমরা অনেক সময় বড়োদের সাবধানবাণী ভুলে যাই।
+    keyIdeaBn: জাদু-টুপির টানে জন মায়ের **সতর্কবাণী অগ্রাহ্য করে** প্রথম সমুদ্রযাত্রায় বেরিয়ে পড়ল।
+    visual: fig-scene-ask-captain
+  - id: eng-1-l2-c3
+    kind: explain
+    title: শর্তের ভালো দিক আর মন্দ দিক
+    visual: fig-cap-good-bad
+    bookPage: 9
+    bilingual:
+      lines:
+      - en: Well, the wind cap worked as the fairy had said but that one condition **prevailed**!
+        pronBn: ওয়েল, দ্য উইন্ড ক্যাপ ওয়ার্ক্‌ট অ্যাজ দ্য ফেয়ারি হ্যাড সেড বাট দ্যাট ওয়ান কন্ডিশন প্রিভেলড!
+        bn: পরি যেমন বলেছিল হাওয়া-টুপি ঠিক তেমনই কাজ করল, তবে সেই একটি শর্ত বজায় রইল!
+      - en: Now that was both bad and good.
+        pronBn: নাউ দ্যাট ওয়াজ বোথ ব্যাড অ্যান্ড গুড।
+        bn: ব্যাপারটা একসঙ্গে মন্দও ছিল, আবার ভালোও ছিল।
+      - en: It was bad because Jon could neither take his cap off before his captain nor at bedtime.
+        pronBn: ইট ওয়াজ ব্যাড বিকজ জন কুড নাইদার টেক হিজ ক্যাপ অফ বিফোর হিজ ক্যাপ্টেন নর অ্যাট বেডটাইম।
+        bn: মন্দ ছিল, কারণ ক্যাপ্টেনের সামনেও জন টুপি খুলতে পারত না, আবার ঘুমোতে যাওয়ার সময়ও নয়।
+      - en: And it was good because neither could he lose the cap nor could it be stolen from him.
+        pronBn: অ্যান্ড ইট ওয়াজ গুড বিকজ নাইদার কুড হি লুজ দ্য ক্যাপ নর কুড ইট বি স্টোলেন ফ্রম হিম।
+        bn: আর ভালো ছিল, কারণ টুপিটা সে হারাতেও পারত না, আবার কেউ তার কাছ থেকে চুরিও করতে পারত না।
+      vocab:
+      - word: prevailed
+        pronunciationBn: প্রিভেলড
+        meaningBn: বজায় থাকা বা চালু থাকা
+        meaningEn: existed
+      - word: condition
+        pronunciationBn: কন্ডিশন
+        meaningBn: শর্ত বা নিয়ম
+      - word: neither
+        pronunciationBn: নাইদার
+        meaningBn: দুটির কোনোটিই না
+      - word: nor
+        pronunciationBn: নর
+        meaningBn: এবং এটিও না
+      - word: before
+        pronunciationBn: বিফোর
+        meaningBn: 'এখানে: কারও সামনে বা উপস্থিতিতে'
+      - word: bedtime
+        pronunciationBn: বেডটাইম
+        meaningBn: ঘুমোতে যাওয়ার সময়
+      - word: lose
+        pronunciationBn: লুজ
+        meaningBn: হারিয়ে ফেলা
+      - word: stolen
+        pronunciationBn: স্টোলেন
+        meaningBn: 'steal-এর Past Participle রূপ: চুরি হওয়া'
+    bodyBn: 'টুপি জাদু দেখাল বটে, কিন্তু মাথা থেকে না খোলার শর্তটিও অটুট রইল। একই শর্ত দু-রকম ফল আনল।
+
+
+      অসুবিধা হলো—ক্যাপ্টেনের সামনে সম্মান দেখাতে বা রাতে ঘুমের সময়ও জন টুপি খুলতে পারত না। ভালো দিক হলো, **টুপি হারিয়ে যাওয়া বা চুরি হওয়ার** কোনো ভয় ছিল না।
+
+      '
+    keyIdeaBn: না খোলার শর্ত ছিল **একই সঙ্গে মন্দ** (ক্যাপ্টেন ও ঘুমে) **ও ভালো** (হারাবে না, চুরি হবে না)।
+  - id: eng-1-l2-c4
+    kind: explain
+    title: চার দিকের হাওয়া ও জনের কদর
+    visual: fig-wind-directions
+    bookPage: 9
+    bilingual:
+      lines:
+      - en: Since it was wind that sailors called for, and wind that Jon could supply he soon became very popular.
+        pronBn: সিন্স ইট ওয়াজ উইন্ড দ্যাট সেলার্স কলড ফর, অ্যান্ড উইন্ড দ্যাট জন কুড সাপ্লাই হি সুন বিকেম ভেরি পপুলার।
+        bn: নাবিকরা যেহেতু বাতাসই চাইত আর জন সেই বাতাস জোগাতে পারত, তাই সে খুব দ্রুত জনপ্রিয় হয়ে উঠল।
+      - en: When he **twisted** the cap he could **summon** the east wind and the west wind.
+        pronBn: হোয়েন হি টুইস্টেড দ্য ক্যাপ হি কুড সামন দি ইস্ট উইন্ড অ্যান্ড দ্য ওয়েস্ট উইন্ড।
+        bn: টুপিটা মোচড়ালে সে পূর্ব আর পশ্চিম দিকের বাতাস ডেকে আনতে পারত।
+      - en: He could also turn it to call both the north as well as the south wind.
+        pronBn: হি কুড অলসো টার্ন ইট টু কল বোথ দ্য নর্থ অ্যাজ ওয়েল অ্যাজ দ্য সাউথ উইন্ড।
+        bn: সে টুপি ঘুরিয়ে উত্তর এবং দক্ষিণ—দুই দিকের বাতাসও ডাকতে পারত।
+      - en: The captain would therefore never part with his **prized** sailor and let him **ashore**.
+        pronBn: দ্য ক্যাপ্টেন উড দেয়ারফোর নেভার পার্ট উইথ হিজ প্রাইজড সেলার অ্যান্ড লেট হিম অ্যাশোর।
+        bn: তাই ক্যাপ্টেন কখনোই তাঁর এই অমূল্য নাবিককে হাতছাড়া করে তীরে নামতে দিতেন না।
+      vocab:
+      - word: twisted
+        pronunciationBn: টুইস্টেড
+        meaningBn: মোচড় দেওয়া বা বাঁকানো
+        meaningEn: bent into a particular shape
+      - word: summon
+        pronunciationBn: সামন
+        meaningBn: ডেকে পাঠানো বা হাজির করা
+        meaningEn: order to appear
+      - word: prized
+        pronunciationBn: প্রাইজড
+        meaningBn: খুব মূল্যবান বা প্রিয়
+        meaningEn: very valuable
+      - word: ashore
+        pronunciationBn: অ্যাশোর
+        meaningBn: 'ডাঙায় বা তীরে (এখানে: তীরে নামা)'
+        meaningEn: come on land
+      - word: since
+        pronunciationBn: সিন্স
+        meaningBn: যেহেতু
+      - word: called for
+        pronunciationBn: কলড ফর
+        meaningBn: 'call for-এর অতীত রূপ: প্রয়োজন হওয়া বা চাওয়া'
+      - word: supply
+        pronunciationBn: সাপ্লাই
+        meaningBn: জোগান দেওয়া বা সরবরাহ করা
+      - word: popular
+        pronunciationBn: পপুলার
+        meaningBn: জনপ্রিয়
+      - word: as well as
+        pronunciationBn: অ্যাজ ওয়েল অ্যাজ
+        meaningBn: এবং তার সঙ্গে
+      - word: therefore
+        pronunciationBn: দেয়ারফোর
+        meaningBn: তাই বা সেজন্য
+      - word: part with
+        pronunciationBn: পার্ট উইথ
+        meaningBn: হাতছাড়া করা বা ছাড়তে রাজি হওয়া
+    bodyBn: 'নাবিকদের বাতাস দরকার, আর টুপি ঘুরিয়ে **পূর্ব, পশ্চিম, উত্তর ও দক্ষিণ—চার দিকের হাওয়া** ডাকতে পেরে জন সবার প্রিয় হলো।
+
+
+      কিন্তু এই ক্ষমতাই জনের স্বাধীনতা আটকে দিল। অমূল্য নাবিক চলে গেলে মুশকিল হবে বলে ক্যাপ্টেন আর তাকে **ডাঙায় নামতে দিলেন না**।
+
+      '
+    keyIdeaBn: চার দিকের হাওয়া ডেকে জন **অমূল্য নাবিক** হলো, আর সেজন্যই ক্যাপ্টেন তাকে ডাঙায় নামতে দিলেন না।
+  - id: eng-1-l2-c5
+    kind: explain
+    title: 'এক বছর এক দিন: ডাঙার জন্য টান'
+    visual: fig-wind-cap-ship
+    bookPage: 9
+    bilingual:
+      lines:
+      - en: For a year and a day, young Jon did not set foot on land.
+        pronBn: ফর আ ইয়ার অ্যান্ড আ ডে, ইয়াং জন ডিড নট সেট ফুট অন ল্যান্ড।
+        bn: এক বছর এক দিন ধরে তরুণ জন ডাঙায় পা রাখল না।
+      - en: He saw nothing but the **churning** of the waves.
+        pronBn: হি স নাথিং বাট দ্য চার্নিং অফ দ্য ওয়েভস।
+        bn: ঢেউগুলোর প্রবল আলোড়ন ছাড়া সে আর কিছুই দেখতে পেত না।
+      - en: Soon there grew in his heart a strong desire to see the land.
+        pronBn: সুন দেয়ার গ্রু ইন হিজ হার্ট আ স্ট্রং ডিজায়ার টু সি দ্য ল্যান্ড।
+        bn: শীঘ্রই তার মনে ডাঙা দেখার এক প্রবল ইচ্ছা জাগল।
+      vocab:
+      - word: churning
+        pronunciationBn: চার্নিং
+        meaningBn: তীব্রভাবে আলোড়িত বা ঘূর্ণায়মান হওয়া
+        meaningEn: moving violently
+      - word: a year and a day
+        pronunciationBn: আ ইয়ার অ্যান্ড আ ডে
+        meaningBn: লোককথায় পুরো এক বছরের চেয়েও বেশি দীর্ঘ সময়
+      - word: set foot on
+        pronunciationBn: সেট ফুট অন
+        meaningBn: কোনো জায়গায় পা রাখা
+      - word: waves
+        pronunciationBn: ওয়েভস
+        meaningBn: সমুদ্রের ঢেউ
+      - word: grew
+        pronunciationBn: গ্রু
+        meaningBn: 'grow-এর অতীত রূপ: মনে জন্ম নেওয়া বা বেড়ে ওঠা'
+      - word: strong desire
+        pronunciationBn: স্ট্রং ডিজায়ার
+        meaningBn: প্রবল ইচ্ছা
+    bodyBn: 'গল্পের [[idiom]] **for a year and a day** লোককথায় এক বছরের চেয়েও বেশি একটানা দীর্ঘ সময় বোঝায়।
+
+
+      এতদিন একটানা শুধু উত্তাল ঢেউ দেখতে দেখতেই এবার জনের মনে জাগল **চেনা ডাঙা দেখার তীব্র ইচ্ছা**।
+
+      '
+    realLifeBn: অনেক দিন নিজের ঘর ছেড়ে দূরে থাকলে হঠাৎ বাড়ির চেনা পরিবেশ দেখার জন্য মন ব্যাকুল হয়।
+    keyIdeaBn: এক বছর এক দিন শুধু ঢেউ দেখে জনের মনে এবার **ডাঙায় ফেরার প্রবল ইচ্ছা** জাগল।
+  - id: eng-1-l2-c6
+    kind: explain
+    title: দ্বিতীয় অংশের ঘটনাক্রম
+    visual: fig-story-timeline-part2
+    bookPage: 9
+    bodyBn: 'ফিকে বাক্সগুলো আগের পাঠের প্রথম অংশ, উজ্জ্বলগুলো এই পাঠের। জন কচ্ছপকে মাথায় রেখেছিল বলেই পরি দিল **হাওয়া-টুপি**, সঙ্গে শর্ত: কোনো মানুষের হাত তা খুলতে পারবে না। মায়ের সাবধানবাণী না শুনে জন সমুদ্রে গেল।
+
+
+      চার দিকের হাওয়া ডাকতে পারায় সে প্রিয় হলো, তাই ক্যাপ্টেন তাকে ছাড়লেন না। এক বছর এক দিন শুধু ঢেউ দেখে জনের মনে জাগল **ডাঙার টান**।
+
+      '
+    keyIdeaBn: হাওয়া-টুপি ও শর্ত → মায়ের কথা না শুনে সমুদ্রযাত্রা → হাওয়া ডেকে জনপ্রিয় → ক্যাপ্টেন আটকে রাখেন → ডাঙার টান।
+  assignment:
+    questions:
+    - id: eng-1-l2-q1
+      promptBn: পরি-মানুষ জনের জন্য বিশেষভাবে একটি হাওয়া-টুপিই বাছল কেন, আর মায়ের সতর্কবাণী ("No good will come of the wind cap") সত্ত্বেও পরদিনই জন কী করল? গল্পের তথ্য দিয়ে উত্তর ইংরেজিতে লেখো।
+      marks: 3
+      bookPage: 8
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-1-l2-c1
+      - eng-1-l2-c2
+      modelAnswerBn: The fairy gave Jon a wind cap in return because Jon had put him on his head like a hat to keep him safe, and sailors most desire wind. Ignoring his mother's cautions, Jon ran to the sea the next day and requested a captain to take him on his anchored ship.
+      keyPointsBn:
+      - মাথায় টুপির মতো রেখে পরিকে বাঁচানোর প্রতিদানে ও নাবিকদের বাতাসের চাহিদার কারণে টুপি পাওয়ার কথা আছে
+      - মায়ের সতর্কবাণী অগ্রাহ্য করে পরদিনই সমুদ্রে গিয়ে ক্যাপ্টেনকে অনুরোধ করার কথা ইংরেজিতে লেখা আছে
+    - id: eng-1-l2-q2
+      promptBn: টুপি না খোলার শর্তটি কেন জনের জন্য একসঙ্গে অসুবিধা ও সুবিধা দুটোই এনেছিল, আর চার দিকের বাতাস ডাকতে পারাটাই বা কীভাবে জনের ডাঙায় ফেরার পথে বাধা হয়ে দাঁড়াল? গল্পের তথ্য দিয়ে উত্তর ইংরেজিতে লেখো।
+      marks: 3
+      bookPage: 9
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-1-l2-c3
+      - eng-1-l2-c4
+      - eng-1-l2-c5
+      - eng-1-l2-c6
+      modelAnswerBn: The condition was bad because Jon could not take off the cap before his captain or at bedtime, and good because he could not lose it nor could anyone steal it. As he could summon winds from all four directions, he became prized and popular, so the captain never let him go ashore for a year and a day.
+      keyPointsBn:
+      - খারাপ দিক (ক্যাপ্টেনের সামনে ও ঘুমোতে যাওয়ার সময় না খোলা) এবং ভালো দিক (হারানো বা চুরি না হওয়া) লেখা আছে
+      - চার দিকের বাতাস ডাকার ক্ষমতায় জনপ্রিয় হওয়ায় ক্যাপ্টেন তাকে ডাঙায় নামতে দিতেন না—এই কথা আছে
+    - id: eng-1-l2-q3
+      promptBn: 'গল্পের প্রেক্ষাপটে নিচের দুটি বাক্যাংশের অর্থ বাংলায় লেখো: (ক) would have none of, (খ) part with। এরপর voyage এবং summon — এই দুটি শব্দ দিয়ে নিজের তৈরি দুটি নতুন বাক্য ইংরেজিতে লেখো।'
+      marks: 2
+      bookPage: 9
+      answerOn: any
+      kind: apply
+      covers:
+      - eng-1-l2-c2
+      - eng-1-l2-c4
+      - eng-1-l2-c5
+      modelAnswerBn: '(ক) would have none of মানে একটুও কান বা পাত্তা না দেওয়া; (খ) part with মানে হাতছাড়া করা বা নিজের কাছ থেকে ছাড়তে রাজি হওয়া। বাক্য: 1. The brave travellers began a long voyage across the sea. 2. A shepherd blew a horn to summon his sheep.'
+      keyPointsBn:
+      - would have none of ও part with-এর সঠিক বাংলা অর্থ লেখা আছে
+      - voyage ও summon শব্দ দুটি দিয়ে দুটি সঠিক নতুন ইংরেজি বাক্য লেখা আছে
+    - id: eng-1-l2-q4
+      promptBn: খাতায় মাঝখানে ডোরাকাটা হাওয়া-টুপি এঁকে চারপাশে তীর চিহ্ন দিয়ে চার দিকের বাতাসের নাম ইংরেজিতে লেখো (east wind, west wind, north wind, south wind)। ছবির নিচে টুপিটি কীভাবে কাজ করত এবং তার শর্ত কী ছিল—তা নিয়ে নিজের বানানো দুটি বাক্য ইংরেজিতে লেখো।
+      marks: 3
+      bookPage: 9
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-1-l2-c1
+      - eng-1-l2-c3
+      - eng-1-l2-c4
+      modelAnswerBn: খাতায় ডোরাকাটা টুপির ছবি ও চার দিকে তীর দিয়ে east wind, west wind, north wind ও south wind লেবেল থাকবে। নিচে বাক্য লেখা থাকবে, যেমন "Jon twisted or turned the striped cap to summon wind from any direction. No human hand could take the cap off."
+      keyPointsBn:
+      - মাঝখানে টুপি ও চার দিকের বাতাসের তীর চিহ্নসহ ছবি হাতে আঁকা আছে
+      - east, west, north, south wind ইংরেজিতে লেখা আছে
+      - বাতাস ডাকার নিয়ম ও শর্ত নিয়ে দুটি সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-1-l2-q5
+      promptBn: ধরো তুমি জাহাজে এক বছর এক দিন কাটিয়ে ফেলেছ এবং চারদিকে শুধু উত্তাল ঢেউ দেখছ। ডাঙার কোন জিনিসটির কথা তোমার সবচেয়ে বেশি মনে পড়ত আর ক্যাপ্টেনকে তুমি কীভাবে ডাঙায় নামতে রাজি করাতে? দুটি নতুন বাক্যে উত্তর ইংরেজিতে লেখো।
+      marks: 2
+      bookPage: 9
+      answerOn: any
+      kind: creative
+      covers:
+      - eng-1-l2-c1
+      - eng-1-l2-c3
+      - eng-1-l2-c4
+      - eng-1-l2-c5
+      modelAnswerBn: After watching only the churning waves for a year and a day, I would miss green fields and fresh soil on land. I would promise the captain to bring back a steady wind for his ship if he let me go ashore for one day.
+      keyPointsBn:
+      - দীর্ঘদিন সমুদ্রে থাকার পর ডাঙার কোন জিনিসের জন্য মন কেমন করত ও ক্যাপ্টেনকে কীভাবে রাজি করাত তা লেখা আছে
+      - দুটি সঠিক ও অর্থবহ ইংরেজি বাক্য লেখা আছে
+- id: eng-1-l3
+  titleBn: ঝড় আর ফিরে আসা
+  titleEn: The Storm and the Return
+  bookPages:
+  - 10
+  - 12
+  estimatedMinutes: 18
+  cards:
+  - id: eng-1-l3-c1
+    kind: explain
+    title: ডাঙা দেখে মিনতি ও স্বপ্ন
+    bookPage: 10
+    bilingual:
+      lines:
+      - en: '"Oh, let me go ashore just for one day," he begged the captain when they had sighted land.'
+        pronBn: '"ও, লেট মি গো অ্যাশোর জাস্ট ফর ওয়ান ডে," হি বেগড দ্য ক্যাপ্টেন হোয়েন দে হ্যাড সাইটেড ল্যান্ড।'
+        bn: দূরে ডাঙা দেখতে পেয়েই সে ক্যাপ্টেনের কাছে মিনতি করল, "আহা, মাত্র এক দিনের জন্য আমাকে তীরে নামতে দিন।"
+      - en: He promised he would return but the captain was unmoved.
+        pronBn: হি প্রমিস্‌ট হি উড রিটার্ন বাট দ্য ক্যাপ্টেন ওয়াজ আনমুভড।
+        bn: সে কথা দিয়েছিল যে ফিরে আসবে, কিন্তু ক্যাপ্টেন অটল রইলেন (একটুও গললেন না)।
+      - en: However, Jon could not stop dreaming of the land.
+        pronBn: হাউএভার, জন কুড নট স্টপ ড্রিমিং অফ দ্য ল্যান্ড।
+        bn: তবুও জন ডাঙার স্বপ্ন দেখা থামাতে পারল না।
+      vocab:
+      - word: ashore
+        pronunciationBn: অ্যাশোর
+        meaningBn: তীরে বা ডাঙায়
+      - word: begged
+        pronunciationBn: বেগড
+        meaningBn: 'beg-এর অতীত রূপ: কাতরভাবে মিনতি করা'
+      - word: sighted
+        pronunciationBn: সাইটেড
+        meaningBn: 'sight-এর অতীত রূপ: দূর থেকে দেখতে পাওয়া'
+      - word: promised
+        pronunciationBn: প্রমিস্‌ট
+        meaningBn: 'promise-এর অতীত রূপ: প্রতিশ্রুতি বা কথা দেওয়া'
+      - word: unmoved
+        pronunciationBn: আনমুভড
+        meaningBn: অটল বা মন না গলা
+      - word: however
+        pronunciationBn: হাউএভার
+        meaningBn: তবুও বা যা-ই হোক
+    bodyBn: 'দূর থেকে ডাঙা চোখে পড়তেই জন মাত্র এক দিনের ছুটি চাইল, ফিরে আসার প্রতিশ্রুতিও দিল।
+
+
+      কিন্তু বাতাস ডেকে জাহাজ চালানোর ভরসাকে ছাড়তে না চাওয়ায় ক্যাপ্টেন **অটল (unmoved)** রইলেন। বাইরে থেকে আটকালেও জনের মন আটকাল না—সে **ডাঙার স্বপ্ন** দেখতেই থাকল।
+
+      '
+    keyIdeaBn: ক্যাপ্টেন এক দিনের ছুটিও না দেওয়ায় জনের মন **ডাঙার স্বপ্নেই ডুবে** রইল।
+  - id: eng-1-l3-c2
+    kind: explain
+    title: ঘুমের মোচড়ে হঠাৎ ঝড়
+    visual: fig-scene-dream-squall
+    bookPage: 10
+    bilingual:
+      lines:
+      - en: One quiet afternoon, he lay fast asleep and fell to dreaming again.
+        pronBn: ওয়ান কোয়ায়েট আফটারনুন, হি লে ফাস্ট অ্যাস্লিপ অ্যান্ড ফেল টু ড্রিমিং অ্যাগেইন।
+        bn: এক শান্ত বিকেলে সে গভীর ঘুমে তলিয়ে আবার স্বপ্ন দেখতে লাগল।
+      - en: Unknown to him, the ship stood **offshore** from his old farm.
+        pronBn: আননোন টু হিম, দ্য শিপ স্টুড অফশোর ফ্রম হিজ ওল্ড ফার্ম।
+        bn: তার অজান্তেই জাহাজটি তখন তার পুরোনো খামারের পাশের সমুদ্রে (তীর থেকে একটু দূরে) দাঁড়িয়ে ছিল।
+      - en: In Jon's dream the seasons turned rapidly and as each turned, so did Jon in his bed.
+        pronBn: ইন জন্স ড্রিম দ্য সিজনস টার্নড র‍্যাপিডলি অ্যান্ড অ্যাজ ইচ টার্নড, সো ডিড জন ইন হিজ বেড।
+        bn: জনের স্বপ্নে ঋতুগুলো দ্রুত ঘুরতে লাগল, আর প্রতিটি ঋতু ঘোরার সঙ্গে সঙ্গে বিছানায় জনও ঘুরতে লাগল।
+      - en: Consequently, the cap on his head twisted round and about.
+        pronBn: কনসিকোয়েন্টলি, দ্য ক্যাপ অন হিজ হেড টুইস্টেড রাউন্ড অ্যান্ড অ্যাবাউট।
+        bn: ফলে তার মাথার টুপিটাও চারদিকে পাক খেয়ে ঘুরতে থাকল।
+      - en: It called up a **squall** from the clear sky that hit the ship without a warning.
+        pronBn: ইট কলড আপ আ স্কোয়াল ফ্রম দ্য ক্লিয়ার স্কাই দ্যাট হিট দ্য শিপ উইদাউট আ ওয়ার্নিং।
+        bn: সেটা পরিষ্কার আকাশ থেকে কোনো সতর্কতা ছাড়াই এমন এক প্রবল ঝোড়ো হাওয়া ডেকে আনল, যা জাহাজে এসে আছড়ে পড়ল।
+      vocab:
+      - word: offshore
+        pronunciationBn: অফশোর
+        meaningBn: তীর থেকে সামান্য দূরে সমুদ্রে
+        meaningEn: a little away from the sea shore
+      - word: squall
+        pronunciationBn: স্কোয়াল
+        meaningBn: হঠাৎ ওঠা প্রবল ঝোড়ো হাওয়া
+        meaningEn: a sudden, strong wind
+      - word: quiet
+        pronunciationBn: কোয়ায়েট
+        meaningBn: শান্ত বা নিস্তব্ধ
+      - word: lay
+        pronunciationBn: লে
+        meaningBn: 'lie-এর অতীত রূপ: শুয়ে থাকা'
+      - word: fast asleep
+        pronunciationBn: ফাস্ট অ্যাস্লিপ
+        meaningBn: গভীর ঘুমে মগ্ন
+      - word: fell to
+        pronunciationBn: ফেল টু
+        meaningBn: 'fall to-এর অতীত রূপ: কোনো কাজ শুরু করে দেওয়া'
+      - word: unknown to him
+        pronunciationBn: আননোন টু হিম
+        meaningBn: তার অজান্তে
+      - word: stood
+        pronunciationBn: স্টুড
+        meaningBn: 'stand-এর অতীত রূপ: দাঁড়িয়ে থাকা'
+      - word: rapidly
+        pronunciationBn: র‍্যাপিডলি
+        meaningBn: খুব দ্রুতগতিতে
+      - word: consequently
+        pronunciationBn: কনসিকোয়েন্টলি
+        meaningBn: তার ফলে বা পরিণামে
+      - word: round and about
+        pronunciationBn: রাউন্ড অ্যান্ড অ্যাবাউট
+        meaningBn: চারদিকে পাক খেয়ে ঘুরতে থাকা
+      - word: called up
+        pronunciationBn: কলড আপ
+        meaningBn: 'call up-এর অতীত রূপ: ডেকে আনা'
+    bodyBn: 'কাকতালীয়ভাবে জাহাজটা জনের পুরোনো খামারের কাছের সমুদ্রেই ছিল।
+
+
+      ঘুমে খামারের দ্রুত ঋতুবদল দেখতে দেখতে জন বিছানায় ঘুরছিল, আর তাতেই মাথার **টুপি মোচড় খেল**। ইচ্ছা করে নয়, বরং ঘুমের ঘোরেই টুপি ঘোরায় পরিষ্কার আকাশে হঠাৎ **প্রবল ঝোড়ো হাওয়া** নামল।
+
+      '
+    keyIdeaBn: ঘুমের স্বপ্নে বিছানায় পাশ ফেরায় **টুপি ঘুরে গিয়ে** পরিষ্কার আকাশেও হঠাৎ ঝড় ডাকল।
+  - id: eng-1-l3-c3
+    kind: explain
+    title: নাবিকদের ভয় ও মহাঝড়
+    visual: fig-squall-chain
+    bookPage: 10
+    bilingual:
+      lines:
+      - en: The wind had been whirling about the boat tearing the sails and **snapping** the **spars**.
+        pronBn: দ্য উইন্ড হ্যাড বিন হোয়ার্লিং অ্যাবাউট দ্য বোট টেয়ারিং দ্য সেলস অ্যান্ড স্ন্যাপিং দ্য স্পার্স।
+        bn: বাতাস নৌকাটার চারপাশে প্রবল বেগে ঘুরপাক খাচ্ছিল, পাল ছিঁড়ে দিচ্ছিল এবং মাস্তুলের দণ্ডগুলো সশব্দে ভেঙে দিচ্ছিল।
+      - en: '"It''s his fault," the sailors cried.'
+        pronBn: '"ইটস হিজ ফল্ট," দ্য সেলার্স ক্রাইড।'
+        bn: '"এটা ওরই দোষ," নাবিকরা চিৎকার করে উঠল।'
+      - en: They shouted in anger and fear and tried to rip the cap off his head.
+        pronBn: দে শাউটেড ইন অ্যাঙ্গার অ্যান্ড ফিয়ার অ্যান্ড ট্রাইড টু রিপ দ্য ক্যাপ অফ হিজ হেড।
+        bn: রাগ ও ভয়ে চেঁচিয়ে তারা ওর মাথা থেকে টুপিটা ছিঁড়ে খুলতে চেষ্টা করল।
+      - en: Well, they were unsuccessful, for it was a fairy cap.
+        pronBn: ওয়েল, দে ওয়ার আনসাকসেসফুল, ফর ইট ওয়াজ আ ফেয়ারি ক্যাপ।
+        bn: কিন্তু তারা অসফল হলো, কারণ সেটি ছিল এক পরির টুপি।
+      - en: They pulled it and twisted it and so the squall became a storm, the mightiest they had ever seen.
+        pronBn: দে পুলড ইট অ্যান্ড টুইস্টেড ইট অ্যান্ড সো দ্য স্কোয়াল বিকেম আ স্টর্ম, দ্য মাইটিয়েস্ট দে হ্যাড এভার সিন।
+        bn: তারা সেটিকে টানল ও মোচড়াল, আর তাতেই ঝোড়ো হাওয়া বদলে গেল এক মহাঝড়ে—তাদের দেখা সবচেয়ে প্রবল ঝড়।
+      vocab:
+      - word: snapping
+        pronunciationBn: স্ন্যাপিং
+        meaningBn: সশব্দে ভেঙে বা ছিঁড়ে ফেলা
+        meaningEn: hitting suddenly with a sharp noise
+      - word: spars
+        pronunciationBn: স্পার্স
+        meaningBn: পাল ধরে রাখার মজবুত কাঠের দণ্ড
+        meaningEn: strong poles used to support the sails
+      - word: whirling
+        pronunciationBn: হোয়ার্লিং
+        meaningBn: 'whirl-এর চলমান রূপ: প্রবল বেগে ঘুরপাক খাওয়া'
+      - word: tearing
+        pronunciationBn: টেয়ারিং
+        meaningBn: 'tear-এর চলমান রূপ: ছিঁড়ে ফেলা'
+      - word: sails
+        pronunciationBn: সেলস
+        meaningBn: জাহাজ বা নৌকার পাল
+      - word: fault
+        pronunciationBn: ফল্ট
+        meaningBn: দোষ বা ত্রুটি
+      - word: anger
+        pronunciationBn: অ্যাঙ্গার
+        meaningBn: রাগ বা ক্রোধ
+      - word: fear
+        pronunciationBn: ফিয়ার
+        meaningBn: ভয়
+      - word: rip
+        pronunciationBn: রিপ
+        meaningBn: টেনে ছিঁড়ে খুলে ফেলা
+      - word: for
+        pronunciationBn: ফর
+        meaningBn: 'এখানে: কারণ'
+      - word: unsuccessful
+        pronunciationBn: আনসাকসেসফুল
+        meaningBn: অসফল বা ব্যর্থ
+      - word: twisted
+        pronunciationBn: টুইস্টেড
+        meaningBn: 'twist-এর অতীত রূপ: মোচড় দেওয়া বা বাঁকানো'
+      - word: mightiest
+        pronunciationBn: মাইটিয়েস্ট
+        meaningBn: 'mighty-এর সর্বোচ্চ রূপ: সবচেয়ে প্রবল বা ভয়ংকর'
+    bodyBn: 'পাল ছিঁড়ে মাস্তুলের দণ্ড ভেঙে যাওয়ায় নাবিকরা ভয় ও রাগে জনকেই দোষী ভাবল।
+
+
+      কিন্তু পরির শর্ত অনুযায়ী মানুষের হাতে টুপি খুলবে না। উলটে তারা টানাটানি করে টুপি আরও ঘোরানোয় ছোট্ট ঝোড়ো হাওয়া পরিণত হলো **সবচেয়ে প্রবল মহাঝড়ে**।
+
+      '
+    keyIdeaBn: নাবিকরা টুপি টেনে-ঘুরিয়ে খুলতে যাওয়ায় ছোটো ঝড় বদলে গেল **মহাঝড়ে**।
+  - id: eng-1-l3-c4
+    kind: explain
+    title: ক্যাপ্টেনের রাগ ও ঝোড়ো পাক
+    bookPage: 11
+    bilingual:
+      lines:
+      - en: The captain ordered his men to bring Jon before him.
+        pronBn: দ্য ক্যাপ্টেন অর্ডার্ড হিজ মেন টু ব্রিং জন বিফোর হিম।
+        bn: ক্যাপ্টেন তাঁর লোকদের হুকুম দিলেন জনকে তাঁর সামনে নিয়ে আসতে।
+      - en: In anger, he grabbed him by the tail of his striped cap, twisted him thrice and flung him out to the sea.
+        pronBn: ইন অ্যাঙ্গার, হি গ্র্যাবড হিম বাই দ্য টেল অফ হিজ স্ট্রাইপ্‌ট ক্যাপ, টুইস্টেড হিম থ্রাইস অ্যান্ড ফ্লাং হিম আউট টু দ্য সি।
+        bn: রাগে তিনি ওর ডোরাকাটা টুপির ডগা ধরে ওকে তিনবার পাক ঘোরালেন এবং সমুদ্রে ছুড়ে ফেললেন।
+      - en: But the winds called up by the cap **spun** the ship three times around.
+        pronBn: বাট দ্য উইন্ডস কলড আপ বাই দ্য ক্যাপ স্পান দ্য শিপ থ্রি টাইমস অ্যারাউন্ড।
+        bn: কিন্তু টুপির ডাকা বাতাস জাহাজটিকেও তিন পাক ঘুরিয়ে দিল।
+      vocab:
+      - word: spun
+        pronunciationBn: স্পান
+        meaningBn: দ্রুত পাক খাওয়ানো বা ঘোরানো
+        meaningEn: turned round and round quickly
+      - word: ordered
+        pronunciationBn: অর্ডার্ড
+        meaningBn: 'order-এর অতীত রূপ: হুকুম বা আদেশ দেওয়া'
+      - word: before
+        pronunciationBn: বিফোর
+        meaningBn: 'এখানে: সামনে বা উপস্থিতিতে'
+      - word: grabbed
+        pronunciationBn: গ্র্যাবড
+        meaningBn: 'grab-এর অতীত রূপ: সজোরে খামচে ধরা'
+      - word: tail
+        pronunciationBn: টেল
+        meaningBn: টুপির পেছনের ঝুলন্ত ডগা বা লেজ
+      - word: striped
+        pronunciationBn: স্ট্রাইপ্‌ট
+        meaningBn: ডোরাকাটা দাগযুক্ত
+      - word: thrice
+        pronunciationBn: থ্রাইস
+        meaningBn: তিনবার
+      - word: flung
+        pronunciationBn: ফ্লাং
+        meaningBn: 'fling-এর অতীত রূপ: সজোরে ছুড়ে ফেলা'
+      - word: called up
+        pronunciationBn: কলড আপ
+        meaningBn: 'call up-এর অতীত রূপ: ডেকে আনা'
+    bodyBn: 'নাবিকদের পর ক্যাপ্টেন নিজেও **রাগে** জনকে ডেকে আনলেন।
+
+
+      টুপির পেছনের ডগা ধরে তিনবার ঘুরিয়ে সমুদ্রে ছুড়ে ফেলতেই টুপি আবার পাক খেল—তাতেই বাতাস **জাহাজটাকেও তিনবার ঘুরিয়ে দিল**। ক্যাপ্টেনের রাগই জাদু-টুপিটিকে আরও একবার ঘোরাল।
+
+      '
+    keyIdeaBn: রাগে ক্যাপ্টেন টুপির ডগা ধরে জনকে **সমুদ্রে ছুড়ে ফেলায়** জাহাজও তিন পাক ঘুরল।
+    visual: fig-wind-cap-storm
+  - id: eng-1-l3-c5
+    kind: explain
+    title: জলের তলায় খোলা টুপি ও বাড়ি ফেরা
+    bookPage: 11
+    bilingual:
+      lines:
+      - en: As Jon went under the waves, the cap came off his head.
+        pronBn: অ্যাজ জন ওয়েন্ট আন্ডার দ্য ওয়েভস, দ্য ক্যাপ কেম অফ হিজ হেড।
+        bn: জন ঢেউয়ের নিচে ডুবতেই টুপিটি তার মাথা থেকে খুলে এল।
+      - en: Soon the storm stopped, and Jon swam ashore.
+        pronBn: সুন দ্য স্টর্ম স্টপ্‌ট, অ্যান্ড জন সোয়্যাম অ্যাশোর।
+        bn: একটু পরেই ঝড় থেমে গেল, আর জন সাঁতরে তীরে উঠে এল।
+      - en: The cap followed him.
+        pronBn: দ্য ক্যাপ ফলোড হিম।
+        bn: টুপিটাও তার পেছন পেছন ভেসে এল।
+      - en: When he got to the land, Jon picked up the cap and ran home to his mother and farm.
+        pronBn: হোয়েন হি গট টু দ্য ল্যান্ড, জন পিক্‌ট আপ দ্য ক্যাপ অ্যান্ড র‍্যান হোম টু হিজ মাদার অ্যান্ড ফার্ম।
+        bn: ডাঙায় পৌঁছেই জন টুপিটা কুড়িয়ে নিয়ে মা ও খামারের দিকে ছুটে বাড়ি ফিরল।
+      vocab:
+      - word: waves
+        pronunciationBn: ওয়েভস
+        meaningBn: সমুদ্রের ঢেউ
+      - word: came off
+        pronunciationBn: কেম অফ
+        meaningBn: 'come off-এর অতীত রূপ: খুলে পড়া'
+      - word: swam
+        pronunciationBn: সোয়্যাম
+        meaningBn: 'swim-এর অতীত রূপ: সাঁতার কাটা'
+      - word: ashore
+        pronunciationBn: অ্যাশোর
+        meaningBn: তীরে বা ডাঙায়
+      - word: followed
+        pronunciationBn: ফলোড
+        meaningBn: 'follow-এর অতীত রূপ: পেছন পেছন আসা'
+      - word: picked up
+        pronunciationBn: পিক্‌ট আপ
+        meaningBn: 'pick up-এর অতীত রূপ: কুড়িয়ে বা তুলে নেওয়া'
+    bodyBn: 'পরির শর্ত ছিল **কোনো মানুষের হাত** টুপি খুলতে পারবে না। কিন্তু সমুদ্রের ঢেউ তো মানুষের হাত নয়—তাই জলের তলায় ডুবতেই টুপি মাথা থেকে খুলে গেল।
+
+
+      এর পরেই ঝড় থামল। জন সাঁতরে তীরে উঠল, পিছু পিছু আসা টুপি তুলে সে **মা ও খামারে** ফিরল।
+
+      '
+    keyIdeaBn: মানুষের হাত নয়, **সমুদ্রের ঢেউয়ের নিচে** টুপি খুলে গেল; ঝড় থামল আর জন বাড়ি ফিরল।
+    visual: fig-scene-flung-sea
+  - id: eng-1-l3-c6
+    kind: explain
+    title: শীতের দিনে টুপি ফেরত দেওয়া
+    bookPage: 11
+    bilingual:
+      lines:
+      - en: Again in the winter, when the snow lay heavy on the fields, he began to dream of the sea.
+        pronBn: অ্যাগেইন ইন দ্য উইন্টার, হোয়েন দ্য স্নো লে হেভি অন দ্য ফিল্ডস, হি বিগ্যান টু ড্রিম অফ দ্য সি।
+        bn: আবার শীতকালে, মাঠে যখন পুরু বরফ জমে রইল, সে সমুদ্রের স্বপ্ন দেখতে শুরু করল।
+      - en: Jon went to the **wardrobe**, got out the fairy cap and stared at it for a long moment.
+        pronBn: জন ওয়েন্ট টু দ্য ওয়ারড্রোব, গট আউট দ্য ফেয়ারি ক্যাপ অ্যান্ড স্টেয়ার্ড অ্যাট ইট ফর আ লং মোমেন্ট।
+        bn: জন জামাকাপড়ের আলমারির কাছে গিয়ে পরির টুপিটা বের করল এবং অনেকক্ষণ ধরে তার দিকে তাকিয়ে রইল।
+      - en: '**Tucking** it in his shirt, he ran out to the field.'
+        pronBn: টাকিং ইট ইন হিজ শার্ট, হি র‍্যান আউট টু দ্য ফিল্ড।
+        bn: জামার ভেতর সেটি গুঁজে নিয়ে সে মাঠের দিকে দৌড়ে গেল।
+      - en: He placed the wind cap under a stone where he knew the fairy man would find it.
+        pronBn: হি প্লেস্‌ট দ্য উইন্ড ক্যাপ আন্ডার আ স্টোন হোয়্যার হি নিউ দ্য ফেয়ারি ম্যান উড ফাইন্ড ইট।
+        bn: সে হাওয়া-টুপিটি একটি পাথরের নিচে রাখল, যেখানে পরি-মানুষ সেটি খুঁজে পাবে বলে সে জানত।
+      - en: Then he left again for the seas.
+        pronBn: দেন হি লেফট অ্যাগেইন ফর দ্য সিস।
+        bn: তারপর সে আবার সমুদ্রের উদ্দেশে রওনা দিল।
+      vocab:
+      - word: wardrobe
+        pronunciationBn: ওয়ারড্রোব
+        meaningBn: জামাকাপড় রাখার বড়ো আলমারি
+        meaningEn: a large cupboard for hanging clothes
+      - word: tucking
+        pronunciationBn: টাকিং
+        meaningBn: ভাঁজ করে বা গুঁজে গুছিয়ে রাখা
+        meaningEn: folding and putting in place for a neat look
+      - word: snow
+        pronunciationBn: স্নো
+        meaningBn: বরফ বা তুষার
+      - word: lay heavy
+        pronunciationBn: লে হেভি
+        meaningBn: 'lie heavy-এর অতীত রূপ: পুরু হয়ে জমে থাকা'
+      - word: got out
+        pronunciationBn: গট আউট
+        meaningBn: 'get out-এর অতীত রূপ: বের করে আনা'
+      - word: stared
+        pronunciationBn: স্টেয়ার্ড
+        meaningBn: 'stare-এর অতীত রূপ: একদৃষ্টে তাকিয়ে থাকা'
+      - word: moment
+        pronunciationBn: মোমেন্ট
+        meaningBn: মুহূর্ত বা কিছুক্ষণ সময়
+      - word: placed
+        pronunciationBn: প্লেস্‌ট
+        meaningBn: 'place-এর অতীত রূপ: সাবধানে রাখা'
+      - word: left
+        pronunciationBn: লেফট
+        meaningBn: 'leave-এর অতীত রূপ: রওনা দেওয়া বা চলে যাওয়া'
+    bodyBn: 'শীতে মাঠ বরফে ঢাকতেই জন আবার সমুদ্রের স্বপ্ন দেখতে শুরু করল।
+
+
+      গল্পে কারণ সরাসরি বলা নেই, তবে ঘটনা থেকে বোঝা যায়: টুপির জন্যই সে জাহাজে বন্দি ছিল ও ঝড় উঠেছিল। তাই জন টুপিটি মাঠের পাথরের নিচে **পরির জন্য রেখে** **জাদু ছাড়াই** সমুদ্রে গেল।
+
+      '
+    realLifeBn: সহজ শর্টকাটের চেয়ে নিজের পরিশ্রম ও স্বাধীনতাই শেষ পর্যন্ত শান্তি এনে দেয়।
+    keyIdeaBn: টুপি বিপদ ডাকে বুঝেই জন সেটি **পরিকে ফেরত দিল** এবং জাদু ছাড়াই সমুদ্রে পাড়ি দিল।
+    visual: fig-scene-cap-under-stone
+  - id: eng-1-l3-c7
+    kind: explain
+    title: 'নতুন নাম: ক্যাপ্টেন টার্টল'
+    bookPage: 12
+    bilingual:
+      lines:
+      - en: For the rest of his life, Jon spent half the year on a ship and half on the shore till at last he owned his own boat and a hundred acre farm land.
+        pronBn: ফর দ্য রেস্ট অফ হিজ লাইফ, জন স্পেন্ট হাফ দ্য ইয়ার অন আ শিপ অ্যান্ড হাফ অন দ্য শোর টিল অ্যাট লাস্ট হি ওন্ড হিজ ওন বোট অ্যান্ড আ হানড্রেড একর ফার্ম ল্যান্ড।
+        bn: জীবনের বাকি সময় জন বছরের অর্ধেকটা কাটাত জাহাজে আর বাকি অর্ধেক ডাঙায়, যতদিন না অবশেষে সে নিজের নৌকা ও একশো একর খামারজমির মালিক হলো।
+      - en: From then on he came to be known as Captain Turtle for he was as much at home on the water as he was on the land.
+        pronBn: ফ্রম দেন অন হি কেম টু বি নোন অ্যাজ ক্যাপ্টেন টার্টল ফর হি ওয়াজ অ্যাজ মাচ অ্যাট হোম অন দ্য ওয়াটার অ্যাজ হি ওয়াজ অন দ্য ল্যান্ড।
+        bn: তখন থেকেই সে ক্যাপ্টেন টার্টল নামে পরিচিত হলো, কারণ জলে সে যতটা স্বচ্ছন্দ ছিল, ডাঙাতেও ঠিক ততটাই।
+      vocab:
+      - word: for the rest of
+        pronunciationBn: ফর দ্য রেস্ট অফ
+        meaningBn: বাকি পুরো সময়ের জন্য
+      - word: spent
+        pronunciationBn: স্পেন্ট
+        meaningBn: 'spend-এর অতীত রূপ: সময় কাটানো'
+      - word: till at last
+        pronunciationBn: টিল অ্যাট লাস্ট
+        meaningBn: যতদিন না অবশেষে
+      - word: owned
+        pronunciationBn: ওন্ড
+        meaningBn: 'own-এর অতীত রূপ: মালিক হওয়া'
+      - word: acre
+        pronunciationBn: একর
+        meaningBn: জমি মাপার একটি একক
+      - word: for
+        pronunciationBn: ফর
+        meaningBn: 'এখানে: কারণ'
+      - word: came to be known as
+        pronunciationBn: কেম টু বি নোন অ্যাজ
+        meaningBn: নতুন নামে পরিচিত হয়ে ওঠা
+      - word: at home on
+        pronunciationBn: অ্যাট হোম অন
+        meaningBn: নিজের বাড়ির মতো স্বচ্ছন্দ ও অভ্যস্ত হওয়া
+    bodyBn: 'জাদু-টুপির বদলে নিজের পরিশ্রমে জন শেষমেশ **জল ও ডাঙার ভারসাম্য** পেল। বছরের অর্ধেক সমুদ্রে ও অর্ধেক খামারে কাটিয়ে সে নিজের নৌকা ও একশো একর জমি গড়ল।
+
+
+      কচ্ছপ যেমন জল ও ডাঙায় সমান স্বচ্ছন্দ, জনও তেমনি দুই জগতেই আপন—তাই তার নাম হলো **Captain Turtle**।
+
+      '
+    keyIdeaBn: নিজের চেষ্টায় জল ও ডাঙায় **সমান স্বচ্ছন্দ** হয়ে জন পেল **Captain Turtle** নাম।
+    visual: fig-scene-captain-turtle
+  - id: eng-1-l3-c8
+    kind: explain
+    title: 'তৃতীয় অংশ: পুরো গল্প এক নজরে'
+    visual: fig-story-timeline-part3
+    bookPage: 12
+    bodyBn: 'এখন পুরো গল্পটা পড়া শেষ: ফিকে বাক্সে প্রথম দুই অংশ, উজ্জ্বলগুলো এই পাঠের। ক্যাপ্টেন ছুটি দিলেন না, স্বপ্নে পাশ ফেরায় টুপি ঘুরে উঠল **ঝড়**; নাবিকদের টানাটানিতে তা হলো মহাঝড়।
+
+
+      ক্যাপ্টেন জনকে সমুদ্রে ছুড়ে ফেলতেই টুপি খুলে গেল, ঝড় থামল, জন বাড়ি ফিরল। শীতে টুপিটা পাথরের নিচে রেখে সে আবার সমুদ্রে গেল, আর জলে-ডাঙায় সমান স্বচ্ছন্দ বলে নাম পেল **Captain Turtle**।
+
+      '
+    keyIdeaBn: ছুটি না পাওয়া → স্বপ্নে টুপি ঘুরে ঝড় → সমুদ্রে ফেলা, টুপি খোলা → টুপি ফেরত → Captain Turtle।
+  assignment:
+    questions:
+    - id: eng-1-l3-q1
+      promptBn: ক্যাপ্টেনের কাছে এক দিনের ছুটি না পাওয়ার পর জনের ঘুমের স্বপ্ন থেকে কীভাবে জাহাজে মহাঝড় উঠে এল—কারণ ও ফলের ধাপগুলো পরপর সাজিয়ে গল্পের তথ্যসহ উত্তর ইংরেজিতে লেখো।
+      marks: 3
+      bookPage: 10
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-1-l3-c1
+      - eng-1-l3-c2
+      - eng-1-l3-c3
+      - eng-1-l3-c8
+      modelAnswerBn: After sighting land, the captain stayed unmoved, so Jon kept dreaming of the land. While sleeping offshore from his old farm, Jon turned in his bed as seasons turned rapidly in his dream, twisting his cap and calling up a squall. When the frightened sailors tried to rip the cap off by pulling and twisting it, the squall became the mightiest storm.
+      keyPointsBn:
+      - ক্যাপ্টেন ছুটি না দেওয়ায় জন ঘুমেও ডাঙার স্বপ্ন দেখছিল—তা লেখা আছে
+      - স্বপ্নে ঋতু দ্রুত ঘোরায় বিছানায় পাশ ফেরা ও টুপি ঘুরে squall ওঠার কথা লেখা আছে
+      - নাবিকরা টুপি টেনে মোচড়ানোয় ঝড়টি মহাঝড়ে পরিণত হওয়ার কথা ইংরেজিতে লেখা আছে
+    - id: eng-1-l3-q2
+      promptBn: (ক) ক্যাপ্টেন জনকে সমুদ্রে ছুড়ে ফেলার পর কীভাবে পরির সতর্কবাণী না ভেঙেও মাথা থেকে টুপি খুলে গেল? (খ) গল্পের ঘটনা থেকে কী বোঝা যায়—বাড়ি ফিরে শীতকালে জন আবার সমুদ্রে যাওয়ার আগে কেন টুপিটি পাথরের নিচে রেখে গেল? উত্তর ইংরেজিতে লেখো।
+      marks: 3
+      bookPage: 11
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-1-l3-c4
+      - eng-1-l3-c5
+      - eng-1-l3-c6
+      - eng-1-l3-c7
+      modelAnswerBn: (a) The fairy's warning was that no human hand could take off the cap, so when Jon went under the sea waves, the cap came off his head on its own. (b) From the story we see that the magic cap had caused storms and kept him from living freely, so Jon tucked it in his shirt and placed it under a stone for the fairy before going back to sea on his own.
+      keyPointsBn:
+      - মানুষের হাত নয়, সমুদ্রের ঢেউয়ের নিচে ডোবায় টুপি খুলে যাওয়ার কথা লেখা আছে
+      - ঝড় ও অশান্তি এড়িয়ে জাদু ছাড়া স্বাধীনভাবে সমুদ্রে যেতে পাথরের নিচে টুপি রেখে যাওয়ার কারণ লেখা আছে
+    - id: eng-1-l3-q3
+      promptBn: গল্পে at home on কথাটির অর্থ কী তা বাংলায় লেখো। এরপর নিচের শব্দগুলো থেকে যেকোনো দুটি বেছে নিয়ে—unmoved, flung, stared, owned—দুটি সম্পূর্ণ নতুন বাক্য ইংরেজিতে লেখো।
+      marks: 2
+      bookPage: 12
+      answerOn: any
+      kind: apply
+      covers:
+      - eng-1-l3-c1
+      - eng-1-l3-c4
+      - eng-1-l3-c6
+      - eng-1-l3-c7
+      modelAnswerBn: 'at home on মানে কোনো জায়গায় নিজের বাড়ির মতো স্বচ্ছন্দ ও অভ্যস্ত হওয়া (যেমন জন জল ও ডাঙা দুই জায়গাতেই স্বচ্ছন্দ ছিল)। বাক্য: 1. The boy stared at the tall snow-covered trees outside his window. 2. My grandfather owned a small green orchard near our village.'
+      keyPointsBn:
+      - at home on-এর সঠিক বাংলা অর্থ (স্বচ্ছন্দ বা অভ্যস্ত হওয়া) লেখা আছে
+      - unmoved, flung, stared বা owned-এর মধ্যে দুটি শব্দ দিয়ে দুটি নতুন সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-1-l3-q4
+      promptBn: স্বপ্নে ঋতু বদল থেকে শুরু করে ক্যাপ্টেনের রাগে জনকে সমুদ্রে ছুড়ে ফেলা ও জাহাজের তিন পাক ঘোরা পর্যন্ত কারণ-ফলের ধাপগুলো খাতায় তীর চিহ্ন দিয়ে একটি প্রবাহচিত্র (chain flowchart) এঁকে দেখাও। প্রতিটি ধাপে ইংরেজিতে মূল শব্দ লেখো।
+      marks: 3
+      bookPage: 10
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-1-l3-c2
+      - eng-1-l3-c3
+      - eng-1-l3-c4
+      modelAnswerBn: 'খাতায় তীর চিহ্নসহ ধাপে ধাপে প্রবাহচিত্র আঁকা থাকবে: dreamt of seasons -> turned in bed -> cap twisted -> squall hit ship -> sailors pulled cap -> mightiest storm -> captain flung Jon into sea -> winds spun ship three times.'
+      keyPointsBn:
+      - তীর চিহ্নসহ কারণ-ফলের ধারাবাহিক প্রবাহচিত্র হাতে আঁকা আছে
+      - স্বপ্নে পাশ ফেরা, squall, নাবিকদের টানাটানি, মহাঝড় ও সমুদ্রে ফেলার ধাপ ইংরেজিতে লেখা আছে
+    - id: eng-1-l3-q5
+      promptBn: 'ধরো তীরে ওঠার পর শীতকালে জন যদি টুপিটি পরির কাছে ফিরিয়ে না দিয়ে আবার মাথায় পরে সমুদ্রে যেত, তবে তার জীবন কেমন হতো বলে তুমি মনে করো? দুটি নতুন বাক্যে তোমার ভাবনা ইংরেজিতে লেখো। (শুরুটা এভাবে করতে পারো: With the cap, Jon would … / He would not …)'
+      marks: 2
+      bookPage: 12
+      answerOn: any
+      kind: creative
+      covers:
+      - eng-1-l3-c5
+      - eng-1-l3-c6
+      - eng-1-l3-c7
+      modelAnswerBn: If Jon had worn the magic cap back to sea in winter, another dream could have twisted it and raised a fierce storm again. He would never have been free to own his own boat and divide his year peacefully between water and land.
+      keyPointsBn:
+      - টুপি না ফেরালে আবার ঝড় বা পরাধীনতার ঝুঁকি থাকত—নিজের কল্পনায় যুক্তি লেখা আছে
+      - দুটি সঠিক ও অর্থবহ ইংরেজি বাক্য লেখা আছে
+- id: eng-1-l4
+  titleBn: 'পুরো গল্প: চরিত্র, ভাব ও বিপরীত শব্দ'
+  titleEn: 'Full Story: Characters, Theme and Antonyms'
+  bookPages:
+  - 6
+  - 15
+  estimatedMinutes: 15
+  cards:
+  - id: eng-1-l4-c1
+    kind: explain
+    title: পুরো গল্পের ঘটনাক্রম
+    visual: fig-story-timeline
+    bookPage: 6
+    bodyBn: 'পুরো গল্পটি তিনটি স্পষ্ট ধাপে এগিয়েছে। **শুরুতে** খামারে কাজ করতে গিয়ে জন এক কচ্ছপকে বাঁচায়, আর পরি তার ইচ্ছা বুঝে জাদু-টুপি দেয়।
+
+
+      **মাঝখানে** মায়ের বারণ না শুনে সমুদ্রে পাড়ি দিয়ে টুপি ঘুরিয়ে বাতাস ডেকে সে প্রিয় হয়, কিন্তু ডাঙায় নামতে না পেরে স্বপ্নে **ঝড়** ওঠে ও টুপি খুলে যায়। **শেষে** টুপি ফেরত দিয়ে সে নিজের চেষ্টায় নাবিক ও চাষি হয়।
+
+      '
+    keyIdeaBn: কচ্ছপ বাঁচানো → জাদু-টুপি ও ঝড় → টুপি ফেরত দিয়ে নিজের চেষ্টায় সাফল্য—এই তিন ধাপে গল্প।
+  - id: eng-1-l4-c2
+    kind: explain
+    title: গল্পের চার চরিত্র ও তাদের স্বভাব
+    visual: fig-characters
+    bookPage: 12
+    bilingual:
+      lines:
+      - en: He picked the turtle up and set it on his head where he knew it would be safe.
+        pronBn: হি পিক্‌ট দ্য টার্টল আপ অ্যান্ড সেট ইট অন হিজ হেড হোয়্যার হি নিউ ইট উড বি সেফ।
+        bn: '**জন (বাধ্য ও দয়ালু):** প্রাণ বাঁচাতে সে ছোট্ট কচ্ছপটিকে নিজের মাথায় নিরাপদে রেখেছিল।'
+      - en: '"Child, what do you know of sailing?" she would say.'
+        pronBn: '"চাইল্ড, হোয়াট ডু ইউ নো অফ সেলিং?" শি উড সে।'
+        bn: '**মা (সতর্ক):** অচেনা সমুদ্র থেকে বাঁচাতে তিনি ছেলেকে খামারের কাজের কথাই মনে করাতেন।'
+      - en: '"I thank you for your kindness, tell me your heart''s desire and I''ll grant it to you for saving my life," said the fairy.'
+        pronBn: '"আই থ্যাঙ্ক ইউ ফর ইয়োর কাইন্ডনেস, টেল মি ইয়োর হার্টস ডিজায়ার অ্যান্ড আইল গ্র্যান্ট ইট টু ইউ ফর সেভিং মাই লাইফ," সেড দ্য ফেয়ারি।'
+        bn: '**সবুজ পরি-মানুষ (কৃতজ্ঞ):** উপকার মনে রেখে সে জনের মনের ইচ্ছা পূরণ করেছিল।'
+      - en: The captain would therefore never part with his **prized** sailor and let him **ashore**.
+        pronBn: দ্য ক্যাপ্টেন উড দেয়ারফোর নেভার পার্ট উইথ হিজ প্রাইজড সেলার অ্যান্ড লেট হিম অ্যাশোর।
+        bn: '**ক্যাপ্টেন (স্বার্থপর ও রাগী):** নিজের সুবিধার জন্য মূল্যবান জনকে তিনি কখনোই ডাঙায় নামতে দেননি।'
+      vocab:
+      - word: prized
+        pronunciationBn: প্রাইজড
+        meaningBn: খুব মূল্যবান বা প্রিয়
+        meaningEn: very valuable
+      - word: ashore
+        pronunciationBn: অ্যাশোর
+        meaningBn: 'ডাঙায় বা তীরে (এখানে: তীরে নামা)'
+        meaningEn: come on land
+      - word: set it on
+        pronunciationBn: সেট ইট অন
+        meaningBn: কোনো কিছুর ওপর বসিয়ে রাখা
+      - word: kindness
+        pronunciationBn: কাইন্ডনেস
+        meaningBn: দয়া বা সহানুভূতি
+      - word: heart's desire
+        pronunciationBn: হার্টস ডিজায়ার
+        meaningBn: মনের গভীর ইচ্ছা
+      - word: grant
+        pronunciationBn: গ্র্যান্ট
+        meaningBn: মঞ্জুর করা বা পূরণ করে দেওয়া
+      - word: therefore
+        pronunciationBn: দেয়ারফোর
+        meaningBn: তাই বা সেজন্য
+      - word: part with
+        pronunciationBn: পার্ট উইথ
+        meaningBn: হাতছাড়া করা বা ছাড়তে রাজি হওয়া
+    bodyBn: 'গল্পের প্রতিটি চরিত্রের স্বভাব ফুটে ওঠে তাদের কাজে ও কথায়। মা সতর্ক করলেও সমুদ্রের টানে জন জাদু-টুপির ভরসায় ছুটেছিল।
+
+
+      পরি কৃতজ্ঞতা দেখিয়েছে, কিন্তু শর্ত রাখতে ভোলেনি; আর ক্যাপ্টেন **নিজের লাভ** বড়ো করে দেখেছেন। শেষে টুপি ফেরত দেওয়ার মধ্য দিয়ে **জনের পরিণত বোধ** প্রকাশ পায়।
+
+      '
+    keyIdeaBn: জনের দয়া, মায়ের সতর্কতা, পরির কৃতজ্ঞতা ও ক্যাপ্টেনের স্বার্থপরতা—এই চার চরিত্রে গল্প পূর্ণ হয়।
+  - id: eng-1-l4-c3
+    kind: explain
+    title: ইচ্ছার সঙ্গে শর্ত আর জল-ডাঙার ভারসাম্য
+    bookPage: 12
+    bodyBn: 'গল্পের মূল ভাব হলো **জাদুর সহজ পথ বনাম বাস্তবের ভারসাম্য**।
+
+
+      হাওয়া-টুপি জনের সমুদ্রে যাওয়ার ইচ্ছা মেটালেও না-খোলার শর্তই তাকে আটকে ফেলেছিল—সমুদ্রে থেকে সে ডাঙার জন্য ব্যাকুল হলো, আবার ডাঙায় ফিরে সমুদ্রের স্বপ্ন দেখল। তাই টুপি ফিরিয়ে **নিজের পরিশ্রমে জল ও ডাঙা দুটোকেই আপন করে নেওয়াই** আসল শিক্ষা।
+
+      '
+    realLifeBn: পড়াশোনা ও খেলাধুলা বা শখ—একটাকে বাদ না দিয়ে দুটোর মধ্যে ভারসাম্য রাখাই সবচেয়ে ভালো।
+    keyIdeaBn: জাদু-উপহার নয়, **নিজের পরিশ্রম ও ভারসাম্যেই** দুই ভালোবাসাকে একসঙ্গে পাওয়া যায়।
+  - id: eng-1-l4-c4
+    kind: explain
+    title: কেন জনের নাম হলো "Captain Turtle"
+    bookPage: 12
+    bilingual:
+      lines:
+      - en: From then on he came to be known as Captain Turtle for he was as much at home on the water as he was on the land.
+        pronBn: ফ্রম দেন অন হি কেম টু বি নোন অ্যাজ ক্যাপ্টেন টার্টল ফর হি ওয়াজ অ্যাজ মাচ অ্যাট হোম অন দ্য ওয়াটার অ্যাজ হি ওয়াজ অন দ্য ল্যান্ড।
+        bn: তখন থেকেই সে ‘ক্যাপ্টেন টার্টল’ নামে পরিচিত হলো, কারণ জলে সে যতটা স্বচ্ছন্দ ছিল, ডাঙাতেও ঠিক ততটাই।
+      vocab:
+      - word: came to be known as
+        pronunciationBn: কেম টু বি নোন অ্যাজ
+        meaningBn: নতুন নামে পরিচিত হয়ে ওঠা
+      - word: at home on
+        pronunciationBn: অ্যাট হোম অন
+        meaningBn: নিজের বাড়ির মতো স্বচ্ছন্দ ও অভ্যস্ত হওয়া
+    bodyBn: 'গল্পেই কারণটি স্পষ্ট: জন **জলে যেমন স্বচ্ছন্দ, ডাঙাতেও তেমনই** (as much at home on the water as on the land)। কচ্ছপও জলে সাঁতরায় আবার ডাঙায় হাঁটে।
+
+
+      বছরের অর্ধেক জাহাজে ও অর্ধেক খামারে কাটিয়ে জন নিজের নৌকা ও একশো একর জমি গড়ল—আর শুরুটাও হয়েছিল **কচ্ছপকে বাঁচিয়েই**।
+
+      '
+    keyIdeaBn: কচ্ছপের মতো **জল ও ডাঙা দুই জায়গাতেই স্বচ্ছন্দ** বলে, আর নিজের নৌকার মালিক বলে, তার নাম **Captain Turtle**।
+  - id: eng-1-l4-c5
+    kind: explain
+    title: 'বিপরীত শব্দ: Antonyms ও উপসর্গ'
+    bookPage: 15
+    bilingual:
+      lines:
+      - en: Then with a **blink**, the fairy man disappeared leaving a striped cap behind.
+        pronBn: দেন উইথ আ ব্লিঙ্ক, দ্য ফেয়ারি ম্যান ডিসঅ্যাপিয়ার্ড লিভিং আ স্ট্রাইপ্‌ট ক্যাপ বিহাইন্ড।
+        bn: এই বাক্যে appear-এর আগে dis- উপসর্গ ও -ed যুক্ত হয়ে তৈরি হয়েছে disappeared (অদৃশ্য হয়ে যাওয়া)।
+      - en: Well, they were unsuccessful, for it was a fairy cap.
+        pronBn: ওয়েল, দে ওয়ার আনসাকসেসফুল, ফর ইট ওয়াজ আ ফেয়ারি ক্যাপ।
+        bn: এখানে successful-এর আগে un- উপসর্গ বসে তৈরি হয়েছে unsuccessful (অসফল বা ব্যর্থ)।
+      - en: Unknown to him, the ship stood **offshore** from his old farm.
+        pronBn: আননোন টু হিম, দ্য শিপ স্টুড অফশোর ফ্রম হিজ ওল্ড ফার্ম।
+        bn: এখানে known-এর আগে un- উপসর্গ বসে তৈরি হয়েছে unknown (অজানা)।
+      - en: Now that was both bad and good.
+        pronBn: নাউ দ্যাট ওয়াজ বোথ ব্যাড অ্যান্ড গুড।
+        bn: আলাদা শব্দেও বিপরীত হয়—যেমন bad (মন্দ) ও good (ভালো)।
+      vocab:
+      - word: blink
+        pronunciationBn: ব্লিঙ্ক
+        meaningBn: চোখের পলক ফেলা
+        meaningEn: open and shut the eyes very quickly
+      - word: offshore
+        pronunciationBn: অফশোর
+        meaningBn: তীর থেকে সামান্য দূরে সমুদ্রে
+        meaningEn: a little away from the sea shore
+      - word: disappeared
+        pronunciationBn: ডিসঅ্যাপিয়ার্ড
+        meaningBn: 'dis- + appear-এর অতীত রূপ: অদৃশ্য হয়ে যাওয়া'
+      - word: leaving
+        pronunciationBn: লিভিং
+        meaningBn: 'leave-এর চলমান রূপ: পেছনে রেখে যাওয়া'
+      - word: for
+        pronunciationBn: ফর
+        meaningBn: 'এখানে: কারণ'
+      - word: unsuccessful
+        pronunciationBn: আনসাকসেসফুল
+        meaningBn: 'un- + successful: অসফল বা ব্যর্থ'
+      - word: unknown
+        pronunciationBn: আননোন
+        meaningBn: 'un- + known: অজানা'
+    bodyBn: 'যে শব্দের অর্থ মূল শব্দের ঠিক উলটো, তাকে ইংরেজিতে **Antonym** ([[antonym]]) বলে।
+
+
+      দুইভাবে বিপরীত শব্দ তৈরি হয়। প্রথমত, শব্দের আগে **dis-**, **un-** বা **im-** এর মতো [[prefix]] জুড়ে (যেমন appear ↔ disappear, known ↔ unknown, kind ↔ unkind, possible ↔ impossible)। দ্বিতীয়ত, সম্পূর্ণ আলাদা শব্দে (যেমন heavy ↔ light, tiny ↔ huge, quiet ↔ noisy)।
+
+      '
+    keyIdeaBn: '**dis-**, **un-** বা **im-** উপসর্গ বসিয়ে অথবা সম্পূর্ণ আলাদা শব্দে **Antonym** (বিপরীত শব্দ) তৈরি হয়।'
+  assignment:
+    questions:
+    - id: eng-1-l4-q1
+      promptBn: '(ক) গল্পে মা এবং ক্যাপ্টেন—দুজনেই জনকে নিজের কাছে আটকে রাখতে চেয়েছিলেন। দুজনের কারণ কীভাবে আলাদা ছিল? (খ) সব শেষে জাদু-টুপি ছাড়াই জন কীভাবে "Captain Turtle" হয়ে উঠল? গল্পের তথ্য দিয়ে প্রতিটির উত্তর এক-দুটি বাক্যে ইংরেজিতে লেখো। (দরকার হলে এই শব্দগুলো নাও: care = যত্ন, unknown = অচেনা, own benefit = নিজের লাভ, half the year = বছরের অর্ধেক)'
+      marks: 3
+      bookPage: 12
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-1-l4-c2
+      - eng-1-l4-c4
+      modelAnswerBn: Jon's mother kept him on the farm out of care because he knew the soil and seasons, not the sea. In contrast, the captain never let him ashore for his own benefit because Jon could summon wind. Later, without the magic cap, Jon spent half the year on a ship and half on shore, owned his boat and farm, and became known as Captain Turtle for being equally at home on water and land.
+      keyPointsBn:
+      - মা জনের ভালোর জন্য (যত্ন, বা সমুদ্র অচেনা বলে) বারণ করেছিলেন, আর ক্যাপ্টেন নিজের লাভে (জন বাতাস ডাকতে পারত বলে) আটকেছিলেন—এই পার্থক্য লেখা আছে
+      - বছরের অর্ধেক জাহাজে ও অর্ধেক ডাঙায় কাটিয়ে জলে-স্থলে স্বচ্ছন্দ হওয়ার ফলেই Captain Turtle নাম—তা লেখা আছে
+    - id: eng-1-l4-q2
+      promptBn: জাদুর সহজ উপহার না কি নিজের পরিশ্রম—কোনটি জনকে সত্যিকারের সুখ ও স্বাধীনতা দিল? গল্পের অন্তত দুটি ঘটনার উদাহরণ দিয়ে বাংলা বা ইংরেজিতে নিজের ভাষায় বুঝিয়ে লেখো।
+      marks: 2
+      bookPage: 12
+      answerOn: any
+      kind: core
+      covers:
+      - eng-1-l4-c1
+      - eng-1-l4-c3
+      modelAnswerBn: নিজের পরিশ্রমই জনকে সত্যিকারের সুখ ও স্বাধীনতা দিল। জাদু-টুপির শর্তের কারণে সে এক বছর এক দিন ডাঙায় নামতে পারেনি এবং স্বপ্নে টুপি ঘুরে ঝড় উঠেছিল। শেষে টুপি ফেরত দিয়ে সে নিজের চেষ্টায় বছরের অর্ধেক সমুদ্রে ও অর্ধেক খামারে কাজ করে নৌকা ও জমি গড়ল—যা দেখায় যে জাদুর চেয়ে নিজের চেষ্টায় ভারসাম্যই আসল।
+      keyPointsBn:
+      - জাদু-টুপির শর্তে বন্দি হওয়া বা ঝড় ওঠার অন্তত একটি উদাহরণ আছে
+      - নিজের পরিশ্রমে জল ও ডাঙার ভারসাম্য ও সাফল্যের কথা লেখা আছে
+    - id: eng-1-l4-q3
+      promptBn: 'নিচের চারটি শব্দের antonym (বিপরীত শব্দ) লেখো: appeared, successful, known, heavy। এরপর তোমার তৈরি যেকোনো দুটি বিপরীত শব্দ দিয়ে দুটি সম্পূর্ণ নতুন বাক্য ইংরেজিতে খাতায় লেখো।'
+      marks: 3
+      bookPage: 15
+      answerOn: paper
+      kind: apply
+      covers:
+      - eng-1-l4-c5
+      modelAnswerBn: 'Antonyms: appeared -> disappeared, successful -> unsuccessful, known -> unknown, heavy -> light. Sentences: 1. The dark clouds disappeared when the sun came out. 2. My schoolbag felt light after I took out the heavy books.'
+      keyPointsBn:
+      - চারটি শব্দের সঠিক antonym (disappeared, unsuccessful, unknown, light) লেখা আছে
+      - এর মধ্যে দুটি বিপরীত শব্দ ব্যবহার করে দুটি সঠিক নতুন ইংরেজি বাক্য লেখা আছে
+    - id: eng-1-l4-q4
+      promptBn: খাতায় গল্পের তিনটি মূল ধাপ (Part 1, Part 2, Part 3) তীর চিহ্ন দিয়ে একটি সহজ timeline এঁকে দেখাও। প্রতিটি ধাপে গল্পের চার চরিত্রের (Jon, Mother, Fairy man, Captain) সংশ্লিষ্ট চরিত্র ও মূল ঘটনার নাম ইংরেজি লেবেলে লেখো।
+      marks: 3
+      bookPage: 6
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-1-l4-c1
+      - eng-1-l4-c2
+      modelAnswerBn: খাতায় তিনটি ধাপের timeline আঁকা থাকবে—Part 1 (Mother warns Jon, Jon saves turtle, Fairy man reads heart), Part 2 (Wind cap with warning, Captain never lets Jon ashore), Part 3 (Dream squall, Jon returns cap, Captain Turtle on boat and farm).
+      keyPointsBn:
+      - তিনটি ধাপের timeline তীর চিহ্নসহ হাতে আঁকা আছে
+      - চরিত্রের নাম ও মূল ঘটনার ইংরেজি লেবেল প্রতিটি ধাপে লেখা আছে
+    - id: eng-1-l4-q5
+      promptBn: kind এবং possible (অথবা safe ও agree) — এই দুটি শব্দের আগে উপযুক্ত prefix (un-, im- বা dis-) বসিয়ে তাদের বিপরীত শব্দ বানাও, এবং সেই দুটি বিপরীত শব্দ দিয়ে দুটি নতুন বাক্য ইংরেজিতে লেখো।
+      marks: 2
+      bookPage: 15
+      answerOn: any
+      kind: creative
+      covers:
+      - eng-1-l4-c3
+      - eng-1-l4-c5
+      modelAnswerBn: 'Antonyms: kind -> unkind, possible -> impossible. Sentences: 1. It is unkind to hurt a tiny creature on the road. 2. Sailing through the mightiest storm was almost impossible for the sailors.'
+      keyPointsBn:
+      - prefix জুড়ে সঠিক দুটি বিপরীত শব্দ (যেমন unkind, impossible বা unsafe, disagree) তৈরি করা আছে
+      - তৈরি করা বিপরীত শব্দ দুটি দিয়ে দুটি সঠিক নতুন ইংরেজি বাক্য লেখা আছে
+- id: eng-1-l5
+  titleBn: Perfect Continuous Tense
+  titleEn: Present & Past Perfect Continuous Tense
+  bookPages:
+  - 13
+  - 14
+  estimatedMinutes: 16
+  cards:
+  - id: eng-1-l5-c1
+    kind: explain
+    title: 'Present Perfect Continuous: অতীতে শুরু, এখনও চলছে'
+    visual: fig-tense-present
+    bookPage: 13
+    bilingual:
+      lines:
+      - en: The wind has been whirling about the boat, tearing the sails and snapping the spars.
+        pronBn: দ্য উইন্ড হ্যাজ বিন হোয়ার্লিং অ্যাবাউট দ্য বোট, টেয়ারিং দ্য সেলস অ্যান্ড স্ন্যাপিং দ্য স্পার্স।
+        bn: বাতাস নৌকাটার চারপাশে ঘুরপাক খেয়েই চলেছে, পাল ছিঁড়ে দিচ্ছে আর মাস্তুলের দণ্ড ভেঙে ফেলছে।
+      - en: In the above sentence, the tense of the verb suggests an action which began at some time in the past and is still continuing.
+        pronBn: ইন দি অ্যাবাভ সেন্টেন্স, দ্য টেন্স অফ দ্য ভার্ব সাজেস্টস অ্যান অ্যাকশন হুইচ বিগ্যান অ্যাট সাম টাইম ইন দ্য পাস্ট অ্যান্ড ইজ স্টিল কনটিনিউয়িং।
+        bn: ওপরের বাক্যে ক্রিয়ার কাল এমন এক কাজ বোঝাচ্ছে, যা অতীতের কোনো সময়ে শুরু হয়েছিল এবং এখনও চলছে।
+      - en: This kind of tense is called Present Perfect Continuous Tense.
+        pronBn: দিস কাইন্ড অফ টেন্স ইজ কলড প্রেজেন্ট পারফেক্ট কনটিনিউয়াস টেন্স।
+        bn: এই ধরনের কালকে Present Perfect Continuous Tense বলা হয়।
+      vocab:
+      - word: whirling
+        pronunciationBn: হোয়ার্লিং
+        meaningBn: 'whirl-এর চলমান রূপ: প্রবল বেগে ঘুরপাক খাওয়া'
+      - word: tearing
+        pronunciationBn: টেয়ারিং
+        meaningBn: 'tear-এর চলমান রূপ: ছিঁড়ে ফেলা'
+      - word: snapping
+        pronunciationBn: স্ন্যাপিং
+        meaningBn: 'snap-এর চলমান রূপ: সশব্দে ভেঙে বা ছিঁড়ে ফেলা'
+      - word: spars
+        pronunciationBn: স্পার্স
+        meaningBn: পাল ধরে রাখার মজবুত কাঠের দণ্ড
+      - word: above
+        pronunciationBn: অ্যাবাভ
+        meaningBn: ওপরের বা ওপরে দেওয়া
+      - word: tense
+        pronunciationBn: টেন্স
+        meaningBn: ক্রিয়ার কাল (কাজ ঘটার সময়)
+      - word: suggests
+        pronunciationBn: সাজেস্টস
+        meaningBn: 'suggest-এর রূপ: বোঝায় বা ইঙ্গিত করে'
+      - word: action
+        pronunciationBn: অ্যাকশন
+        meaningBn: কাজ বা ক্রিয়া
+      - word: past
+        pronunciationBn: পাস্ট
+        meaningBn: অতীত বা অতীতকাল
+      - word: continuing
+        pronunciationBn: কনটিনিউয়িং
+        meaningBn: 'continue-এর চলমান রূপ: এখনও চলতে থাকা'
+    bodyBn: 'সময়ের রেখায় কল্পনা করো—একটি কাজ **অতীতের কোনো সময়ে শুরু হয়েছে এবং এখনও থামেনি, বর্তমান মুহূর্তেও চলছে**।
+
+
+      এই চলমান অবস্থা বোঝাতে [[verb]]-এর যে [[tense]] হয়, তা হলো **Present Perfect Continuous Tense**। ওপরে বইয়ের বাক্যে বাতাস আগেই ঘুরতে শুরু করেছে এবং এখনও ঘুরছে, তাই বসেছে **has been whirling**।
+
+      '
+    realLifeBn: সকাল থেকে বৃষ্টি নামলে এবং এখনও পড়তেই থাকলে আমরা এই কালের ব্যবহার করি।
+    keyIdeaBn: কাজ অতীতে শুরু হয়ে **এখনও চলতে থাকলে** Present Perfect Continuous Tense হয়।
+  - id: eng-1-l5-c2
+    kind: explain
+    title: 'গঠন: has/have been + verb-ing ও for/since'
+    bookPage: 13
+    bilingual:
+      lines:
+      - en: They have been travelling for ten hours.
+        pronBn: দে হ্যাভ বিন ট্রাভেলিং ফর টেন আওয়ার্স।
+        bn: তারা দশ ঘণ্টা ধরে ভ্রমণ করেই চলেছে।
+      - en: He thanked me for what I have been doing.
+        pronBn: হি থ্যাঙ্ক্‌ট মি ফর হোয়াট আই হ্যাভ বিন ডুয়িং।
+        bn: আমি যা করে চলেছি, তার জন্য তিনি আমাকে ধন্যবাদ জানালেন।
+      - en: The baby has been sleeping all day.
+        pronBn: দ্য বেবি হ্যাজ বিন স্লিপিং অল ডে।
+        bn: শিশুটি সারা দিন ধরে ঘুমিয়েই চলেছে।
+      vocab:
+      - word: travelling
+        pronunciationBn: ট্রাভেলিং
+        meaningBn: 'travel-এর চলমান রূপ: ভ্রমণ করা'
+      - word: hours
+        pronunciationBn: আওয়ার্স
+        meaningBn: ঘণ্টা (hour-এর বহুবচন)
+      - word: thanked
+        pronunciationBn: থ্যাঙ্ক্‌ট
+        meaningBn: 'thank-এর অতীত রূপ: ধন্যবাদ জানানো'
+      - word: all day
+        pronunciationBn: অল ডে
+        meaningBn: সারা দিন ধরে
+    bodyBn: 'এর গঠন হলো **Subject + has/have been + verb-ing**।
+
+
+      **I, you, we, they বা বহুবচন** হলে **have been**, আর **অন্য একবচন কর্তা** (he, she, it, baby, the wind) হলে **has been** বসে। কতক্ষণ ধরে কাজ চলছে (ten hours) বোঝালে **for**, আর কাজ ঠিক কখন থেকে শুরু হয়েছে (morning, evening) বোঝালে **since** বসে।
+
+      '
+    keyIdeaBn: 'গঠন: **has/have been + verb-ing**; মোট সময়কালে **for**, আর শুরুর নির্দিষ্ট সময়ে **since**।'
+  - id: eng-1-l5-c3
+    kind: explain
+    title: 'Past Perfect Continuous: অতীতে শুরু, অতীতের আরেক মুহূর্ত পর্যন্ত'
+    visual: fig-tense-past
+    bookPage: 14
+    bilingual:
+      lines:
+      - en: One day he had been walking behind the plough.
+        pronBn: ওয়ান ডে হি হ্যাড বিন ওয়াকিং বিহাইন্ড দ্য প্লাউ।
+        bn: একদিন সে লাঙলের পেছন পেছন হেঁটে চলেছিল।
+      - en: In the above sentence, the tense of the verb is used for an action that began before a certain point in the past and continued up to that time.
+        pronBn: ইন দি অ্যাবাভ সেন্টেন্স, দ্য টেন্স অফ দ্য ভার্ব ইজ ইউজড ফর অ্যান অ্যাকশন দ্যাট বিগ্যান বিফোর আ সার্টেন পয়েন্ট ইন দ্য পাস্ট অ্যান্ড কনটিনিউড আপ টু দ্যাট টাইম।
+        bn: ওপরের বাক্যে ক্রিয়ার কাল এমন এক কাজের জন্য ব্যবহৃত হয়েছে, যা অতীতের একটি নির্দিষ্ট সময়ের আগে শুরু হয়ে সেই সময় পর্যন্ত চলেছিল।
+      - en: This kind of tense is called Past Perfect Continuous Tense.
+        pronBn: দিস কাইন্ড অফ টেন্স ইজ কলড পাস্ট পারফেক্ট কনটিনিউয়াস টেন্স।
+        bn: এই ধরনের কালকে Past Perfect Continuous Tense বলা হয়।
+      vocab:
+      - word: plough
+        pronunciationBn: প্লাউ
+        meaningBn: লাঙল (মাটি চষার যন্ত্র)
+      - word: above
+        pronunciationBn: অ্যাবাভ
+        meaningBn: ওপরের বা ওপরে দেওয়া
+      - word: tense
+        pronunciationBn: টেন্স
+        meaningBn: ক্রিয়ার কাল (কাজ ঘটার সময়)
+      - word: used
+        pronunciationBn: ইউজড
+        meaningBn: 'use-এর রূপ: ব্যবহৃত'
+      - word: certain
+        pronunciationBn: সার্টেন
+        meaningBn: নির্দিষ্ট বা বিশেষ
+      - word: point
+        pronunciationBn: পয়েন্ট
+        meaningBn: 'এখানে: নির্দিষ্ট মুহূর্ত বা সময়বিন্দু'
+      - word: continued
+        pronunciationBn: কনটিনিউড
+        meaningBn: 'continue-এর অতীত রূপ: একটানা চলতে থাকা'
+    bodyBn: 'এবার পুরো ঘটনাটাই অতীতে দেখো—একটি কাজ **অতীতে শুরু হয়ে অতীতেরই আরেকটি নির্দিষ্ট সময়ের আগপর্যন্ত** একটানা চলছিল, এখন আর চলছে না।
+
+
+      এই কাল হলো **Past Perfect Continuous Tense**। গল্পে কচ্ছপটি দেখার আগে থেকেই জন মাঠে হাঁটছিল এবং সেই মুহূর্ত পর্যন্ত কাজটা চলেছিল বলেই বসেছে **had been walking**।
+
+      '
+    realLifeBn: বন্ধু বাড়িতে আসার আগে তুমি এক ঘণ্টা ধরে পড়ছিলে—দুটিই অতীতের ঘটনা।
+    keyIdeaBn: অতীতে শুরু হয়ে **অতীতেরই কোনো নির্দিষ্ট সময় পর্যন্ত** চলছিল বোঝালে Past Perfect Continuous হয়।
+  - id: eng-1-l5-c4
+    kind: explain
+    title: 'গঠন: had been + verb-ing'
+    bookPage: 14
+    bilingual:
+      lines:
+      - en: They had been playing in the field for an hour before mother called them.
+        pronBn: দে হ্যাড বিন প্লেয়িং ইন দ্য ফিল্ড ফর অ্যান আওয়ার বিফোর মাদার কলড দেম।
+        bn: মা ডাকার আগে তারা এক ঘণ্টা ধরে মাঠে খেলে চলেছিল।
+      - en: When I visited my uncle, he had been teaching in a school there for five years.
+        pronBn: হোয়েন আই ভিজিটেড মাই আঙ্কল, হি হ্যাড বিন টিচিং ইন আ স্কুল দেয়ার ফর ফাইভ ইয়ার্স।
+        bn: আমি যখন কাকার কাছে গেলাম, তিনি তখন সেখানে পাঁচ বছর ধরে স্কুলে পড়াচ্ছিলেন।
+      - en: Rita had been studying in our school for the last eight years since I met her.
+        pronBn: রিতা হ্যাড বিন স্টাডিইং ইন আওয়ার স্কুল ফর দ্য লাস্ট এইট ইয়ার্স সিন্স আই মেট হার।
+        bn: আমার সঙ্গে তার দেখা হওয়ার সময় পর্যন্ত রিতা গত আট বছর ধরে আমাদের স্কুলে পড়ে আসছিল।
+      vocab:
+      - word: visited
+        pronunciationBn: ভিজিটেড
+        meaningBn: 'visit-এর অতীত রূপ: দেখা করতে যাওয়া'
+      - word: teaching
+        pronunciationBn: টিচিং
+        meaningBn: 'teach-এর চলমান রূপ: পড়ানো বা শিক্ষাদান করা'
+      - word: studying
+        pronunciationBn: স্টাডিইং
+        meaningBn: 'study-এর চলমান রূপ: পড়াশোনা করা'
+      - word: since
+        pronunciationBn: সিন্স
+        meaningBn: 'এখানে: যখন থেকে / সেই সময় পর্যন্ত'
+    bodyBn: 'এই কালের গঠন খুব সহজ—কর্তা একজন হোক বা অনেকজন (I, he, they, Rita), সবার সঙ্গেই বসে **Subject + had been + verb-ing**।
+
+
+      লক্ষ্য করো, ওপরের প্রতিটি বাক্যেই অতীতের একটি **সীমারেখা বা দ্বিতীয় ঘটনা** আছে (before mother called, when I visited, since I met)—সেই সময় পর্যন্ত কাজটি একটানা চলেছিল।
+
+      '
+    keyIdeaBn: সব কর্তার সঙ্গেই **had been + verb-ing** বসে, আর বাক্যে অতীতের একটি সীমারেখা থাকে।
+  - id: eng-1-l5-c5
+    kind: explain
+    title: 'কোনটা কখন বসবে: সূত্র ও গল্পের তুলনা'
+    bookPage: 14
+    bilingual:
+      lines:
+      - en: The wind has been whirling about the boat, tearing the sails and snapping the spars.
+        pronBn: দ্য উইন্ড হ্যাজ বিন হোয়ার্লিং অ্যাবাউট দ্য বোট, টেয়ারিং দ্য সেলস অ্যান্ড স্ন্যাপিং দ্য স্পার্স।
+        bn: ব্যাকরণের উদাহরণে কাজটি এখনও চলছে বোঝাতে Present (has been whirling) দেখানো হয়েছে।
+      - en: The wind had been whirling about the boat tearing the sails and **snapping** the **spars**.
+        pronBn: দ্য উইন্ড হ্যাড বিন হোয়ার্লিং অ্যাবাউট দ্য বোট টেয়ারিং দ্য সেলস অ্যান্ড স্ন্যাপিং দ্য স্পার্স।
+        bn: মূল গল্পে পুরো ঘটনা অতীতকালের বলে Past (had been whirling) ব্যবহৃত হয়েছে।
+      vocab:
+      - word: snapping
+        pronunciationBn: স্ন্যাপিং
+        meaningBn: সশব্দে ভেঙে বা ছিঁড়ে ফেলা
+        meaningEn: hitting suddenly with a sharp noise
+      - word: spars
+        pronunciationBn: স্পার্স
+        meaningBn: পাল ধরে রাখার মজবুত কাঠের দণ্ড
+        meaningEn: strong poles used to support the sails
+      - word: whirling
+        pronunciationBn: হোয়ার্লিং
+        meaningBn: 'whirl-এর চলমান রূপ: প্রবল বেগে ঘুরপাক খাওয়া'
+      - word: tearing
+        pronunciationBn: টেয়ারিং
+        meaningBn: 'tear-এর চলমান রূপ: ছিঁড়ে ফেলা'
+    bodyBn: 'দুটো কাল চেনার সহজ সূত্র মনে রাখো। বাক্যে **অতীতের কোনো ঘটনা বা সময়ের সীমা**—যেমন when I left, before ..., at that time—থাকলে বসবে **had been + verb-ing**।
+
+
+      আর অতীতের এমন সীমারেখা না থেকে কাজ **এখনও চলছে** (যেমন শুধু for two hours, since morning, all day) বোঝালে বসবে **has/have been + verb-ing**।
+
+      '
+    keyIdeaBn: অতীতের সূত্র (when..., at that time) দেখলে **had been**, আর এখনও চলছে দেখলে **has/have been**।
+  assignment:
+    questions:
+    - id: eng-1-l5-q1
+      promptBn: বইয়ে "The wind has been whirling about the boat..." আর মূল গল্পে "The wind had been whirling about the boat..." লেখা আছে। দুটি বাক্যেই whirling কাজটি চলেছে, তবু একটিতে has been আর অন্যটিতে had been হলো কেন? নিজের ভাষায় কারণ বুঝিয়ে বাংলা বা ইংরেজিতে লেখো।
+      marks: 2
+      bookPage: 13
+      answerOn: any
+      kind: core
+      covers:
+      - eng-1-l5-c1
+      - eng-1-l5-c3
+      - eng-1-l5-c5
+      modelAnswerBn: প্রথম বাক্যে কাজটি অতীতে শুরু হয়ে এখনও বর্তমান মুহূর্তে চলছে বোঝানো হয়েছে বলে Present Perfect Continuous (has been whirling) হয়েছে। দ্বিতীয় বাক্যে পুরো গল্পটি অতীতকালের ঘটনা হওয়ায় অতীতের সেই সময় পর্যন্ত কাজটি চলছিল বোঝাতে Past Perfect Continuous (had been whirling) হয়েছে।
+      keyPointsBn:
+      - প্রথম বাক্যের কাজ এখনও চলছে বলে has been বসেছে তা বলা আছে
+      - দ্বিতীয় বাক্যের কাজ অতীতের একটি সময় পর্যন্ত চলছিল বলে had been বসেছে তা বোঝানো আছে
+    - id: eng-1-l5-q2
+      promptBn: 'নিচের তিনটি নতুন বাক্যে সময়ের ইঙ্গিত দেখে Present Perfect Continuous না কি Past Perfect Continuous বসবে তা ঠিক করে ব্র্যাকেটের verb দিয়ে শূন্যস্থান পূরণ করো এবং প্রতিটি ক্ষেত্রে কেন ওই tense বেছে নিলে তা ছোটো করে বাংলা বা ইংরেজিতে লেখো: (i) The farmers ____ in the field since sunrise. (work) (ii) Mother ____ for Jon for hours before he came back ashore. (wait) (iii) At that moment, the small boat ____ across the waves for two days. (sail)'
+      marks: 3
+      bookPage: 14
+      answerOn: paper
+      kind: apply
+      covers:
+      - eng-1-l5-c2
+      - eng-1-l5-c4
+      - eng-1-l5-c5
+      modelAnswerBn: (i) have been working — Present Perfect Continuous, because the plural farmers started at sunrise and are still working now. (ii) had been waiting — Past Perfect Continuous, because the action continued up to a past event (before he came back). (iii) had been sailing — Past Perfect Continuous, because "At that moment" points to a past time.
+      keyPointsBn:
+      - (i)-তে have been working এবং since sunrise এখনও চলছে—এই কারণ লেখা আছে
+      - (ii)-তে had been waiting এবং অতীতের ঘটনার (before he came back) আগপর্যন্ত চলার কারণ লেখা আছে
+      - (iii)-তে had been sailing এবং অতীত সময়ের ইঙ্গিত (At that moment) উল্লেখ আছে
+    - id: eng-1-l5-q3
+      promptBn: 'নির্দেশমতো নিচের দুটি বাক্যের কাল বদলে খাতায় ইংরেজিতে লেখো: (ক) "The sailors have been pulling the sails for an hour." — বাক্যটির শেষে before the storm stopped যোগ করে Past Perfect Continuous Tense-এ লেখো। (খ) "Jon had been dreaming of the sea before winter ended." — বাক্যটিকে এখনও চলছে বোঝাতে before winter ended-এর বদলে since morning ব্যবহার করে Present Perfect Continuous Tense-এ লেখো।'
+      marks: 2
+      bookPage: 14
+      answerOn: paper
+      kind: apply
+      covers:
+      - eng-1-l5-c2
+      - eng-1-l5-c4
+      modelAnswerBn: (a) The sailors had been pulling the sails for an hour before the storm stopped. (b) Jon has been dreaming of the sea since morning.
+      keyPointsBn:
+      - (ক)-তে have been বদলে had been pulling ও শেষে before the storm stopped লেখা আছে
+      - (খ)-তে একবচন কর্তা Jon-এর সঙ্গে has been dreaming ও since morning লেখা আছে
+    - id: eng-1-l5-q4
+      promptBn: খাতায় দুটি আলাদা সময়-রেখা (timeline) এঁকে দেখাও। প্রথমটিতে অতীত থেকে NOW পর্যন্ত চলমান তীর দিয়ে Present Perfect Continuous বোঝাও (পাশে নিজের একটি নতুন ইংরেজি বাক্য লেখো)। দ্বিতীয়টিতে অতীতের দুই বিন্দুর মাঝে তীর (NOW-এর আগেই শেষ) এঁকে Past Perfect Continuous দেখাও (পাশে নিজের একটি নতুন ইংরেজি বাক্য লেখো)।
+      marks: 3
+      bookPage: 14
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-1-l5-c1
+      - eng-1-l5-c2
+      - eng-1-l5-c3
+      - eng-1-l5-c4
+      modelAnswerBn: খাতায় দুটি timeline আঁকা থাকবে—প্রথমটিতে অতীত থেকে NOW পর্যন্ত চলমান তীর ও একটি নতুন Present Perfect Continuous বাক্য (যেমন My sister has been reading since evening.), দ্বিতীয়টিতে অতীতের দুই বিন্দুর মাঝে সীমাবদ্ধ তীর ও একটি Past Perfect Continuous বাক্য (যেমন We had been playing before the rain started.)।
+      keyPointsBn:
+      - Present ও Past Perfect Continuous-এর দুটি আলাদা সময়-রেখা হাতে আঁকা আছে
+      - প্রথমটির তীর NOW পর্যন্ত ও দ্বিতীয়টির তীর অতীতের সীমা পর্যন্ত দেখানো আছে
+      - উভয় রেখার পাশে নিজের বানানো দুটি সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-1-l5-q5
+      promptBn: তোমার পড়াশোনা বা খেলার মাঠের অভিজ্ঞতা নিয়ে খাতায় তিনটি সম্পূর্ণ নতুন বাক্য ইংরেজিতে লেখো—(1) for ব্যবহার করে একটি Present Perfect Continuous বাক্য, (2) since ব্যবহার করে একটি Present Perfect Continuous বাক্য, এবং (3) when বা before ব্যবহার করে একটি Past Perfect Continuous বাক্য।
+      marks: 3
+      bookPage: 14
+      answerOn: paper
+      kind: creative
+      covers:
+      - eng-1-l5-c2
+      - eng-1-l5-c4
+      - eng-1-l5-c5
+      modelAnswerBn: 1. We have been practising football for two hours. 2. I have been learning English grammar since morning. 3. The students had been writing quietly before the teacher entered the classroom.
+      keyPointsBn:
+      - for সহ একটি সঠিক Present Perfect Continuous বাক্য লেখা আছে
+      - since সহ একটি সঠিক Present Perfect Continuous বাক্য লেখা আছে
+      - when বা before সহ একটি সঠিক Past Perfect Continuous বাক্য লেখা আছে
+- id: eng-1-l6
+  titleBn: 'লেখা: অনুচ্ছেদ, চিঠি, যুক্তি ও ছবি বর্ণনা'
+  titleEn: 'Writing: Paragraph, Letter, Reasoning and Description'
+  bookPages:
+  - 15
+  - 15
+  estimatedMinutes: 15
+  cards:
+  - id: eng-1-l6-c1
+    kind: explain
+    title: 'অনুচ্ছেদ লেখার নিয়ম: চার ধাপের ছক'
+    visual: fig-paragraph-plan
+    bookPage: 15
+    bilingual:
+      lines:
+      - en: One morning I went out on a wooden boat with my uncle.
+        pronBn: ওয়ান মর্নিং আই ওয়েন্ট আউট অন আ উডেন বোট উইথ মাই আঙ্কল।
+        bn: '**1. শুরু:** একদিন সকালে আমি কাকার সঙ্গে কাঠের নৌকায় বেরিয়েছিলাম।'
+      - en: High waves rose around us and the wind howled loudly.
+        pronBn: হাই ওয়েভস রোজ অ্যারাউন্ড আস অ্যান্ড দ্য উইন্ড হাউলড লাউডলি।
+        bn: '**2. দেখা ও শোনা:** চারপাশে উঁচু ঢেউ উঠল আর বাতাস জোরে গর্জন করল।'
+      - en: At first I felt scared, but soon I felt excited watching the vast blue water.
+        pronBn: অ্যাট ফার্স্ট আই ফেল্ট স্কেয়ার্ড, বাট সুন আই ফেল্ট এক্সাইটেড ওয়াচিং দ্য ভাস্ট ব্লু ওয়াটার।
+        bn: '**3. অনুভূতি:** প্রথমে ভয় পেলেও বিশাল নীল জল দেখে শীঘ্রই আমার রোমাঞ্চ জাগল।'
+      - en: Finally, the wind grew calm and our boat reached the shore safely.
+        pronBn: ফাইনালি, দ্য উইন্ড গ্রু কাম অ্যান্ড আওয়ার বোট রিচ্‌ট দ্য শোর সেফলি।
+        bn: '**4. শেষ:** অবশেষে বাতাস শান্ত হলো আর আমাদের নৌকা নিরাপদে তীরে পৌঁছল।'
+      vocab:
+      - word: wooden
+        pronunciationBn: উডেন
+        meaningBn: কাঠের তৈরি
+      - word: waves
+        pronunciationBn: ওয়েভস
+        meaningBn: জল বা সমুদ্রের ঢেউ
+      - word: rose
+        pronunciationBn: রোজ
+        meaningBn: 'rise-এর অতীত রূপ: উঁচু হয়ে ওঠা বা জেগে ওঠা'
+      - word: howled
+        pronunciationBn: হাউলড
+        meaningBn: 'howl-এর অতীত রূপ: গর্জন করে বয়ে যাওয়া'
+      - word: scared
+        pronunciationBn: স্কেয়ার্ড
+        meaningBn: ভীত বা ভয় পাওয়া
+      - word: excited
+        pronunciationBn: এক্সাইটেড
+        meaningBn: রোমাঞ্চিত বা উত্তেজিত
+      - word: vast
+        pronunciationBn: ভাস্ট
+        meaningBn: বিশাল বা বিস্তীর্ণ
+      - word: grew
+        pronunciationBn: গ্রু
+        meaningBn: 'grow-এর অতীত রূপ: ধীরে ধীরে হয়ে ওঠা'
+      - word: calm
+        pronunciationBn: কাম
+        meaningBn: শান্ত
+      - word: safely
+        pronunciationBn: সেফলি
+        meaningBn: নিরাপদে
+    bodyBn: 'প্রায় 80 শব্দে (7–8টি ছোটো বাক্যে) একটি অনুচ্ছেদ চারটি ধাপে সাজাতে হয়। **শুরু:** কোথায় আছ ও পরিবেশ কেমন। **দেখা ও শোনা:** চারপাশে কী দেখলে ও কী শব্দ শুনলে।
+
+
+      **অনুভূতি:** ভয়, আনন্দ না রোমাঞ্চ—কেন এমন লাগল। **শেষ:** অভিজ্ঞতা কীভাবে শেষ হলো। এভাবে সাজালে পাঠক পুরো দৃশ্য **চোখের সামনে দেখতে পায়**।
+
+      '
+    keyIdeaBn: 'অনুচ্ছেদের চার ধাপ: **শুরু** → **দেখা ও শোনা** → **অনুভূতি** → **শেষ**।'
+  - id: eng-1-l6-c2
+    kind: explain
+    title: বন্ধুকে চিঠি লেখার নিয়ম
+    visual: fig-letter-format
+    bookPage: 15
+    bilingual:
+      lines:
+      - en: 12, Station Road, Hooghly, 10 March 2026
+        pronBn: টুয়েলভ, স্টেশন রোড, হুগলি, টেন্থ মার্চ টু থাউজ্যান্ড টোয়েন্টি সিক্স
+        bn: '**1. ঠিকানা ও তারিখ (ডান ওপরে):** ১২, স্টেশন রোড, হুগলি, ১০ মার্চ ২০২৬।'
+      - en: Dear Rina,
+        pronBn: ডিয়ার রিনা,
+        bn: '**2. সম্ভাষণ (বামে):** প্রিয় রিনা,'
+      - en: Last Sunday I visited a riverside fair and enjoyed a boat ride very much.
+        pronBn: লাস্ট সানডে আই ভিজিটেড আ রিভারসাইড ফেয়ার অ্যান্ড এনজয়েড আ বোট রাইড ভেরি মাচ।
+        bn: '**3ক. মূল খবর ও অনুভূতি:** গত রবিবার আমি নদীর ধারের এক মেলায় গিয়েছিলাম আর নৌকাভ্রমণ খুব উপভোগ করেছি।'
+      - en: How are you doing? Write back to me soon.
+        pronBn: হাউ আর ইউ ডুয়িং? রাইট ব্যাক টু মি সুন।
+        bn: '**3খ. বন্ধুর খোঁজ:** তুমি কেমন আছ? তাড়াতাড়ি আমাকে চিঠির উত্তর দিও।'
+      - en: Your loving friend, Ananya
+        pronBn: ইয়োর লাভিং ফ্রেন্ড, অনন্যা
+        bn: '**4. বিদায় ও নাম (ডান নিচে):** তোমার স্নেহের বন্ধু, অনন্যা'
+      vocab:
+      - word: riverside
+        pronunciationBn: রিভারসাইড
+        meaningBn: নদীর তীরবর্তী
+      - word: fair
+        pronunciationBn: ফেয়ার
+        meaningBn: মেলা
+      - word: enjoyed
+        pronunciationBn: এনজয়েড
+        meaningBn: 'enjoy-এর অতীত রূপ: উপভোগ করা বা আনন্দ পাওয়া'
+      - word: boat ride
+        pronunciationBn: বোট রাইড
+        meaningBn: নৌকাভ্রমণ বা নৌকায় চড়া
+      - word: write back
+        pronunciationBn: রাইট ব্যাক
+        meaningBn: চিঠির উত্তর লেখা
+      - word: loving
+        pronunciationBn: লাভিং
+        meaningBn: স্নেহময় বা প্রিয়
+    bodyBn: 'বন্ধুকে ব্যক্তিগত চিঠি লেখার সময় **চারটি অংশ** ঠিক জায়গায় রাখতে হয়—(1) ডান ওপরে ঠিকানা ও তারিখ, (2) বামে Dear ..., (3) মূল অংশে তিন ভাগ (খবর, অনুভূতি ও বন্ধুর কথা), (4) ডান নিচে Your loving friend ও নিজের নাম।
+
+
+      চিঠির খামের ওপর **বন্ধুর ঠিকানা** আলাদা করে লেখা থাকে।
+
+      '
+    keyIdeaBn: 'চিঠির চার অংশ: **ঠিকানা-তারিখ → Dear → মূল অংশ (3 ভাগ) → বিদায় ও নাম**।'
+  - id: eng-1-l6-c3
+    kind: explain
+    title: 'যুক্তি সাজানো: দুটি দিক ভেবে মত দেওয়া'
+    bookPage: 15
+    bilingual:
+      lines:
+      - en: Jon returned the wind cap to the fairy man because it caused trouble.
+        pronBn: জন রিটার্নড দ্য উইন্ড ক্যাপ টু দ্য ফেয়ারি ম্যান বিকজ ইট কজড ট্রাবল।
+        bn: টুপিটি ঝামেলা ও বিপদ ডেকেছিল বলে জন সেটি পরি-মানুষকে ফিরিয়ে দিয়েছিল।
+      - en: On the other hand, the cap helped sailors by bringing useful wind.
+        pronBn: অন দি আদার হ্যান্ড, দ্য ক্যাপ হেল্প্‌ট সেলার্স বাই ব্রিংইং ইউজফুল উইন্ড।
+        bn: অন্যদিকে, টুপিটি দরকারি বাতাস এনে দিয়ে নাবিকদের সাহায্যও করেছিল।
+      vocab:
+      - word: returned
+        pronunciationBn: রিটার্নড
+        meaningBn: 'return-এর অতীত রূপ: ফিরিয়ে দেওয়া'
+      - word: caused
+        pronunciationBn: কজড
+        meaningBn: 'cause-এর অতীত রূপ: কারণ হওয়া বা ঘটানো'
+      - word: trouble
+        pronunciationBn: ট্রাবল
+        meaningBn: ঝামেলা বা বিপদ
+      - word: on the other hand
+        pronunciationBn: অন দি আদার হ্যান্ড
+        meaningBn: অন্যদিকে
+      - word: useful
+        pronunciationBn: ইউজফুল
+        meaningBn: উপকারী বা কাজের
+    bodyBn: 'কোনো বড়ো সিদ্ধান্ত নিয়ে মতামত দেওয়ার সময় একতরফা না ভেবে দুটি দিকই ভাবতে হয়। **এক পক্ষে:** জাদু-টুপি না খোলায় জন বন্দি ছিল ও মহাঝড় উঠেছিল; টুপি ফিরিয়েই সে স্বাধীন হয়।
+
+
+      **অন্য পক্ষে:** টুপি থাকলে বিপদে বাতাস ডাকা যেত। দুই দিকের **যুক্তি ও কারণ** ভেবেই চূড়ান্ত মত জানাতে হয়।
+
+      '
+    realLifeBn: যেকোনো বড়ো সিদ্ধান্তের ভালো ও খারাপ দুই দিক ভেবে নিলে পরে আফসোস কম হয়।
+    keyIdeaBn: যেকোনো বিষয়ে **পক্ষে ও বিপক্ষে যুক্তি** ভেবে তবেই নিজের চূড়ান্ত মত জানানো উচিত।
+  - id: eng-1-l6-c4
+    kind: explain
+    title: ছবি দেখে চার বাক্যে বর্ণনা
+    bookPage: 15
+    bilingual:
+      lines:
+      - en: This picture shows Captain Turtle between his boat and his green farm.
+        pronBn: দিস পিকচার শোজ ক্যাপ্টেন টার্টল বিটুইন হিজ বোট অ্যান্ড হিজ গ্রিন ফার্ম।
+        bn: এই ছবিতে ক্যাপ্টেন টার্টলকে তাঁর নৌকা আর সবুজ খামারের মাঝখানে দেখা যাচ্ছে।
+      - en: The blue sea and a jetty are on one side, and green fields and a red-roofed farmhouse are on the other.
+        pronBn: দ্য ব্লু সি অ্যান্ড আ জেটি আর অন ওয়ান সাইড, অ্যান্ড গ্রিন ফিল্ডস অ্যান্ড আ রেড-রুফ্‌ট ফার্মহাউস আর অন দি আদার।
+        bn: এক পাশে নীল সমুদ্র আর একটি জেটি, অন্য পাশে সবুজ মাঠ আর লাল চালের একটি খামারবাড়ি।
+      - en: A tiny green turtle sits on a rock near his feet.
+        pronBn: আ টাইনি গ্রিন টার্টল সিটস অন আ রক নিয়ার হিজ ফিট।
+        bn: তাঁর পায়ের কাছে একটা পাথরের ওপর ছোট্ট সবুজ কচ্ছপ বসে আছে।
+      - en: He looks happy and peaceful on both water and land.
+        pronBn: হি লুকস হ্যাপি অ্যান্ড পিসফুল অন বোথ ওয়াটার অ্যান্ড ল্যান্ড।
+        bn: জল এবং ডাঙা—উভয় স্থানেই তাঁকে খুশি ও শান্ত দেখাচ্ছে।
+      vocab:
+      - word: between
+        pronunciationBn: বিটুইন
+        meaningBn: দুটির মাঝখানে
+      - word: peaceful
+        pronunciationBn: পিসফুল
+        meaningBn: শান্তিপূর্ণ বা নিরিবিলি
+      - word: both
+        pronunciationBn: বোথ
+        meaningBn: দুটোই বা উভয়ই
+      - word: jetty
+        pronunciationBn: জেটি
+        meaningBn: জলের ওপর বাড়ানো কাঠের বা পাথরের ঘাট, যেখানে নৌকা ভেড়ে
+      - word: red-roofed
+        pronunciationBn: রেড-রুফ্‌ট
+        meaningBn: লাল ছাদ বা লাল চালযুক্ত
+      - word: farmhouse
+        pronunciationBn: ফার্মহাউস
+        meaningBn: খামারের মধ্যে চাষির থাকার বাড়ি
+    bodyBn: 'কোনো দৃশ্য এঁকে ইংরেজিতে বর্ণনা করার সময় ছবিতে **মূল বিষয় ও আশপাশের জিনিস** রাখো—যেমন মানুষ, জায়গা, কাজ ও রঙের পরিচয়।
+
+
+      তারপর ছবিটি দেখে চারটি সহজ বাক্যে লেখো: 1. ছবিতে কে বা কী আছে, 2. আশপাশে কী দেখা যাচ্ছে, 3. কেউ কী করছে, 4. পুরো দৃশ্যটির ভাব কেমন।
+
+      '
+    keyIdeaBn: ছবিতে স্পষ্ট খুঁটিনাটি এঁকে চারটি সহজ ইংরেজি বাক্যে **কে, কোথায়, কী ও কেমন** তা বর্ণনা করো।
+    visual: fig-scene-captain-turtle
+  assignment:
+    questions:
+    - id: eng-1-l6-q1
+      promptBn: 'শেখা চারটি ধাপ—শুরু, দেখা ও শোনা, নিজের অনুভূতি এবং শেষ—মেনে হঠাৎ কালবৈশাখী ঝড় বা প্রবল বৃষ্টির দিনে স্কুল থেকে বাড়ি ফেরার অভিজ্ঞতা নিয়ে প্রায় 60–80 শব্দে (7–8টি ছোটো বাক্যে) একটি অনুচ্ছেদ (paragraph) খাতায় ইংরেজিতে লেখো। (দরকার হলে এই শব্দগুলো নাও: dark clouds = কালো মেঘ, strong wind = জোর হাওয়া, thunder = মেঘের ডাক, heavy rain = প্রবল বৃষ্টি, wet = ভেজা, scared = ভয় পাওয়া, umbrella = ছাতা)'
+      marks: 5
+      bookPage: 15
+      answerOn: paper
+      kind: creative
+      covers:
+      - eng-1-l6-c1
+      modelAnswerBn: Last Tuesday afternoon, I was walking home from school along our village road. Suddenly, dark clouds covered the sky and a strong wind began to blow through the tall trees. Dry leaves flew around and thunder rumbled loudly as heavy rain poured down. At first I felt a little scared, so I stood safely under a roadside shed and watched the storm. Soon the wind grew calm, and I walked home happily under my umbrella.
+      keyPointsBn:
+      - 'শুরুতে কোথায় ও কখন, তা লেখা আছে'
+      - 'ঝড়-বৃষ্টির কী দেখা বা শোনা গেল এবং নিজের অনুভূতি লেখা আছে'
+      - 'শেষে কীভাবে বাড়ি ফিরল তা লেখা আছে এবং দৈর্ঘ্য প্রায় 50–95 ইংরেজি শব্দ'
+    - id: eng-1-l6-q2
+      promptBn: শেখা চারটি অংশের কাঠামো মেনে (ডান ওপরে নিজের ঠিকানা ও তারিখ, বামে Dear ..., মূল অংশে খবর, অনুভূতি ও বন্ধুর খোঁজ, শেষে ডান নিচে Your loving friend লিখে নিজের নাম) ছুটিতে গ্রামে দাদুর খামার বা নদীর ধারে ঘুরতে যাওয়ার অভিজ্ঞতা জানিয়ে বন্ধুকে একটি চিঠি খাতায় ইংরেজিতে লেখো।
+      marks: 5
+      bookPage: 15
+      answerOn: paper
+      kind: apply
+      covers:
+      - eng-1-l6-c2
+      modelAnswerBn: 18, College Street, Nadia, 14 March 2026 | Dear Tapas, Last week I visited my grandfather's green farm near the river during our holidays. I walked across the fresh fields, watched boats sailing quietly, and helped feed the cattle. The cool breeze and peaceful village mornings made me feel joyful and refreshed. How are your studies going? Write back to me soon and convey my regards to your parents. Your loving friend, Subham
+      keyPointsBn:
+      - ডান ওপরে ঠিকানা ও তারিখ এবং বামে Dear ... সম্ভাষণ ঠিক আছে
+      - মূল অংশে খামার/নদীর ধারে বেড়ানোর খবর, নিজের অনুভূতি ও বন্ধুর খোঁজ লেখা আছে
+      - শেষে বিদায়-সম্ভাষণ (যেমন Your loving friend) ও নিজের নাম লেখা আছে
+    - id: eng-1-l6-q3
+      promptBn: ধরো তোমার কাছে এমন একটি জাদু-জিনিস আছে যা সহজে কাজ করে দেয়, কিন্তু শর্ত হলো—তা কখনোই হাতছাড়া করা যায় না আর ছোট্ট ভুলেও বিপদ ঘটতে পারে। এমন জিনিস ব্যবহার করার পক্ষে একটি যুক্তি ও বিপক্ষে একটি যুক্তি লিখে তোমার চূড়ান্ত সিদ্ধান্ত বাংলা বা ইংরেজিতে লেখো।
+      marks: 2
+      bookPage: 15
+      answerOn: any
+      kind: core
+      covers:
+      - eng-1-l6-c3
+      modelAnswerBn: 'পক্ষে যুক্তি: জাদু-জিনিস থাকলে কঠিন কাজ দ্রুত ও সহজে করা যায়। বিপক্ষে যুক্তি: কড়া শর্তে মানুষ নিজের স্বাধীনতা হারায় এবং সামান্য ভুলে বিপদ ঘটতে পারে। আমার সিদ্ধান্ত: শর্তসাপেক্ষ জাদুর চেয়ে নিজের পরিশ্রম ও স্বাধীনভাবে কাজ করাই ভালো।'
+      keyPointsBn:
+      - জাদু-জিনিস রাখার পক্ষে অন্তত একটি যুক্তি লেখা আছে
+      - বিপক্ষে (বিপদ বা পরাধীনতা) অন্তত একটি যুক্তি লেখা আছে
+      - নিজের চূড়ান্ত সিদ্ধান্ত স্পষ্টভাবে লেখা আছে
+    - id: eng-1-l6-q4
+      promptBn: খাতায় তোমার কল্পনার একটি দৃশ্য আঁকো যেখানে এক পাশে সবুজ খামারবাড়ি আর অন্য পাশে নীল নদী বা সমুদ্র ও একটি পালতোলা নৌকা রয়েছে। ছবিতে অন্তত চারটি ইংরেজি লেবেল দাও (যেমন farmhouse, field, sail, waves) এবং ছবিটি নিয়ে চারটি সহজ বাক্য ইংরেজিতে লেখো।
+      marks: 3
+      bookPage: 15
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-1-l6-c4
+      modelAnswerBn: 'খাতায় সবুজ খামারবাড়ি ও পালতোলা নৌকাসহ নদীর/সমুদ্রের ছবি আঁকা থাকবে এবং farmhouse, field, sail, waves-এর মতো ইংরেজি লেবেল থাকবে। নিচে চারটি বাক্য: 1. This picture shows a green farmhouse beside a wide blue river. 2. A small wooden boat with a white sail is moving on the waves. 3. Tall green trees stand behind the quiet fields. 4. The whole scene looks bright and peaceful.'
+      keyPointsBn:
+      - খামারবাড়ি ও পালতোলা নৌকাসহ দৃশ্যটি হাতে আঁকা আছে
+      - অন্তত চারটি প্রাসঙ্গিক ইংরেজি লেবেল দেওয়া আছে
+      - ছবিটি বর্ণনা করে চারটি সঠিক সহজ ইংরেজি বাক্য লেখা আছে

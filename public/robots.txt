@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /welcome
+Allow: /icons/
+Allow: /sitemap.xml
+Disallow: /
+
+Sitemap: https://pathsala-bay.vercel.app/sitemap.xml

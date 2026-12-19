@@ -1,0 +1,9 @@
+node_modules
+dist
+.env.local
+.cache
+authoring/**/*.png
+*.tsbuildinfo
+actual-books/
+.vercel
+.env*

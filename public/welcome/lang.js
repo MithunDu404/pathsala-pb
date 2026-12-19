@@ -1,0 +1,63 @@
+// Words that change while the page runs, in both languages, plus the English for every [data-t] in index.html
+// (its Bengali is the page itself). `LANG.now` is the language on screen; /welcome/?lang=en opens in English.
+window.LANG = {
+  bn: {
+    glyph: '৮',
+    charge: ['আগে চিরুনিটা ঘষো', 'হয়েছে! এবার কাগজের কাছে আনো', 'দেখো, কাগজ উঠে আসছে!'],
+    fate: { near: 'এই তো, কাছেই পড়ে গেল।', far: 'অনেক দূর গেল, তারপর পড়ল। আর একটু জোরে!', orbit: 'আর পড়ছে না, ঘুরছে! মহাকাশে উপগ্রহ এভাবেই ঘোরে।' },
+    hobbies: ['ছবি আঁকা', 'নাটক', 'গল্পের বই', 'নাচ', 'গান'], hobbyLabel: 'শখ',
+    count: (v) => `${v} জন`, sum: (h, v) => `${h}: ${v} জন, তাই ${v} × 12° = ${v * 12}°`,
+    mean: { boy: ['ছেলে', 'বয়'], walked: ['হাঁটল', 'ওয়াক্‌ট'], searching: ['খুঁজতে খুঁজতে', 'সার্চিং'], clouds: ['মেঘ', 'ক্লাউডজ'] },
+    meaning: (w, [m, p]) => `${w} মানে ${m}। পড়তে হয় ‘${p}’।`,
+    kids: [['রিয়া', '২টো প্রশ্ন বাকি'], ['সৌম্য', 'পাই চিত্রে আটকে আছে'], ['আয়েশা', '১টা প্রশ্ন বাকি']],
+    verdict: ['AI: দুটো বইয়ের এই টানের নাম কী, সেটা লেখোনি।', 'আপনি বলেছেন, উত্তরটা ঠিক আছে। রিয়া পাশ!'], accept: ['উত্তরটা ঠিক আছে', 'ফিরিয়ে নিন'],
+    tickle: 'কাতুকুতু লাগে!', whoa: 'আরে আরে!', catchMe: 'ধরতে পারবে না!', laugh: 'হি হি হি!', dizzy: 'মাথা ঘুরছে!', fly: 'উড়ে যাচ্ছি!', yikes: 'বাবা গো!',
+    sheet: {
+      title: 'বিজ্ঞান ১.২ · পৃথিবীর টান, g ও ওজন', ask: ['একটি বস্তুর ভর 6 kg। পৃথিবীতে আর চাঁদে', 'তার ওজন কত হবে, ধাপ দেখিয়ে লেখো।'],
+      earth: ['পৃথিবী 1 kg-কে টানে 9.8 N বলে', '6 kg-কে টানে 6 × 9.8 = 58.8 N'], moon: ['চাঁদে টান পৃথিবীর 1/6 ভাগ', 'তাই 58.8 ÷ 6 = 9.8 N'], end: 'পৃথিবীতে 58.8 N, চাঁদে 9.8 N',
+      praise: 'দারুণ! দুটো ধাপই ঠিক, এককও লিখেছ।', pass: 'পাশ',
+    },
+    nav: 'প্রধান', swap: 'Read this page in English',
+  },
+  en: {
+    glyph: '8',
+    charge: ['First, rub the comb', 'Charged! Now bring it to the paper', 'Look, the paper is jumping up!'],
+    fate: { near: 'There, it landed close by.', far: 'It went a long way, then fell. A little harder!', orbit: 'It never lands, it keeps circling! Satellites do just this.' },
+    hobbies: ['Drawing', 'Drama', 'Stories', 'Dancing', 'Singing'], hobbyLabel: 'Hobbies',
+    count: (v) => `${v} students`, sum: (h, v) => `${h}: ${v} students × 12° = ${v * 12}°`,
+    mean: { boy: 'chhele', walked: 'hantlo', searching: 'khunjte khunjte', clouds: 'megh' },
+    meaning: (w, m) => `In Bengali, ${w} is ‘${m}’.`,
+    kids: [['Riya', '2 questions left'], ['Soumya', 'stuck on pie charts'], ['Ayesha', '1 question left']],
+    verdict: ['AI: You didn’t write what this pull between the books is called.', 'You said the answer is right. Riya passes!'], accept: ['This answer is right', 'Undo'],
+    tickle: 'That tickles!', whoa: 'Whoa, whoa!', catchMe: 'Can’t catch me!', laugh: 'Hee hee hee!', dizzy: 'I’m so dizzy!', fly: 'I’m flying!', yikes: 'Yikes!',
+    sheet: {
+      title: 'Science 1.2 · Earth’s pull, g and weight', ask: ['A body has a mass of 6 kg. Find its weight', 'on Earth and on the Moon. Show each step.'],
+      earth: ['Earth pulls 1 kg with 9.8 N', 'so 6 kg: 6 × 9.8 = 58.8 N'], moon: ['The Moon pulls 1/6 as hard', 'so 58.8 ÷ 6 = 9.8 N'], end: 'Earth 58.8 N, Moon 9.8 N',
+      praise: 'Great! Both steps right, units too.', pass: 'Pass',
+    },
+    nav: 'Main', swap: 'এই পাতাটা বাংলায় পড়ো',
+    page: {
+      title: 'Pathshala 8: a Class 8 study app for West Bengal (WBBSE)',
+      name: 'Pathshala 8', n8: '8', navBooks: 'What’s inside', navDidi: 'Ask Didi', navExam: 'Checking', navMentor: 'For teachers', login: 'Log in',
+      h1: 'Lessons not <br><em class="wiggle">sinking in?</em> <br>Get the picture!',
+      intro: 'A study app for Class 8 students in West Bengal, India. It explains their science, maths and English textbooks in pictures. You read, write the answer in your notebook, and AI checks it. The lessons themselves are in Bengali.',
+      start: 'Start studying', teach: 'I teach',
+      combH: 'A comb can pick up paper!', combP: 'Comb dry hair, then hold the comb near some bits of paper. They jump right up to it. Try it here: shake your mouse or finger quickly from side to side, then bring the comb to the paper.', combSrc: 'Why does it happen? That’s in Science, chapter 1.2',
+      speedTag: 'speed', pullTag: 'pull',
+      throwH: 'What if you throw it really hard?', throwP: 'Throw gently and it lands nearby. Throw hard and it lands far away. And very, very hard? It never lands at all. It just keeps going round the Earth. Drag the red button to the right and see.', throwL: 'How hard will you throw?',
+      pieH: 'Who loves what?', pieP: 'The hobbies of 30 students in one class. One look at the circle tells you how many like what. It’s called a pie chart. Each student gets 12°. Tap a hobby.',
+      cloudH: 'English stories, made clear in Bengali', cloudP: 'Every line of the story comes with its Bengali meaning and how to say it. Tap any underlined word, and watch the boy act it out.', thunder: 'Make it thunder',
+      booksH: 'What can you study?', booksP: 'Three textbooks, 55 chapters. 6 of them are ready now. The rest are coming, one by one.', ready: 'Ready now', later: 'Coming later',
+      didiH: 'Stuck? Just ask Didi', didiP: 'Didi is Bengali for ‘big sister’. This one is an AI, not a person. But she speaks Bengali, and never gets cross, even if you ask the same thing ten times. Talk to her or type. She won’t tell you the test answers, though!',
+      chat1: 'Didi, why doesn’t the Moon fall down?', chat2: 'Remember throwing something really hard a moment ago? Did it land?', chat3: 'No, it kept going round.', chat4: 'The Moon is doing just that. It moves so fast that it keeps going round and never hits the ground.',
+      examH: 'Finished writing? Show your notebook', step1: 'Read, then write the answers in your notebook.', step2: 'Take a photo of the page and send it.', step3: 'AI tells you what’s right and what’s missing.', examP: 'Got it wrong? Try again, as often as you need.',
+      mentorH: 'Teaching someone at home?', mentorP: 'Add them here. You can see how much they have studied and where they got stuck, even from far away. We call the person who teaches a mentor.',
+      seeT: 'See the notebook yourself', seeD: 'The photo of what they wrote is there, and so is what the AI said.', fixT: 'Correct the AI when it’s wrong', fixD: 'The answer is right, but the AI said no? You can overrule it.', costT: 'Every rupee is written down', costD: 'Running the AI costs money, and you pay for your own students. To begin, you get a secret code (key) from an AI company and paste it in.', mentorB: 'Open a mentor account',
+      mine: 'My students', riya: 'Riya’s answer', hand: 'Rain falls because of gravity. Two books pull each other too, but so weakly that we never feel it.', sample: 'Sample names and answer',
+      startH: 'Now it’s your turn', startP: 'The first lesson is ‘Force and how we measure it’. It starts with kicking a football. You need a username to get in, and the person who teaches you will make you one.',
+      foot1: 'Pathshala 8, for Class 8 students in West Bengal', foot2: 'Not an official site of the Board',
+    },
+  },
+};
+LANG.id = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'bn';
+LANG.now = LANG[LANG.id];

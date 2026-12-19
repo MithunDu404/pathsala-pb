@@ -1,0 +1,131 @@
+/* The student app's paper world, shared with the landing page (public/welcome/style.css).
+   Student screens put `play` on <html>; the mentor pages stay plain. */
+@font-face { font-family: 'Anek Paper'; src: url('../assets/fonts/anek-bangla-bengali-750.woff2') format('woff2'); font-weight: 600 800; font-display: swap; unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC; }
+@font-face { font-family: 'Anek Paper'; src: url('../assets/fonts/anek-bangla-latin-750.woff2') format('woff2'); font-weight: 600 800; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DC, U+2000-200B, U+200E-206F, U+2122, U+2212; }
+@font-face { font-family: 'Atma'; src: url('../assets/fonts/atma-bengali-500.woff2') format('woff2'); font-weight: 500; font-display: swap; unicode-range: U+0951-0952, U+0980-09FE, U+200C-200D, U+20B9, U+25CC; }
+@font-face { font-family: 'Atma'; src: url('../assets/fonts/atma-latin-500.woff2') format('woff2'); font-weight: 500; font-display: swap; unicode-range: U+0000-00FF, U+2000-200B, U+200E-206F; }
+
+.play {
+  --bg-paper: #fffaf0;
+  --bg-stage: #f8f0de;
+  --bg-card: #fffefa;
+  --bg-muted: #efe5cf;
+  --border-subtle: #e8dcc2;
+  --ink-primary: #1d0c12;
+  --ink-secondary: #4b3a3c;
+  --ink-muted: #65534f;
+  --subject-science: #0d6b60;
+  --subject-science-tint: #e3f5f0;
+  --subject-math: #1f53d6;
+  --subject-math-tint: #e8eefe;
+  --subject-english: #a3215c;
+  --subject-english-tint: #fdecf3;
+  --font-bn-display: 'Anek Paper', 'Hind Siliguri', 'Noto Sans Bengali', system-ui, sans-serif;
+  --font-hand: 'Atma', 'Noto Sans Bengali', system-ui, sans-serif;
+  --red: #d92413;
+  --sun: #ffcf33;
+  --topbar-h: 64px;
+  --tabbar-h: 66px;
+  --spring: linear(0, .009, .035 2.1%, .141, .281 6.7%, .723 12.9%, .938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, .991, .977 51%, .974 53.8%, .975 57.1%, .997 69.8%, 1.003 76.9%, 1);
+  --torn-t: url('../assets/paper/torn.svg');
+  --torn-b: url('../assets/paper/torn-b.svg');
+  --torn2-t: url('../assets/paper/torn2.svg');
+  --torn2-b: url('../assets/paper/torn2-b.svg');
+  --solid: linear-gradient(#000 0 0);
+}
+.font-hand { font-family: var(--font-hand); font-weight: 500; }
+.play :is(h1, h2, h3, .font-display, .btn-primary) { word-spacing: .14em; }
+
+.play :is(h1, h2)[lang=en] { font-family: var(--font-bn-display); line-height: 1.15; }
+
+/* ---------- skies ---------- */
+.sky { position: fixed; inset: 0; height: 100lvh; z-index: -10; pointer-events: none; }
+.sky::after { content: ''; position: absolute; inset: 0; opacity: .2; mix-blend-mode: soft-light;
+  background: url('../assets/paper/grain.png') 0 0 / 80px; }
+.sky[data-sky=home] { background: radial-gradient(70% 45% at 78% 22%, rgb(165 220 255 / .55), transparent), linear-gradient(#1237b8, #2f78ee 46%, #f79a8f 80%, #ffab3d); }
+.sky[data-sky=science] { background: radial-gradient(70% 45% at 75% 25%, rgb(255 240 166 / .8), transparent), linear-gradient(#ffd23d, #ffbd2b 50%, #ff9a35); }
+.sky[data-sky=math] { background: radial-gradient(70% 45% at 75% 25%, rgb(255 217 176 / .7), transparent), linear-gradient(#ff7a5a, #ff8b63 50%, #ffb48a); }
+.sky[data-sky=english] { background: radial-gradient(70% 45% at 75% 25%, rgb(216 239 224 / .28), transparent), linear-gradient(#12343d, #2f6670 60%, #7fae9f); }
+.sky[data-sky=day] { background: radial-gradient(70% 45% at 75% 25%, rgb(255 243 207 / .8), transparent), linear-gradient(#58b4ff, #b5dcff 55%, #ffc59a); }
+.sky[data-sky=exam] { background: radial-gradient(80% 50% at 50% 20%, rgb(255 227 161 / .16), transparent), linear-gradient(#06322f, #0d5a53 60%, #12685d); }
+.on-sky { color: var(--ink-primary); }
+.on-sky:is([data-sky=home], [data-sky=english], [data-sky=exam]) { color: #fff; }
+
+/* ---------- torn paper: drawn behind the content, so nothing inside is clipped ---------- */
+.paper { position: relative; isolation: isolate; --paper: var(--bg-paper); }
+.paper::before, .paper::after { content: ''; position: absolute; inset: -5px 0; z-index: -1; background: var(--paper);
+  mask: var(--t, var(--torn-t)) 0 0 / 320px 16px repeat-x, var(--solid) 0 15px / 100% calc(100% - 30px) no-repeat, var(--b, var(--torn-b)) 0 100% / 320px 16px repeat-x; }
+.paper::before { z-index: -2; background: #2a0a12; opacity: .17; transform: translate(5px, 7px); }
+.paper-2 { --t: var(--torn2-t); --b: var(--torn2-b); }
+.paper-accent { --paper: var(--accent); color: #fff; }
+.paper-sun { --paper: var(--sun); }
+.label { display: inline-block; padding: 5px 18px 3px; font-family: var(--font-bn-display); font-weight: 700; font-size: 19px; line-height: 1.4; word-spacing: .14em; rotate: -1.2deg; }
+
+/* ---------- things to press ---------- */
+.play .btn-primary { border-radius: 13px 9px 14px 8px; border-bottom-width: 4px; font-family: var(--font-bn-display); font-weight: 700; font-size: 18px; min-height: 52px; line-height: 1.25; transition: transform .45s var(--spring); }
+.play .btn-primary:hover { transform: rotate(-.7deg) scale(1.015); }
+.play .btn-primary:active { transform: translateY(3px) scale(.985); transition-duration: .08s; }
+.btn-red { --accent: var(--red); }
+.play-card { transition: transform .5s var(--spring); }
+@media (hover: hover) { .play-card:hover { transform: translateY(-4px) rotate(-.6deg); } }
+.play-card:active { transform: scale(.98); transition-duration: .1s; }
+
+.subject-panel { width: 118px; flex: none; padding: 12px 10px; border-radius: 12px 7px 14px 8px; }
+.subject-panel[data-sky=science] { background: #ffc83a; }
+.subject-panel[data-sky=math] { background: #ff8b63; }
+.subject-panel[data-sky=english] { background: #2f6670; }
+@media (min-width: 768px) { .subject-panel { width: 100%; padding: 16px 40px; } }
+
+/* ---------- pictures that play when their card is touched ---------- */
+.art-jump, .art-slice, .art-sway, .art-bolt { transition: transform .7s var(--spring) var(--d, 0ms), opacity .15s; }
+.art-sway { transform-box: fill-box; transform-origin: 50% 50%; }
+.art-bolt { opacity: 0; }
+.art-host:is(:hover, :active, :focus-visible) .art-jump { transform: translateY(var(--up)); }
+.art-host:is(:hover, :active, :focus-visible) .art-slice { transform: translate(var(--x), var(--y)); }
+.art-host:is(:hover, :active, :focus-visible) .art-sway { transform: rotate(-5deg) scale(1.04); }
+.art-host:is(:hover, :active, :focus-visible) .art-bolt { opacity: 1; }
+.art-host:is(:hover, :active, :focus-visible) .art-rain { animation: rain .5s linear var(--d) infinite; }
+@keyframes rain { from { transform: translate(3px, -9px); opacity: 0; } 40% { opacity: 1; } to { transform: translate(-5px, 16px); opacity: 0; } }
+
+/* ---------- strips at the top and bottom of the screen: torn only on the inner side ---------- */
+.strip-top { position: sticky; top: 0; z-index: 20; --t: var(--solid); }
+.strip-top::after, .strip-top::before { inset: 0 0 -10px; }
+.strip-top::before { transform: translateY(4px); }
+.strip-bottom { position: fixed; inset: auto 0 0; z-index: 20; --b: var(--solid); }
+.strip-bottom::after, .strip-bottom::before { inset: -8px 0 0; }
+.strip-bottom::before { transform: translateY(-4px); opacity: .1; }
+
+/* ---------- tab bar ---------- */
+.tab { position: relative; isolation: isolate; }
+.tab-art { transition: transform .5s var(--spring); }
+.tab:hover .tab-art { transform: rotate(-8deg); }
+.tab[aria-current=page] .tab-art { transform: translateY(-2px) scale(1.12) rotate(-4deg); }
+.tab[aria-current=page]::before { content: ''; position: absolute; inset: 5px 12%; z-index: -1; background: var(--sun); border-radius: 12px 8px 13px 7px; rotate: -1.5deg; }
+
+/* ---------- speech ---------- */
+.bubble { position: relative; background: var(--bg-paper); color: var(--ink-primary); border-radius: 22px 20px 24px 18px; padding: 12px 18px 10px; font-family: var(--font-hand); font-weight: 500; font-size: 20px; line-height: 1.4; }
+.bubble::after { content: ''; position: absolute; right: -13px; bottom: 20px; width: 24px; height: 22px; background: inherit; clip-path: polygon(0 0, 100% 72%, 0 100%); }
+.bubble-in { animation: bubble-in .55s var(--spring) both; transform-origin: 100% 80%; }
+@keyframes bubble-in { from { transform: scale(.7) rotate(4deg); opacity: 0; } }
+
+/* ---------- reading pages: clean paper, the play stays around it ---------- */
+.reading { background: var(--bg-paper); }
+@media (min-width: 1024px) { .reading { box-shadow: 8px 0 0 rgb(42 10 18 / .12), -8px 0 0 rgb(42 10 18 / .06); } }
+.thread { position: relative; height: 22px; margin: 0 18px 0 14px; }
+.thread::before { content: ''; position: absolute; left: 0; right: 0; top: 12px; border-top: 2px dashed rgb(255 255 255 / .45); }
+.thread i { position: absolute; left: 0; top: 11px; height: 4px; border-radius: 2px; background: var(--sun); transition: width .6s var(--ease-out); }
+.thread .kite { position: absolute; top: -7px; width: 25px; margin-left: -15px; rotate: 24deg; transition: left .6s var(--ease-out); }
+.page-in { animation: page-in .32s var(--ease-out); }
+@keyframes page-in { from { transform: translateX(22px); opacity: 0; } }
+.sticky-note { position: relative; background: linear-gradient(175deg, #ffe58a, #ffd95e); padding: 20px 18px 14px; border-radius: 3px 3px 22px 3px; rotate: -.5deg; box-shadow: 5px 6px 0 rgb(42 10 18 / .1); }
+.sticky-note::before { content: ''; position: absolute; top: -9px; left: 50%; width: 84px; height: 20px; margin-left: -42px; background: rgb(255 255 255 / .75); border: 1px solid rgb(42 10 18 / .07); rotate: -2deg; }
+
+/* ---------- the chapter's lessons, hung on one string ---------- */
+.string > li { position: relative; }
+.string > li:not(:last-child)::before { content: ''; position: absolute; left: 22px; top: 60px; bottom: -10px; border-left: 3px dashed color-mix(in srgb, var(--accent) 45%, transparent); }
+.badge-now { animation: badge-now 2.2s ease-in-out infinite; }
+@keyframes badge-now { 50% { transform: rotate(-6deg) scale(1.08); } }
+
+/* ---------- Didi's corner ---------- */
+.didi-sky { background: radial-gradient(60% 90% at 82% 40%, rgb(255 154 92 / .5), transparent), linear-gradient(#3d0a33, #8e1b4e 62%, #ff6b45); color: #fff; }
+@media (max-height: 560px) { .didi-corner { display: none; } }

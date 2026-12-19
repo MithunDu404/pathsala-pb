@@ -1,0 +1,1603 @@
+subjectId: english
+chapterId: '2'
+glossary:
+- id: translated-story
+  termBn: অনূদিত গল্প
+  termEn: Translated Story
+  meaningBn: এক ভাষায় লেখা গল্প অন্য ভাষায় রূপান্তরিত করা হলে তাকে অনূদিত গল্প বলে; যেমন উর্দু গল্প ‘বাদল’ থেকে ইংরেজি ‘Clouds’।
+- id: simile-comparison
+  termBn: উপমা বা তুলনা
+  termEn: Simile / Comparison
+  meaningBn: দুটি ভিন্ন জিনিসের মধ্যে like বা as ব্যবহার করে মিল দেখানো, যেমন হারানো শিশুর সঙ্গে মেঘের তুলনা।
+- id: future-continuous
+  termBn: ঘটমান ভবিষ্যৎ কাল
+  termEn: Future Continuous Tense
+  meaningBn: ভবিষ্যতের কোনো নির্দিষ্ট সময়ে যে কাজ চলতে থাকবে, তা বোঝাতে ক্রিয়ার রূপ (shall/will be + verb-ing)।
+- id: future-perfect
+  termBn: পুরাঘটিত ভবিষ্যৎ কাল
+  termEn: Future Perfect Tense
+  meaningBn: ভবিষ্যতের কোনো নির্দিষ্ট সময়ের মধ্যে যে কাজ শেষ হয়ে যাবে, তা বোঝাতে ক্রিয়ার রূপ (shall/will have + past participle)।
+- id: prefix-antonym
+  termBn: উপসর্গে বিপরীত শব্দ
+  termEn: Prefix Antonym
+  meaningBn: মূল শব্দের শুরুতে dis-, un-, im-, il- ইত্যাদি উপসর্গ যোগ করে তৈরি বিপরীত অর্থের শব্দ।
+lessons:
+- id: eng-2-l1
+  titleBn: মেঘের খোঁজে
+  titleEn: In Search of the Clouds
+  bookPages:
+  - 16
+  - 17
+  estimatedMinutes: 15
+  cards:
+  - id: eng-2-l1-c1
+    kind: explain
+    title: লেখক ও গল্পের শুরু
+    visual: fig-clouds-author
+    bookPage: 16
+    bilingual:
+      lines:
+      - en: Intizar Hussain, born in 1923, is a famous writer from Pakistan who writes short stories and novels in Urdu, and also columns for newspapers in English.
+        pronBn: ইন্তিজার হুসেন, বর্ন ইন নাইনটিন টোয়েন্টি থ্রি, ইজ আ ফেমাস রাইটার ফ্রম পাকিস্তান হু রাইটস শর্ট স্টোরিজ অ্যান্ড নভেলস ইন উর্দু, অ্যান্ড অলসো কলামস ফর নিউজপেপার্স ইন ইংলিশ।
+        bn: 1923 সালে জন্ম নেওয়া ইন্তিজার হুসেন পাকিস্তানের এক বিখ্যাত লেখক; তিনি উর্দুতে ছোটোগল্প ও উপন্যাস এবং ইংরেজিতে সংবাদপত্রের কলাম লেখেন।
+      - en: He has received many awards in Pakistan, India and the Middle East.
+        pronBn: হি হ্যাজ রিসিভড মেনি অ্যাওয়ার্ডস ইন পাকিস্তান, ইন্ডিয়া অ্যান্ড দ্য মিডল ইস্ট।
+        bn: তিনি পাকিস্তান, ভারত ও মধ্যপ্রাচ্যে বহু পুরস্কার পেয়েছেন।
+      - en: The Seventh Door and Leaves are among his books translated into English.
+        pronBn: দ্য সেভেন্থ ডোর অ্যান্ড লিভস আর অ্যামাং হিজ বুকস ট্রান্সলেটেড ইনটু ইংলিশ।
+        bn: ইংরেজিতে অনূদিত তাঁর বইগুলোর মধ্যে ‘দ্য সেভেন্থ ডোর’ এবং ‘লিভস’ উল্লেখযোগ্য।
+      - en: His Urdu short story Badal has been translated as Clouds by Rakshanda Jalil.
+        pronBn: হিজ উর্দু শর্ট স্টোরি বাদল হ্যাজ বিন ট্রান্সলেটেড অ্যাজ ক্লাউডস বাই রাখশান্দা জালিল।
+        bn: তাঁর উর্দু ছোটোগল্প ‘বাদল’ রাখশান্দা জালিলের অনুবাদে ‘ক্লাউডস’ নামে প্রকাশিত হয়েছে।
+      - en: The present text is its edited version.
+        pronBn: দ্য প্রেজেন্ট টেক্সট ইজ ইটস এডিটেড ভার্শন।
+        bn: বর্তমান পাঠ্যাংশটি সেই গল্পেরই একটি সম্পাদিত রূপ।
+      - en: Which season do you like the most? Name three objects of nature that are commonly seen in that season.
+        pronBn: হুইচ সিজন ডু ইউ লাইক দ্য মোস্ট? নেম থ্রি অবজেক্টস অফ নেচার দ্যাট আর কমনলি সিন ইন দ্যাট সিজন।
+        bn: কোন ঋতু তোমার সবচেয়ে ভালো লাগে? সেই ঋতুতে সাধারণত দেখা যায় প্রকৃতির এমন তিনটি জিনিসের নাম বলো।
+      - en: 'From the list given below, point out the action that you dislike the most and give reasons for your answer : (a) sleeping (b) playing (c) waiting'
+        pronBn: 'ফ্রম দ্য লিস্ট গিভেন বিলো, পয়েন্ট আউট দি অ্যাকশন দ্যাট ইউ ডিসলাইক দ্য মোস্ট অ্যান্ড গিভ রিজনস ফর ইয়োর অ্যানসার: (এ) স্লিপিং (বি) প্লেয়িং (সি) ওয়েটিং'
+        bn: 'নিচের তালিকা থেকে যে কাজটি তোমার সবচেয়ে অপছন্দ তা বেছে নাও ও কারণ বলো: (ক) ঘুমানো (খ) খেলা করা (গ) অপেক্ষা করা'
+      vocab:
+      - word: famous
+        pronunciationBn: ফেমাস
+        meaningBn: বিখ্যাত
+      - word: novels
+        pronunciationBn: নভেলস
+        meaningBn: উপন্যাস (novel-এর বহুবচন)
+      - word: columns
+        pronunciationBn: কলামস
+        meaningBn: সংবাদপত্রের নিয়মিত প্রবন্ধ বা স্তম্ভ
+      - word: received
+        pronunciationBn: রিসিভড
+        meaningBn: 'receive-এর রূপ: লাভ করা বা পাওয়া'
+      - word: awards
+        pronunciationBn: অ্যাওয়ার্ডস
+        meaningBn: পুরস্কার (award-এর বহুবচন)
+      - word: translated
+        pronunciationBn: ট্রান্সলেটেড
+        meaningBn: 'translate-এর রূপ: অনূদিত'
+      - word: edited version
+        pronunciationBn: এডিটেড ভার্শন
+        meaningBn: সম্পাদিত রূপ
+      - word: season
+        pronunciationBn: সিজন
+        meaningBn: ঋতু
+      - word: objects of nature
+        pronunciationBn: অবজেক্টস অফ নেচার
+        meaningBn: প্রকৃতির উপাদান বা জিনিস
+      - word: commonly
+        pronunciationBn: কমনলি
+        meaningBn: সাধারণত
+      - word: dislike
+        pronunciationBn: ডিসলাইক
+        meaningBn: অপছন্দ করা
+      - word: reasons
+        pronunciationBn: রিজনস
+        meaningBn: কারণসমূহ
+    bodyBn: |
+      ইন্তিজার হুসেন গল্প লেখেন উর্দুতে। তাঁর একটি গল্পের নাম ‘বাদল’, মানে মেঘ। রাখশান্দা জালিল সেটি ইংরেজিতে লিখলেন, নাম হলো ‘Clouds’। এক ভাষা থেকে অন্য ভাষায় আনা এমন গল্পকে বলে [[translated-story]]।
+
+      গল্প শুরুর আগে বই দুটি কথা ভাবতে বলছে: তোমার প্রিয় ঋতু, আর কোন কাজটা তোমার সবচেয়ে অপছন্দ। তালিকায় আছে **waiting** বা অপেক্ষা। মনে রেখো, কারণ এই গল্পের ছেলেটি মেঘের অপেক্ষাতেই আছে।
+    realLifeBn: গ্রীষ্মের প্রচণ্ড গরমের পর কালো মেঘ আর বৃষ্টির জন্য সবাই অপেক্ষা করে।
+    keyIdeaBn: ‘Clouds’ একটি উর্দু গল্পের ইংরেজি অনুবাদ; গল্পটি এক ছেলের মেঘ খোঁজার।
+  - id: eng-2-l1-c2
+    kind: explain
+    title: মাটির পথ ধরে ঘাসুড়ের সাথে দেখা
+    visual: fig-clouds-grasscutter
+    bookPage: 16
+    bilingual:
+      lines:
+      - en: He wandered far in search of the clouds, down winding paths and alleys, till he reached the old mud hut.
+        pronBn: হি ওয়ানডার্ড ফার ইন সার্চ অফ দ্য ক্লাউডস, ডাউন ওয়াইন্ডিং পাথস অ্যান্ড অ্যালিজ, টিল হি রিচ্‌ট দি ওল্ড মাড হাট।
+        bn: মেঘের খোঁজে সে আঁকাবাঁকা পথ আর গলি পেরিয়ে অনেক দূর ঘুরে বেড়াল, যতক্ষণ না পুরোনো মাটির কুঁড়েঘরটার কাছে পৌঁছল।
+      - en: There, he turned on to the dirt **track**.
+        pronBn: দেয়ার, হি টার্নড অন টু দ্য ডার্ট ট্র্যাক।
+        bn: সেখানে পৌঁছে সে মেঠো কাঁচা রাস্তায় বাঁক নিল।
+      - en: He saw a grass-cutter coming from the other direction, a bundle of freshly cut grass balanced on his head.
+        pronBn: হি স আ গ্রাস-কাটার কামিং ফ্রম দি আদার ডিরেকশন, আ বানডল অফ ফ্রেশলি কাট গ্রাস ব্যালান্সড অন হিজ হেড।
+        bn: সে দেখল উলটো দিক থেকে এক ঘাসুড়ে আসছে, তার মাথায় সদ্য কাটা ঘাসের আঁটি ভারসাম্য করে রাখা।
+      - en: He stopped the man and asked, "Have you seen the clouds there?"
+        pronBn: হি স্টপ্‌ট দ্য ম্যান অ্যান্ড আস্ক্‌ট, "হ্যাভ ইউ সিন দ্য ক্লাউডস দেয়ার?"
+        bn: সে লোকটিকে থামিয়ে জিজ্ঞাসা করল, "আপনি কি ওদিকে মেঘ দেখেছেন?"
+      - en: '"Clouds?"'
+        pronBn: '"ক্লাউডস?"'
+        bn: '"মেঘ?"'
+      vocab:
+      - word: track
+        pronunciationBn: ট্র্যাক
+        meaningBn: সরু মেঠো পথ বা রাস্তা
+        meaningEn: path
+      - word: wandered
+        pronunciationBn: ওয়ানডার্ড
+        meaningBn: 'wander-এর অতীত রূপ: উদ্দেশ্যহীন বা ব্যাকুলভাবে ঘুরে বেড়ানো'
+      - word: in search of
+        pronunciationBn: ইন সার্চ অফ
+        meaningBn: কোনো কিছুর খোঁজে
+      - word: winding
+        pronunciationBn: ওয়াইন্ডিং
+        meaningBn: আঁকাবাঁকা বা মোড়-নেওয়া
+      - word: alleys
+        pronunciationBn: অ্যালিজ
+        meaningBn: সরু গলি (alley-এর বহুবচন)
+      - word: mud hut
+        pronunciationBn: মাড হাট
+        meaningBn: মাটির তৈরি কুঁড়েঘর
+      - word: grass-cutter
+        pronunciationBn: গ্রাস-কাটার
+        meaningBn: যে ঘাস কাটে (ঘাসুড়ে)
+      - word: direction
+        pronunciationBn: ডিরেকশন
+        meaningBn: দিক বা অভিমুখ
+      - word: bundle
+        pronunciationBn: বানডল
+        meaningBn: আঁটি বা বোঝা
+      - word: balanced
+        pronunciationBn: ব্যালান্সড
+        meaningBn: 'balance-এর রূপ: ভারসাম্য বজায় রেখে রাখা'
+    bodyBn: |
+      গল্প শুরু হচ্ছে মাঝপথ থেকে। এক ছেলে মেঘ খুঁজতে খুঁজতে আঁকাবাঁকা পথ আর গলি পেরিয়ে বহু দূর চলে এসেছে। পুরোনো মাটির ঘরটার কাছে এসে সে মেঠো পথে নামল।
+
+      উলটো দিক থেকে আসছে একজন, মাথায় সদ্য কাটা ঘাসের আঁটি। ছেলেটি তাকে থামিয়ে জানতে চাইল, সে ওদিকে মেঘ দেখেছে কি না। এই প্রথম পথচারীটি হলো **ঘাসুড়ে (grass-cutter)**।
+    keyIdeaBn: মেঘের খোঁজে দূরের মেঠো পথে বেরিয়ে ছেলেটি প্রথম জিজ্ঞাসা করল এক ঘাসুড়েকে।
+  - id: eng-2-l1-c3
+    kind: explain
+    title: ঘাসুড়ের বিস্ময় ও ছেলেটির হতাশা
+    visual: fig-clouds-boy-walking
+    bookPage: 17
+    bilingual:
+      lines:
+      - en: The grass-cutter was amazed, as though he had been asked the most **peculiar** question.
+        pronBn: দ্য গ্রাস-কাটার ওয়াজ অ্যামেজড, অ্যাজ দো হি হ্যাড বিন আস্ক্‌ট দ্য মোস্ট পিকিউলিয়ার কোয়েশ্চন।
+        bn: ঘাসুড়ে ভীষণ অবাক হলো, যেন তাকে সবচেয়ে অদ্ভুত কোনো প্রশ্ন করা হয়েছে।
+      - en: '"Yes, clouds."'
+        pronBn: '"ইয়েস, ক্লাউডস।"'
+        bn: '"হ্যাঁ, মেঘ।"'
+      - en: He was disappointed to see that the grass-cutter was still mystified.
+        pronBn: হি ওয়াজ ডিসঅ্যাপয়েন্টেড টু সি দ্যাট দ্য গ্রাস-কাটার ওয়াজ স্টিল মিস্টিফাইড।
+        bn: ঘাসুড়ে তখনও হতবুদ্ধি হয়ে আছে দেখে ছেলেটি হতাশ হলো।
+      vocab:
+      - word: peculiar
+        pronunciationBn: পিকিউলিয়ার
+        meaningBn: অদ্ভুত বা অচেনা রকমের
+        meaningEn: strange
+      - word: amazed
+        pronunciationBn: অ্যামেজড
+        meaningBn: ভীষণ অবাক বা বিস্মিত
+      - word: as though
+        pronunciationBn: অ্যাজ দো
+        meaningBn: যেন
+      - word: disappointed
+        pronunciationBn: ডিসঅ্যাপয়েন্টেড
+        meaningBn: আশাহত বা হতাশ
+      - word: mystified
+        pronunciationBn: মিস্টিফাইড
+        meaningBn: হতবুদ্ধি বা কিছুই বুঝতে না পারা অবস্থা
+    bodyBn: |
+      ভাবো তো, রাস্তায় কেউ তোমার কাছে মেঘের খোঁজ করছে, যেন মেঘ একটা হারানো ছাগল! ঘাসুড়ের তা-ই মনে হলো। এমন অদ্ভুত (**peculiar**) প্রশ্ন সে কখনও শোনেনি।
+
+      ছেলেটি আবার জোর দিয়ে বলল, "Yes, clouds." তবু লোকটি হতভম্ব (**mystified**) হয়েই রইল। উত্তর মিলল না, তাই ছেলেটি হলো **হতাশ (disappointed)**।
+    keyIdeaBn: মেঘের খোঁজ শুনে ঘাসুড়ে হতবুদ্ধি হওয়ায় ছেলেটির মনে প্রথম হতাশা এল।
+  - id: eng-2-l1-c4
+    kind: explain
+    title: চাষির সাথে দেখা
+    visual: fig-clouds-farmer
+    bookPage: 17
+    bilingual:
+      lines:
+      - en: He walked on until he came upon a farmer ploughing his field.
+        pronBn: হি ওয়াক্‌ট অন আনটিল হি কেম আপন আ ফার্মার প্লাউইং হিজ ফিল্ড।
+        bn: সে হাঁটতে থাকল, যতক্ষণ না নিজের খেতে লাঙল-দেওয়া এক চাষির সামনে এসে পৌঁছল।
+      - en: He asked him the same question, "Did the clouds come here?"
+        pronBn: হি আস্ক্‌ট হিম দ্য সেম কোয়েশ্চন, "ডিড দ্য ক্লাউডস কাম হেয়ার?"
+        bn: সে তাঁকেও একই প্রশ্ন করল, "মেঘ কি এখানে এসেছিল?"
+      - en: The farmer, too, couldn't make sense of the question.
+        pronBn: দ্য ফার্মার, টু, কুডন্ট মেক সেন্স অফ দ্য কোয়েশ্চন।
+        bn: চাষিও প্রশ্নটার কোনো মানে খুঁজে পেলেন না।
+      - en: '"Clouds?" he asked.'
+        pronBn: '"ক্লাউডস?" হি আস্ক্‌ট।'
+        bn: '"মেঘ?" তিনি জিজ্ঞাসা করলেন।'
+      - en: '"Yes, clouds."'
+        pronBn: '"ইয়েস, ক্লাউডস।"'
+        bn: '"হ্যাঁ, মেঘ।"'
+      vocab:
+      - word: came upon
+        pronunciationBn: কেম আপন
+        meaningBn: 'come upon-এর অতীত রূপ: হঠাৎ সামনে পেয়ে যাওয়া বা দেখা হওয়া'
+      - word: ploughing
+        pronunciationBn: প্লাউইং
+        meaningBn: 'plough-এর চলমান রূপ: লাঙল দেওয়া'
+      - word: field
+        pronunciationBn: ফিল্ড
+        meaningBn: চাষের খেত বা মাঠ
+      - word: make sense of
+        pronunciationBn: মেক সেন্স অফ
+        meaningBn: অর্থ বা মানে বুঝতে পারা
+    bodyBn: |
+      ছেলেটি হাল ছাড়ল না। হাঁটতে হাঁটতে সে এক চাষির কাছে এল। চাষি তখন খেতে লাঙল দিচ্ছেন। আবার সেই একই প্রশ্ন: মেঘ কি এদিকে এসেছিল।
+
+      চাষিও প্রশ্নটার মাথামুন্ডু বুঝলেন না। ইংরেজিতে এটাই **couldn't make sense of**, মানে অর্থ খুঁজে না পাওয়া। দুজন মানুষ, একই প্রশ্ন, একই অবাক মুখ।
+    keyIdeaBn: চাষির কাছেও একই প্রশ্ন করে ছেলেটি দেখল, কেউই তার কথার মানে বুঝছে না।
+  - id: eng-2-l1-c5
+    kind: explain
+    title: হারানো শিশুর মতো মেঘের খোঁজ
+    visual: fig-clouds-lost-child
+    bookPage: 17
+    bilingual:
+      lines:
+      - en: He was asking after the clouds like a man who has lost a child and asks **wayfarers** if they have seen a child wandering.
+        pronBn: হি ওয়াজ আস্কিং আফটার দ্য ক্লাউডস লাইক আ ম্যান হু হ্যাজ লস্ট আ চাইল্ড অ্যান্ড আস্কস ওয়েফেয়ারার্স ইফ দে হ্যাভ সিন আ চাইল্ড ওয়ানডারিং।
+        bn: যে মানুষ সন্তান হারিয়ে পথচারীদের কাছে জিজ্ঞাসা করে তাঁরা কোনো শিশুকে ঘুরে বেড়াতে দেখেছেন কি না, সে ঠিক তেমনভাবেই মেঘের খোঁজ করছিল।
+      - en: Perhaps the clouds, too, were lost children and he was going around asking people about them.
+        pronBn: পারহ্যাপস দ্য ক্লাউডস, টু, ওয়ার লস্ট চিলড্রেন অ্যান্ড হি ওয়াজ গোয়িং অ্যারাউন্ড আস্কিং পিপল অ্যাবাউট দেম।
+        bn: সম্ভবত মেঘগুলোও ছিল হারিয়ে যাওয়া শিশু, আর সে ঘুরে ঘুরে লোকেদের কাছে তাদেরই খোঁজ করছিল।
+      - en: But no one could give him a satisfactory answer.
+        pronBn: বাট নো ওয়ান কুড গিভ হিম আ স্যাটিসফ্যাক্টরি অ্যানসার।
+        bn: কিন্তু কেউই তাকে সন্তোষজনক কোনো উত্তর দিতে পারল না।
+      vocab:
+      - word: wayfarers
+        pronunciationBn: ওয়েফেয়ারার্স
+        meaningBn: পথচারী বা যাঁরা পায়ে হেঁটে পথ চলেন
+        meaningEn: travellers
+      - word: asking after
+        pronunciationBn: আস্কিং আফটার
+        meaningBn: কারও খোঁজখবর নেওয়া
+      - word: wandering
+        pronunciationBn: ওয়ানডারিং
+        meaningBn: এদিক-ওদিক ঘুরে বেড়ানো
+      - word: perhaps
+        pronunciationBn: পারহ্যাপস
+        meaningBn: সম্ভবত বা বোধহয়
+      - word: satisfactory
+        pronunciationBn: স্যাটিসফ্যাক্টরি
+        meaningBn: সন্তোষজনক বা মন-ভরা
+    bodyBn: |
+      কারও সন্তান হারিয়ে গেলে সে কী করে, ভাবো। পথে যাকে পায়, তাকেই থামিয়ে খোঁজ নেয়। ছেলেটিও মেঘের খোঁজ করছিল ঠিক সেভাবে। দুটি আলাদা জিনিসকে like দিয়ে এভাবে মেলানোই [[simile-comparison]]।
+
+      তার মনে হচ্ছিল, মেঘগুলোও বুঝি পথ-হারানো শিশু। কিন্তু মেঘ কোথায় গেছে, পথের মানুষ তা জানবে কী করে! তাই কেউ তাকে **satisfactory answer** বা মনের মতো উত্তর দিতে পারল না।
+    keyIdeaBn: ছেলেটি মেঘকে খুঁজছিল হারানো শিশুর মতো, কিন্তু কেউ মনের মতো উত্তর দিতে পারেনি।
+  assignment:
+    questions:
+    - id: eng-2-l1-q1
+      promptBn: ছেলেটি কোন কোন পথ পেরিয়ে কোথায় এসে পৌঁছল? সেখানে যে ঘাসুড়ের সঙ্গে দেখা হলো, তার মাথায় কী ছিল? দুটি ইংরেজি বাক্যে লেখো।
+      marks: 2
+      bookPage: 16
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-2-l1-c1
+      - eng-2-l1-c2
+      modelAnswerBn: The boy wandered down winding paths and alleys until he reached the old mud hut, where he turned on to a dirt track. There he saw a grass-cutter coming from the opposite direction with a bundle of freshly cut grass balanced on his head.
+      keyPointsBn:
+      - আঁকাবাঁকা পথ ও গলি পেরিয়ে পুরোনো মাটির কুঁড়েঘর ও মেঠো রাস্তায় (dirt track) পৌঁছানোর তথ্য ইংরেজিতে লেখা আছে
+      - ঘাসুড়ের মাথায় সদ্য কাটা ঘাসের আঁটি (bundle of freshly cut grass) থাকার কথা লেখা আছে
+    - id: eng-2-l1-q2
+      promptBn: ঘাসুড়ে আর চাষি, দুজনেই ছেলেটির প্রশ্ন শুনে অবাক হলেন কেন? লেখক ছেলেটির এই মেঘ খোঁজাকে কার খোঁজার সঙ্গে তুলনা করেছেন? ইংরেজিতে লেখো।
+      marks: 3
+      bookPage: 17
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-2-l1-c3
+      - eng-2-l1-c4
+      - eng-2-l1-c5
+      modelAnswerBn: Both the grass-cutter and the farmer could not make sense of his peculiar question because clouds are in the sky and people do not usually search for them on roads. The writer compares the boy to a man who has lost a child and asks wayfarers if they have seen the child wandering.
+      keyPointsBn:
+      - প্রশ্নটি তাদের কাছে অদ্ভুত বা অর্থহীন মনে হয়েছিল—তা লেখা আছে
+      - সন্তান-হারা মানুষের পথচারীদের কাছে খোঁজ নেওয়ার তুলনাটি ইংরেজিতে লেখা আছে
+    - id: eng-2-l1-q3
+      promptBn: peculiar (অদ্ভুত), wayfarers (পথচারীরা) আর mystified (হতভম্ব), এই তিনটি শব্দ দিয়ে তিনটি নতুন ইংরেজি বাক্য লেখো। গল্পের বাক্য নকল কোরো না, নিজের চেনা জীবন থেকে বানাও।
+      marks: 3
+      bookPage: 17
+      answerOn: any
+      kind: apply
+      covers:
+      - eng-2-l1-c3
+      - eng-2-l1-c5
+      modelAnswerBn: 1. The tiny green bird made a peculiar sound in the garden. 2. The tired wayfarers rested under the shade of a banyan tree. 3. Rina looked mystified when her friend spoke in a riddle.
+      keyPointsBn:
+      - peculiar, wayfarers ও mystified প্রতিটি শব্দ সঠিকভাবে ব্যবহৃত হয়েছে
+      - তিনটি সম্পূর্ণ নতুন ও ব্যাকরণগতভাবে সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-2-l1-q4
+      promptBn: 'ছেলেটির পথের একটা দৃশ্য খাতায় আঁকো: মেঠো পথ, মাটির ঘর, আর ঘাসুড়ে অথবা লাঙল-দেওয়া চাষি। ছবিতে অন্তত চারটি ইংরেজি নাম লেখো (যেমন mud hut, dirt track, grass-cutter, bundle of grass)। নীচে ছবিটা নিয়ে নিজের একটি ইংরেজি বাক্য লেখো।'
+      marks: 3
+      bookPage: 17
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-2-l1-c2
+      - eng-2-l1-c4
+      modelAnswerBn: খাতায় মাটির কুঁড়েঘর, মেঠো রাস্তা এবং ঘাসুড়ে বা চাষির ছবি আঁকা থাকবে এবং mud hut, dirt track, grass-cutter, bundle of grass বা farmer-এর মতো চারটি ইংরেজি লেবেল লেখা থাকবে। নিচে বাক্য থাকবে, যেমন "The boy stood on the dirt track near the old mud hut and asked about the clouds."
+      keyPointsBn:
+      - মেঠো পথ, মাটির ঘর ও ঘাসুড়ে বা চাষির দৃশ্য হাতে আঁকা আছে
+      - ছবিতে অন্তত চারটি প্রাসঙ্গিক ইংরেজি লেবেল লেখা আছে
+      - ছবির নিচে নিজের বানানো একটি সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-2-l1-q5
+      promptBn: ধরো, তুমিই সেই ঘাসুড়ে। একটা ছোটো ছেলে তোমাকে থামিয়ে মেঘের খোঁজ চাইল। তুমি অবাক, কিন্তু তাকে কষ্ট দিতে চাও না। তুমি তাকে কী বলবে, আর কেন বলবে? 2–3টি বাক্যে বাংলা বা ইংরেজিতে লেখো।
+      marks: 2
+      bookPage: 16
+      answerOn: any
+      kind: creative
+      covers:
+      - eng-2-l1-c1
+      - eng-2-l1-c5
+      modelAnswerBn: আমি বলতাম, "বাবু, মেঘ তো আকাশে ভেসে বেড়ায়, আজ আমি একটাও দেখিনি। তবে বাতাস যেদিকে বয়, মেঘ সেদিকেই যায়। রোদে বেশি ঘুরো না, বৃষ্টি এলে সবাই টের পাবে।" এভাবে বলতাম, কারণ তার প্রশ্নটা অদ্ভুত হলেও সে মন থেকে জানতে চাইছে।
+      keyPointsBn:
+      - ছেলেটিকে নরমভাবে, কষ্ট না দিয়ে কী বলবে তা লেখা আছে
+      - কেন ওভাবে বলবে, তার নিজের কারণ লেখা আছে
+- id: eng-2-l2
+  titleBn: রাতের মেঘ, সকালের ফাঁকা আকাশ
+  titleEn: Night Clouds, Empty Morning Sky
+  bookPages:
+  - 18
+  - 19
+  estimatedMinutes: 16
+  cards:
+  - id: eng-2-l2-c1
+    kind: explain
+    title: সকালে আম্মাজির কাছে প্রথম প্রশ্ন
+    visual: fig-clouds-ammaji
+    bookPage: 18
+    bilingual:
+      lines:
+      - en: His mother was the first he had asked in the morning, "Ammaji, where have the clouds gone?"
+        pronBn: হিজ মাদার ওয়াজ দ্য ফার্স্ট হি হ্যাড আস্ক্‌ট ইন দ্য মর্নিং, "আম্মাজি, হোয়্যার হ্যাভ দ্য ক্লাউডস গন?"
+        bn: সকালে ঘুম থেকে উঠে সে মাকেই প্রথম জিজ্ঞাসা করেছিল, "আম্মাজি, মেঘগুলো কোথায় চলে গেল?"
+      - en: '"Who''s gone where?" Ammaji said, as if he had asked an exceptionally stupid question.'
+        pronBn: '"হুজ গন হোয়্যার?" আম্মাজি সেড, অ্যাজ ইফ হি হ্যাড আস্ক্‌ট অ্যান একসেপশনালি স্টুপিড কোয়েশ্চন।'
+        bn: '"কে কোথায় গেছে?" আম্মাজি এমনভাবে বললেন, যেন সে অসাধারণ রকমের এক বোকা-বোকা প্রশ্ন করেছে।'
+      - en: '"Clouds."'
+        pronBn: '"ক্লাউডস।"'
+        bn: '"মেঘ।"'
+      - en: '"Clouds! Have you lost your mind, boy?'
+        pronBn: '"ক্লাউডস! হ্যাভ ইউ লস্ট ইয়োর মাইন্ড, বয়?'
+        bn: '"মেঘ! তোর কি মাথা খারাপ হয়েছে, খোকা?'
+      - en: Hurry up, now.
+        pronBn: হারি আপ, নাউ।
+        bn: এখন তাড়াতাড়ি কর।
+      - en: Wash quickly, eat your breakfast and go to school."
+        pronBn: ওয়াশ কুইকলি, ইট ইয়োর ব্রেকফাস্ট অ্যান্ড গো টু স্কুল।"
+        bn: তাড়াতাড়ি হাত-মুখ ধুয়ে প্রাতরাশ খেয়ে স্কুলে যা।"
+      vocab:
+      - word: exceptionally
+        pronunciationBn: একসেপশনালি
+        meaningBn: অসাধারণ বা অস্বাভাবিকভাবে
+      - word: stupid
+        pronunciationBn: স্টুপিড
+        meaningBn: বোকা বা অর্থহীন
+      - word: lost your mind
+        pronunciationBn: লস্ট ইয়োর মাইন্ড
+        meaningBn: মাথা খারাপ হওয়া বা পাগলের মতো কথা বলা
+      - word: hurry up
+        pronunciationBn: হারি আপ
+        meaningBn: তাড়াতাড়ি করা
+      - word: breakfast
+        pronunciationBn: ব্রেকফাস্ট
+        meaningBn: সকালের খাবার বা প্রাতরাশ
+    bodyBn: |
+      গল্প এবার একটু পিছিয়ে যায়, সেদিন সকালে। ঘুম থেকে উঠে ছেলেটি সবার আগে মাকেই জিজ্ঞেস করেছিল, মেঘেরা কোথায় গেল।
+
+      আম্মাজির মনে হলো, এর চেয়ে বোকা (**stupid**) প্রশ্ন আর হয় না। তিনি উত্তর দিলেন না, উলটে তাড়া দিলেন: হাত-মুখ ধোও, খাও, স্কুলে যাও। ছেলের মাথায় মেঘ, মায়ের মাথায় স্কুলের দেরি।
+    keyIdeaBn: আম্মাজি ছিলেন প্রথম মানুষ, যাঁকে সে প্রশ্ন করেছিল; পেল শুধু বকুনি আর তাড়া।
+  - id: eng-2-l2-c2
+    kind: explain
+    title: মন খারাপ নিয়ে বাড়ি ছাড়া
+    visual: fig-clouds-haunted
+    bookPage: 19
+    bilingual:
+      lines:
+      - en: Dejectedly, he washed his hands and face, ate his breakfast and left home.
+        pronBn: ডিজেক্টেডলি, হি ওয়াশ্‌ট হিজ হ্যান্ডস অ্যান্ড ফেস, এট হিজ ব্রেকফাস্ট অ্যান্ড লেফট হোম।
+        bn: মনমরা হয়ে সে হাত-মুখ ধুল, সকালের খাবার খেল আর বাড়ি থেকে বেরোল।
+      - en: 'But the question still haunted him: Where did the clouds go?'
+        pronBn: 'বাট দ্য কোয়েশ্চন স্টিল হন্টেড হিম: হোয়্যার ডিড দ্য ক্লাউডস গো?'
+        bn: 'কিন্তু সেই প্রশ্নটা তখনও তার মাথার মধ্যে ঘুরপাক খাচ্ছিল: মেঘগুলো কোথায় গেল?'
+      vocab:
+      - word: dejectedly
+        pronunciationBn: ডিজেক্টেডলি
+        meaningBn: মনমরা বা বিষণ্ণভাবে
+      - word: haunted
+        pronunciationBn: হন্টেড
+        meaningBn: 'haunt-এর অতীত রূপ: মনে বারবার ফিরে এসে তাড়া করা'
+    bodyBn: |
+      মায়ের কথামতো সে হাত-মুখ ধুল, খেল, বাড়ি থেকে বেরোল। কিন্তু সবই করল মনমরা হয়ে। ইংরেজিতে সেটাই **dejectedly**।
+
+      শরীর বেরিয়ে এল, মন পড়ে রইল একটাই প্রশ্নে: মেঘগুলো কোথায় গেল। কোনো ভাবনা যখন পিছু ছাড়ে না, বারবার ফিরে আসে, তখন বলে সেটা আমাকে **haunted** করছে।
+    keyIdeaBn: বাড়ি ছাড়লেও মেঘের প্রশ্নটা ছেলেটির মাথা থেকে নামেনি।
+  - id: eng-2-l2-c3
+    kind: explain
+    title: মাঝরাতের ঘন কালো মেঘের স্মৃতি
+    visual: fig-clouds-night
+    bookPage: 19
+    bilingual:
+      lines:
+      - en: He remembered what he had seen the night before—clouds gathering in the dark sky.
+        pronBn: হি রিমেম্বার্ড হোয়াট হি হ্যাড সিন দ্য নাইট বিফোর—ক্লাউডস গ্যাদারিং ইন দ্য ডার্ক স্কাই।
+        bn: আগের রাতে সে যা দেখেছিল তা মনে পড়ল—অন্ধকার আকাশে মেঘ জমছে।
+      - en: But when he went to sleep, the sky was clear and full of stars.
+        pronBn: বাট হোয়েন হি ওয়েন্ট টু স্লিপ, দ্য স্কাই ওয়াজ ক্লিয়ার অ্যান্ড ফুল অফ স্টার্স।
+        bn: কিন্তু সে যখন ঘুমোতে গেল, তখন আকাশ ছিল পরিষ্কার আর তারায় ভরা।
+      - en: When he awoke again, he had no idea of the time.
+        pronBn: হোয়েন হি অ্যাওয়েক অ্যাগেইন, হি হ্যাড নো আইডিয়া অফ দ্য টাইম।
+        bn: আবার যখন তার ঘুম ভাঙল, তখন ক-টা বাজে সে বুঝতে পারল না।
+      - en: All he knew was that it was the middle of the night.
+        pronBn: অল হি নিউ ওয়াজ দ্যাট ইট ওয়াজ দ্য মিডল অফ দ্য নাইট।
+        bn: সে শুধু জানত তখন মাঝরাত।
+      - en: Up there in the sky, the clouds were rumbling.
+        pronBn: আপ দেয়ার ইন দ্য স্কাই, দ্য ক্লাউডস ওয়ার রাম্বলিং।
+        bn: ওপরের আকাশে মেঘ গর্জন করছিল।
+      - en: In the occasional flashes of lightning, they were dense and black.
+        pronBn: ইন দি অকেশনাল ফ্ল্যাশেস অফ লাইটনিং, দে ওয়ার ডেন্স অ্যান্ড ব্ল্যাক।
+        bn: মাঝে মাঝে বিদ্যুতের ঝলকানিতে মেঘগুলোকে দেখাচ্ছিল ঘন আর কালো।
+      vocab:
+      - word: remembered
+        pronunciationBn: রিমেম্বার্ড
+        meaningBn: 'remember-এর অতীত রূপ: মনে পড়া'
+      - word: gathering
+        pronunciationBn: গ্যাদারিং
+        meaningBn: 'gather-এর চলমান রূপ: একজায়গায় জমা হওয়া'
+      - word: awoke
+        pronunciationBn: অ্যাওয়েক
+        meaningBn: 'awake-এর অতীত রূপ: ঘুম থেকে জেগে ওঠা'
+      - word: rumbling
+        pronunciationBn: রাম্বলিং
+        meaningBn: 'rumble-এর চলমান রূপ: গম্ভীর গর্জন করা'
+      - word: occasional
+        pronunciationBn: অকেশনাল
+        meaningBn: মাঝে মাঝে ঘটে এমন
+      - word: flashes of lightning
+        pronunciationBn: ফ্ল্যাশেস অফ লাইটনিং
+        meaningBn: বিদ্যুতের ঝলকানি
+      - word: dense
+        pronunciationBn: ডেন্স
+        meaningBn: খুব ঘন বা পুরু
+    bodyBn: |
+      প্রশ্নটার শুরু আগের রাতে। ছেলেটি যখন ঘুমোতে গেল, আকাশ পরিষ্কার, তারায় ভরা। মাঝরাতে হঠাৎ ঘুম ভাঙল। কটা বাজে, সে জানে না।
+
+      আকাশে তখন গুড়গুড় শব্দ (**rumbling**)। মাঝে মাঝে বিদ্যুৎ চমকাচ্ছে, আর সেই আলোয় দেখা যাচ্ছে মেঘ: ঘন আর কালো, মানে **dense and black**। নিজের চোখে দেখেছে বলেই সে জানে, মেঘ এসেছিল।
+    keyIdeaBn: মাঝরাতে ঘুম ভেঙে বিদ্যুৎ-ঝলকানিতে ঘন কালো মেঘ দেখেছিল বলেই ছেলেটি পরদিন মেঘ খুঁজছিল।
+  - id: eng-2-l2-c4
+    kind: explain
+    title: সকালে এক ফোঁটা বৃষ্টিও নেই
+    visual: fig-clouds-morning
+    bookPage: 19
+    bilingual:
+      lines:
+      - en: It looked as if it will be raining.
+        pronBn: ইট লুক্‌ট অ্যাজ ইফ ইট উইল বি রেইনিং।
+        bn: দেখে মনে হচ্ছিল যেন বৃষ্টি নামবেই।
+      - en: Rain will have ruined his sleep, he knew.
+        pronBn: রেইন উইল হ্যাভ রুইন্ড হিজ স্লিপ, হি নিউ।
+        bn: সে জানত, বৃষ্টি তার ঘুম নষ্ট করে দেবে।
+      - en: When he got up in the morning, he was amazed.
+        pronBn: হোয়েন হি গট আপ ইন দ্য মর্নিং, হি ওয়াজ অ্যামেজড।
+        bn: সকালে উঠে সে তো অবাক।
+      - en: The sky was clear and empty!
+        pronBn: দ্য স্কাই ওয়াজ ক্লিয়ার অ্যান্ড এম্পটি!
+        bn: আকাশ একেবারে পরিষ্কার আর ফাঁকা!
+      - en: Not a trace of rain in the courtyard.
+        pronBn: নট আ ট্রেস অফ রেইন ইন দ্য কোর্টইয়ার্ড।
+        bn: উঠোনে বৃষ্টির কোনো চিহ্নই নেই।
+      - en: He was surprised and saddened—the clouds had moved across the skies without shedding a drop of rain.
+        pronBn: হি ওয়াজ সারপ্রাইজড অ্যান্ড স্যাডেন্ড—দ্য ক্লাউডস হ্যাড মুভড অ্যাক্রস দ্য স্কাইজ উইদাউট শেডিং আ ড্রপ অফ রেইন।
+        bn: সে বিস্মিত ও দুঃখিত হলো—এক ফোঁটা বৃষ্টি না ঝরিয়েই মেঘগুলো আকাশ পেরিয়ে চলে গেছে।
+      vocab:
+      - word: ruined
+        pronunciationBn: রুইন্ড
+        meaningBn: 'ruin-এর রূপ: নষ্ট করে দেওয়া'
+      - word: empty
+        pronunciationBn: এম্পটি
+        meaningBn: শূন্য বা ফাঁকা
+      - word: trace
+        pronunciationBn: ট্রেস
+        meaningBn: চিহ্ন বা দাগ
+      - word: courtyard
+        pronunciationBn: কোর্টইয়ার্ড
+        meaningBn: বাড়ির উঠোন
+      - word: saddened
+        pronunciationBn: স্যাডেন্ড
+        meaningBn: 'sadden-এর রূপ: দুঃখিত হওয়া'
+      - word: shedding
+        pronunciationBn: শেডিং
+        meaningBn: 'shed-এর চলমান রূপ: ঝরানো বা ফেলা'
+    bodyBn: |
+      অত মেঘ দেখে ছেলেটির মনে হয়েছিল, বৃষ্টি নামবেই, আর তার ঘুমটা মাটি হবে। কিন্তু সকালে উঠে সে অবাক। আকাশ পরিষ্কার, ফাঁকা। উঠোনে বৃষ্টির চিহ্নটুকুও নেই।
+
+      মেঘগুলো এক ফোঁটাও না ঝরিয়ে আকাশ পার হয়ে চলে গেছে। তাই সে একসঙ্গে অবাক আর দুঃখিত: **surprised and saddened**।
+    keyIdeaBn: প্রবল বৃষ্টির আশা থাকলেও সকালে শুকনো উঠোন ও ফাঁকা আকাশ দেখে ছেলেটি দুঃখিত হলো।
+  - id: eng-2-l2-c5
+    kind: explain
+    title: ঘুমিয়ে পড়ার আক্ষেপ
+    visual: fig-clouds-regret
+    bookPage: 19
+    bilingual:
+      lines:
+      - en: And it saddened him to think that he had fallen asleep.
+        pronBn: অ্যান্ড ইট স্যাডেন্ড হিম টু থিঙ্ক দ্যাট হি হ্যাড ফলেন অ্যাস্লিপ।
+        bn: আর সে ঘুমিয়ে পড়েছিল—এই কথা ভেবেই তার আরও মন খারাপ হলো।
+      - en: Had he stayed awake, perhaps, the clouds would not have disappeared like that.
+        pronBn: হ্যাড হি স্টেড অ্যাওয়েক, পারহ্যাপস, দ্য ক্লাউডস উড নট হ্যাভ ডিসঅ্যাপিয়ার্ড লাইক দ্যাট।
+        bn: সে যদি জেগে থাকত, হয়তো মেঘগুলো ওভাবে উধাও হয়ে যেত না।
+      - en: It would have been the season's first rainfall.
+        pronBn: ইট উড হ্যাভ বিন দ্য সিজনস ফার্স্ট রেইনফল।
+        bn: সেটা হতো এই ঋতুর প্রথম বৃষ্টি।
+      vocab:
+      - word: fallen asleep
+        pronunciationBn: ফলেন অ্যাস্লিপ
+        meaningBn: ঘুমিয়ে পড়া
+      - word: stayed awake
+        pronunciationBn: স্টেড অ্যাওয়েক
+        meaningBn: জেগে থাকা
+      - word: disappeared
+        pronunciationBn: ডিসঅ্যাপিয়ার্ড
+        meaningBn: 'disappear-এর রূপ: উধাও বা অদৃশ্য হয়ে যাওয়া'
+      - word: rainfall
+        pronunciationBn: রেইনফল
+        meaningBn: বৃষ্টিপাত
+    bodyBn: |
+      ছেলেটির এবার নিজের ওপরেই রাগ হলো। সে ভাবল, ঘুমিয়ে না পড়লে মেঘগুলো হয়তো ওভাবে মিলিয়ে যেত না। আর তাহলে নামত এ বছরের প্রথম বৃষ্টি।
+
+      সত্যিই কি জেগে থাকলে মেঘ থেকে যেত, তা সে নিশ্চিত নয়। তাই গল্পে আছে ছোট্ট একটা শব্দ: **perhaps**, মানে হয়তো। যা হয়নি অথচ হতে পারত, তা নিয়ে এই মনখারাপের নাম **আক্ষেপ**।
+    keyIdeaBn: 'ছেলেটির আক্ষেপ: ঘুমিয়ে না পড়লে হয়তো ঋতুর প্রথম বৃষ্টিটা নামত।'
+  - id: eng-2-l2-c6
+    kind: explain
+    title: তীব্র রোদে পার্সিয়ান হুইলের ছায়া
+    visual: fig-clouds-persian-wheel
+    bookPage: 19
+    bilingual:
+      lines:
+      - en: The month of the rains was slipping away.
+        pronBn: দ্য মান্থ অফ দ্য রেইনস ওয়াজ স্লিপিং অ্যাওয়ে।
+        bn: বর্ষার মাস ধীরে ধীরে ফুরিয়ে যাচ্ছিল।
+      - en: He looked up once again at the skies.
+        pronBn: হি লুক্‌ট আপ ওয়ান্স অ্যাগেইন অ্যাট দ্য স্কাইজ।
+        bn: সে আরও একবার আকাশের দিকে তাকাল।
+      - en: Not a single patch of cloud.
+        pronBn: নট আ সিঙ্গেল প্যাচ অফ ক্লাউড।
+        bn: এক টুকরোও মেঘ নেই।
+      - en: The sun beat down on his head from a clear sky.
+        pronBn: দ্য সান বিট ডাউন অন হিজ হেড ফ্রম আ ক্লিয়ার স্কাই।
+        bn: পরিষ্কার আকাশ থেকে সূর্য তার মাথার ওপর প্রখর তাপ ঢালছিল।
+      - en: In the fierce heat, he walked between the fields.
+        pronBn: ইন দ্য ফিয়ার্স হিট, হি ওয়াক্‌ট বিটুইন দ্য ফিল্ডস।
+        bn: প্রচণ্ড গরমের মধ্যে সে খেতের মাঝখান দিয়ে হেঁটে চলল।
+      - en: His body was on fire, his throat dry.
+        pronBn: হিজ বডি ওয়াজ অন ফায়ার, হিজ থ্রোট ড্রাই।
+        bn: তার শরীর যেন আগুনে পুড়ছিল, গলা শুকিয়ে কাঠ।
+      - en: After crossing several fields, he saw a large tree in whose shade a **Persian wheel** turned gently.
+        pronBn: আফটার ক্রসিং সেভারেল ফিল্ডস, হি স আ লার্জ ট্রি ইন হুজ শেড আ পার্শিয়ান হুইল টার্নড জেন্টলি।
+        bn: বেশ কয়েকটি মাঠ পেরোনোর পর সে দেখল এক বড়ো গাছ, যার ছায়ায় একটি জল-চক্র ধীরে ধীরে ঘুরছে।
+      - en: It was like he had reached an **oasis** in the middle of a desert.
+        pronBn: ইট ওয়াজ লাইক হি হ্যাড রিচ্‌ট অ্যান ওএসিস ইন দ্য মিডল অফ আ ডেজার্ট।
+        bn: মনে হচ্ছিল সে যেন মরুভূমির মাঝখানে কোনো মরূদ্যানে পৌঁছে গেছে।
+      - en: He reached the shelter of the tree and splashed the cool water from the Persian wheel on his dusty feet.
+        pronBn: হি রিচ্‌ট দ্য শেল্টার অফ দ্য ট্রি অ্যান্ড স্প্ল্যাশ্‌ট দ্য কুল ওয়াটার ফ্রম দ্য পার্শিয়ান হুইল অন হিজ ডাস্টি ফিট।
+        bn: গাছের আশ্রয়ে পৌঁছে সে জল-চক্রের ঠান্ডা জল নিজের ধুলোমাখা পায়ে ছিটিয়ে নিল।
+      - en: Then he washed his hands and face and drank his **fill**.
+        pronBn: দেন হি ওয়াশ্‌ট হিজ হ্যান্ডস অ্যান্ড ফেস অ্যান্ড ড্র্যাঙ্ক হিজ ফিল।
+        bn: তারপর সে হাত-মুখ ধুল এবং পেট ভরে তৃপ্তি করে জল খেল।
+      vocab:
+      - word: Persian wheel
+        pronunciationBn: পার্শিয়ান হুইল
+        meaningBn: পশু বা জলের শক্তিতে ঘোরা সেচের জল-চক্র
+        meaningEn: a simple water wheel for utilizing the power of flowing water
+      - word: oasis
+        pronunciationBn: ওএসিস
+        meaningBn: মরুভূমির মাঝে জল ও গাছপালা ঘেরা সবুজ স্থান (মরূদ্যান)
+        meaningEn: an area in a desert with water and trees
+      - word: fill
+        pronunciationBn: ফিল
+        meaningBn: তৃপ্তি বা মন ভরে যাওয়া পর্যন্ত
+        meaningEn: to his satisfaction
+      - word: slipping away
+        pronunciationBn: স্লিপিং অ্যাওয়ে
+        meaningBn: নিঃশব্দে কেটে বা ফুরিয়ে যাওয়া
+      - word: patch
+        pronunciationBn: প্যাচ
+        meaningBn: ছোট্ট অংশ বা টুকরো
+      - word: beat down
+        pronunciationBn: বিট ডাউন
+        meaningBn: রোদের প্রখর তাপে ঝলসে দেওয়া
+      - word: fierce
+        pronunciationBn: ফিয়ার্স
+        meaningBn: প্রচণ্ড বা তীব্র
+      - word: throat
+        pronunciationBn: থ্রোট
+        meaningBn: গলা বা কণ্ঠনালি
+      - word: shade
+        pronunciationBn: শেড
+        meaningBn: গাছের ছায়া
+      - word: desert
+        pronunciationBn: ডেজার্ট
+        meaningBn: মরুভূমি
+      - word: shelter
+        pronunciationBn: শেল্টার
+        meaningBn: আশ্রয়
+      - word: splashed
+        pronunciationBn: স্প্ল্যাশ্‌ট
+        meaningBn: 'splash-এর অতীত রূপ: জল ছিটিয়ে দেওয়া'
+      - word: dusty
+        pronunciationBn: ডাস্টি
+        meaningBn: ধুলোমাখা
+    bodyBn: |
+      বর্ষার মাস ফুরিয়ে আসছে, অথচ আকাশে এক টুকরোও মেঘ নেই। মাথার ওপর গনগনে রোদ। খেতের পর খেত পেরিয়ে ছেলেটির শরীর যেন জ্বলছে, গলা শুকিয়ে কাঠ।
+
+      হঠাৎ দেখল, বড়ো একটা গাছের ছায়ায় ধীরে ধীরে ঘুরছে রহট (**Persian wheel**), তাতে ঠান্ডা জল। মরুভূমিতে জল আর ছায়ার জায়গাকে বলে মরূদ্যান। ছেলেটির কাছে রহটটা তেমনই এক **oasis**।
+    realLifeBn: প্রচণ্ড গরমের দুপুরে হাঁটার পর গাছের ছায়া ও ঠান্ডা জল পেলে দারুণ স্বস্তি মেলে।
+    keyIdeaBn: প্রচণ্ড রোদ ও তৃষ্ণায় কাতর ছেলেটি গাছের ছায়ায় Persian wheel-এর জলে স্বস্তি পেল।
+  assignment:
+    questions:
+    - id: eng-2-l2-q1
+      promptBn: আম্মাজি ছেলেটির প্রশ্নকে কেমন প্রশ্ন ভাবলেন, আর তাকে কী কী করতে বললেন? বাড়ি থেকে বেরোনোর পরেও কোন প্রশ্নটা ছেলেটির মাথায় ঘুরছিল? ইংরেজিতে লেখো।
+      marks: 2
+      bookPage: 18
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-2-l2-c1
+      - eng-2-l2-c2
+      modelAnswerBn: Ammaji felt that asking where the clouds had gone was an exceptionally stupid question, so she told him to wash quickly, eat breakfast, and go to school. Even after leaving home dejectedly, the question "Where did the clouds go?" still haunted him.
+      keyPointsBn:
+      - আম্মাজির কাছে প্রশ্নটি অর্থহীন/বোকা মনে হয়েছিল ও তিনি স্কুলে যেতে বলেছিলেন—তা লেখা আছে
+      - ছেলেটির মনে তখনও "Where did the clouds go?" প্রশ্নটি ঘুরছিল তা ইংরেজিতে লেখা আছে
+    - id: eng-2-l2-q2
+      promptBn: মাঝরাতে আকাশ কেমন ছিল, আর সকালে উঠে ছেলেটি আকাশ ও উঠোন কেমন দেখল? ঘুমিয়ে পড়েছিল বলে তার মন খারাপ হলো কেন? ইংরেজিতে লেখো।
+      marks: 3
+      bookPage: 19
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-2-l2-c3
+      - eng-2-l2-c4
+      - eng-2-l2-c5
+      modelAnswerBn: In the middle of the night, dense and black clouds were rumbling in the flashes of lightning, making it look as if rain would ruin his sleep. But in the morning the sky was clear and empty with not a trace of rain, and the boy sadly thought that if he had stayed awake, the clouds would not have disappeared before the season's first rainfall.
+      keyPointsBn:
+      - মাঝরাতে বিদ্যুতের ঝলকানিতে ঘন কালো মেঘ ও গর্জন আর সকালে পরিষ্কার শুকনো আকাশ—এই দুই অবস্থা লেখা আছে
+      - জেগে থাকলে মেঘ চলে যেত না ও ঋতুর প্রথম বৃষ্টি হতো বলে ছেলেটি দুঃখ পেয়েছিল—তা লেখা আছে
+    - id: eng-2-l2-q3
+      promptBn: গাছের ছায়ায় ঘোরা রহটকে (Persian wheel) লেখক মরুভূমির oasis বলেছেন। ছেলেটির তখন কী অবস্থা ছিল যে তার এমন মনে হলো? কারণটা লেখো। তারপর oasis আর fill (drank his fill = প্রাণ ভরে খেল) দিয়ে দুটি নতুন ইংরেজি বাক্য বানাও।
+      marks: 3
+      bookPage: 20
+      answerOn: any
+      kind: apply
+      covers:
+      - eng-2-l2-c6
+      modelAnswerBn: 'গরম ও শুকনো মাঠে শরীর আগুনের মতো পুড়ছিল ও গলা শুকিয়ে গিয়েছিল, তাই গাছের ছায়া ও ঠান্ডা জলের Persian wheel তার কাছে মরুভূমির মরূদ্যানের মতো স্বস্তি এনেছিল। বাক্য: 1. The thirsty travellers cheered when they saw a green oasis ahead. 2. After playing in the sun, we drank cool water to our fill.'
+      keyPointsBn:
+      - তীব্র রোদ ও তৃষ্ণার মাঝে ঠান্ডা জল ও ছায়া পাওয়ার স্বস্তি থেকে oasis-এর তুলনাটি লেখা আছে
+      - oasis ও fill ব্যবহার করে দুটি সঠিক ও নতুন ইংরেজি বাক্য লেখা আছে
+    - id: eng-2-l2-q4
+      promptBn: 'পাশাপাশি দুটি ছবি আঁকো। বাঁ দিকে মাঝরাত: কালো মেঘ, বিদ্যুৎ, বিছানায় ছেলেটি। ডান দিকে সকাল: ফাঁকা আকাশ, শুকনো উঠোন। অন্তত চারটি ইংরেজি নাম লেখো (যেমন dense clouds, lightning, empty sky, dry courtyard)। নীচে নিজের একটি ইংরেজি বাক্য লেখো।'
+      marks: 3
+      bookPage: 19
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-2-l2-c3
+      - eng-2-l2-c4
+      modelAnswerBn: খাতায় মাঝরাতের ঘন কালো মেঘ-বিদ্যুৎ ও সকালের ফাঁকা আকাশ-শুকনো উঠোনের তুলনামূলক ছবি আঁকা থাকবে, সাথে dense clouds, lightning, empty sky, dry courtyard-এর মতো ইংরেজি লেবেল ও একটি বাক্য থাকবে, যেমন "At night the dense clouds rumbled, but in the morning the courtyard was dry."
+      keyPointsBn:
+      - মাঝরাত ও সকালের দুটি আলাদা দৃশ্য হাতে আঁকা আছে
+      - ছবিতে অন্তত চারটি প্রাসঙ্গিক ইংরেজি লেবেল লেখা আছে
+      - ছবির নিচে নিজের বানানো একটি সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-2-l2-q5
+      promptBn: অনেক দিন বৃষ্টি নেই। রাতে তুমি কালো মেঘ দেখে আশা নিয়ে ঘুমোলে, সকালে উঠে দেখলে উঠোন শুকনো। তোমার কেমন লাগবে? তখন তুমি কী করবে, আর কেন? 2–3টি বাক্যে বাংলা বা ইংরেজিতে লেখো।
+      marks: 2
+      bookPage: 19
+      answerOn: any
+      kind: creative
+      covers:
+      - eng-2-l2-c4
+      - eng-2-l2-c5
+      modelAnswerBn: সকালে শুকনো উঠোন দেখে আমার খুব হতাশা ও মন খারাপ লাগবে, কারণ গাছপালা ও মাটির খুব জল দরকার। আমি ছাদে গিয়ে আকাশে মেঘের খোঁজ করব এবং শুকিয়ে যাওয়া গাছগুলোতে জল দেব।
+      keyPointsBn:
+      - শুকনো সকাল দেখে নিজের স্পষ্ট অনুভূতি লেখা আছে
+      - সেই অবস্থায় নিজে কী করত তা কল্পনায় যুক্তিসহ লেখা আছে
+- id: eng-2-l3
+  titleBn: মেঘ এল, ঝরল, চলে গেল
+  titleEn: The Clouds Came, Rained and Went
+  bookPages:
+  - 21
+  - 22
+  estimatedMinutes: 16
+  cards:
+  - id: eng-2-l3-c1
+    kind: explain
+    title: বুড়ো মানুষের সাথে দেখা ও রহস্যময় উত্তর
+    visual: fig-clouds-old-man
+    bookPage: 21
+    bilingual:
+      lines:
+      - en: '**Refreshed**, he looked around.'
+        pronBn: রিফ্রেশড, হি লুক্‌ট অ্যারাউন্ড।
+        bn: সতেজ হয়ে উঠে সে চারপাশে তাকাল।
+      - en: An old man sat on a wall by the Persian wheel.
+        pronBn: অ্যান ওল্ড ম্যান স্যাট অন আ ওয়াল বাই দ্য পার্শিয়ান হুইল।
+        bn: জল-চক্রটার পাশে একটা দেয়ালের ওপর এক বৃদ্ধ মানুষ বসে ছিলেন।
+      - en: He looked at the old man, wanting to say something but hesitated.
+        pronBn: হি লুক্‌ট অ্যাট দি ওল্ড ম্যান, ওয়ানটিং টু সে সামথিং বাট হেজিটেটেড।
+        bn: কিছু বলতে চেয়ে সে বৃদ্ধের দিকে তাকাল, কিন্তু একটু ইতস্তত করল।
+      - en: Finally he asked, "Did the clouds come here?"
+        pronBn: ফাইনালি হি আস্ক্‌ট, "ডিড দ্য ক্লাউডস কাম হেয়ার?"
+        bn: অবশেষে সে জিজ্ঞাসা করল, "মেঘ কি এখানে এসেছিল?"
+      - en: The old man looked closely at him and said, "Son, when the clouds come, the earth and the sky know of their coming."
+        pronBn: দ্য ওল্ড ম্যান লুক্‌ট ক্লোজলি অ্যাট হিম অ্যান্ড সেড, "সান, হোয়েন দ্য ক্লাউডস কাম, দি আর্থ অ্যান্ড দ্য স্কাই নো অফ দেয়ার কামিং।"
+        bn: বৃদ্ধ তার দিকে খুঁটিয়ে তাকিয়ে বললেন, "বাবা, মেঘ এলে মাটি আর আকাশ দুই-ই তা টের পায়।"
+      vocab:
+      - word: refreshed
+        pronunciationBn: রিফ্রেশড
+        meaningBn: সতেজ বা নতুন শক্তি ফিরে-পাওয়া
+        meaningEn: revived
+      - word: hesitated
+        pronunciationBn: হেজিটেটেড
+        meaningBn: 'hesitate-এর অতীত রূপ: দ্বিধা বা ইতস্তত করা'
+      - word: finally
+        pronunciationBn: ফাইনালি
+        meaningBn: শেষ পর্যন্ত বা অবশেষে
+      - word: closely
+        pronunciationBn: ক্লোজলি
+        meaningBn: মন দিয়ে বা খুঁটিয়ে
+    bodyBn: |
+      জল খেয়ে সতেজ (**refreshed**) হয়ে ছেলেটি চারদিকে তাকাল। রহটের পাশে দেয়ালের ওপর বসে আছেন এক বৃদ্ধ। ছেলেটি কিছু বলতে চেয়েও একটু থমকাল, মানে **hesitated**। শেষে করেই ফেলল সেই প্রশ্ন।
+
+      বৃদ্ধ তাকে মন দিয়ে দেখলেন। তারপর এমন উত্তর দিলেন, যা আগে কেউ দেয়নি: মেঘ যখন আসে, **মাটি আর আকাশ** তা টের পায়।
+    keyIdeaBn: 'প্রশ্ন শুনে বৃদ্ধ একটা সত্যিকারের উত্তর দিলেন: মেঘ এলে মাটি আর আকাশ জানে।'
+  - id: eng-2-l3-c2
+    kind: explain
+    title: দশ বছর বৃষ্টির অপেক্ষার গল্প
+    visual: fig-clouds-ten-years
+    bookPage: 21
+    bilingual:
+      lines:
+      - en: '"But the clouds were here last night and no one got to know."'
+        pronBn: '"বাট দ্য ক্লাউডস ওয়ার হেয়ার লাস্ট নাইট অ্যান্ড নো ওয়ান গট টু নো।"'
+        bn: '"কিন্তু কাল রাতে তো মেঘ এখানে ছিল, অথচ কেউ জানতেই পারল না।"'
+      - en: The old man said, "It is not enough for the clouds to come.
+        pronBn: দ্য ওল্ড ম্যান সেড, "ইট ইজ নট এনাফ ফর দ্য ক্লাউডস টু কাম।
+        bn: বৃদ্ধ বললেন, "মেঘ শুধু এলেই যথেষ্ট হয় না।
+      - en: I once lived in a place where it hadn't rained for ten years."
+        pronBn: আই ওয়ান্স লিভড ইন আ প্লেস হোয়্যার ইট হ্যাডন্ট রেইন্ড ফর টেন ইয়ার্স।"
+        bn: আমি একসময় এমন এক জায়গায় থাকতাম, যেখানে দশ বছর বৃষ্টি হয়নি।"
+      - en: '"Ten years?" He was open-mouthed.'
+        pronBn: '"টেন ইয়ার্স?" হি ওয়াজ ওপেন-মাউথড।'
+        bn: '"দশ বছর?" সে হাঁ হয়ে তাকিয়ে রইল।'
+      - en: He sat there listening to his tales.
+        pronBn: হি স্যাট দেয়ার লিসনিং টু হিজ টেলস।
+        bn: সে সেখানে বসে তাঁর গল্প শুনতে লাগল।
+      - en: Suddenly, he realized how late it was.
+        pronBn: সাডেনলি, হি রিয়ালাইজড হাউ লেট ইট ওয়াজ।
+        bn: হঠাৎ তার খেয়াল হলো অনেক বেলা হয়ে গেছে।
+      vocab:
+      - word: enough
+        pronunciationBn: এনাফ
+        meaningBn: যথেষ্ট
+      - word: open-mouthed
+        pronunciationBn: ওপেন-মাউথড
+        meaningBn: অবাক হয়ে হাঁ করে থাকা
+      - word: tales
+        pronunciationBn: টেলস
+        meaningBn: পুরোনো গল্প বা কাহিনি (tale-এর বহুবচন)
+      - word: realized
+        pronunciationBn: রিয়ালাইজড
+        meaningBn: 'realize-এর অতীত রূপ: বুঝতে বা উপলব্ধি করতে পারা'
+    bodyBn: |
+      ছেলেটি বলল, কাল রাতে তো মেঘ এসেছিল, অথচ কেউ টের পায়নি। বৃদ্ধ বোঝালেন, শুধু মেঘ আসাই যথেষ্ট নয়। তিনি একসময় এমন জায়গায় থাকতেন, যেখানে দশ বছর বৃষ্টি হয়নি।
+
+      দশ বছর! শুনে ছেলেটির মুখ হাঁ হয়ে গেল, ইংরেজিতে **open-mouthed**। বসে বসে সে বৃদ্ধের গল্প শুনতে লাগল। হঠাৎ খেয়াল হলো, অনেক দেরি হয়ে গেছে।
+    keyIdeaBn: শুধু মেঘ এলেই হয় না, বৃষ্টি না ঝরালে মানুষ তা জানে না—এই সত্য বোঝালেন বৃদ্ধ।
+  - id: eng-2-l3-c3
+    kind: explain
+    title: ফেরার পথে ঠান্ডা আমেজ আর ভেজা মাটি
+    visual: fig-clouds-return
+    bookPage: 21
+    bilingual:
+      lines:
+      - en: He walked for miles in the sun and dust.
+        pronBn: হি ওয়াক্‌ট ফর মাইলস ইন দ্য সান অ্যান্ড ডাস্ট।
+        bn: সে রোদ আর ধুলোর মধ্যে মাইল পর মাইল হাঁটল।
+      - en: He went back by the same dirt track he had taken to come there.
+        pronBn: হি ওয়েন্ট ব্যাক বাই দ্য সেম ডার্ট ট্র্যাক হি হ্যাড টেকেন টু কাম দেয়ার।
+        bn: যে মেঠো কাঁচা রাস্তা ধরে সে এসেছিল, সেই পথেই ফিরে চলল।
+      - en: The sun was still fiercely hot but when he reached the mud hut, he felt a **nip** in the air and the earth was damp underfoot.
+        pronBn: দ্য সান ওয়াজ স্টিল ফিয়ার্সলি হট বাট হোয়েন হি রিচ্‌ট দ্য মাড হাট, হি ফেল্ট আ নিপ ইন দি এয়ার অ্যান্ড দি আর্থ ওয়াজ ড্যাম্প আন্ডারফুট।
+        bn: সূর্য তখনও প্রচণ্ড কড়া, কিন্তু মাটির কুঁড়েঘরটার কাছে পৌঁছতেই সে বাতাসে হালকা শিরশিরে ঠান্ডা অনুভব করল আর পায়ের নিচের মাটি ছিল ভেজা-ভেজা।
+      vocab:
+      - word: nip
+        pronunciationBn: নিপ
+        meaningBn: বাতাসে হঠাৎ হালকা ঠান্ডা ভাব বা শিরশিরানি
+        meaningEn: chill
+      - word: damp
+        pronunciationBn: ড্যাম্প
+        meaningBn: স্যাঁতসেঁতে বা হালকা ভেজা
+      - word: underfoot
+        pronunciationBn: আন্ডারফুট
+        meaningBn: পায়ের নিচে
+    bodyBn: |
+      রোদ আর ধুলোর মধ্যে মাইলের পর মাইল হেঁটে ছেলেটি ফিরছে, সেই একই মেঠো পথ ধরে। রোদ তখনও কড়া।
+
+      কিন্তু মাটির ঘরটার কাছে আসতেই কী যেন বদলে গেল। হাওয়ায় একটু ঠান্ডা ভাব, মানে **nip**। পায়ের নীচে মাটি ভেজা, মানে **damp**। বৃদ্ধের কথা মনে করো: মেঘ এলে মাটি জানে। মাটিই এখন বলে দিচ্ছে, **মেঘ এসেছিল**।
+    keyIdeaBn: মাটির ঘরের কাছে বাতাসের ঠান্ডা ভাব ও ভেজা মাটিতেই মিলল বৃষ্টির প্রথম ইঙ্গিত।
+  - id: eng-2-l3-c4
+    kind: explain
+    title: সদ্য স্নান-করা গ্রাম দেখে আনন্দের ঢেউ
+    visual: fig-clouds-washed
+    bookPage: 21
+    bilingual:
+      lines:
+      - en: As he neared his village, he saw the roads were wet.
+        pronBn: অ্যাজ হি নিয়ার্ড হিজ ভিলেজ, হি স দ্য রোডস ওয়ার ওয়েট।
+        bn: নিজের গ্রামের কাছাকাছি আসতেই সে দেখল রাস্তাগুলো ভেজা।
+      - en: Trees that had been standing **draped** in layers of dust when he had left in the morning now looked freshly bathed.
+        pronBn: ট্রিজ দ্যাট হ্যাড বিন স্ট্যান্ডিং ড্রেপ্‌ট ইন লেয়ার্স অফ ডাস্ট হোয়েন হি হ্যাড লেফট ইন দ্য মর্নিং নাউ লুক্‌ট ফ্রেশলি বেদড।
+        bn: সকালে বেরোনোর সময় যে গাছগুলো ধুলোর স্তরে ঢাকা পড়ে দাঁড়িয়ে ছিল, সেগুলোকে এখন সদ্য স্নান-করা মনে হচ্ছে।
+      - en: He felt a wave of happiness.
+        pronBn: হি ফেল্ট আ ওয়েভ অফ হ্যাপিনেস।
+        bn: তার মনে আনন্দের এক ঢেউ বয়ে গেল।
+      - en: He hurried home.
+        pronBn: হি হারিড হোম।
+        bn: সে তাড়াতাড়ি বাড়ির দিকে ছুটল।
+      - en: He wanted to see how fresh and clean the jamun tree in his courtyard looked.
+        pronBn: হি ওয়ান্টেড টু সি হাউ ফ্রেশ অ্যান্ড ক্লিন দ্য জামুন ট্রি ইন হিজ কোর্টইয়ার্ড লুক্‌ট।
+        bn: সে দেখতে চাইছিল তার উঠোনের জামগাছটা এখন কত সতেজ আর পরিষ্কার দেখাচ্ছে।
+      vocab:
+      - word: draped
+        pronunciationBn: ড্রেপ্‌ট
+        meaningBn: আবৃত বা চাদরের মতো ঢাকা পড়ে থাকা
+        meaningEn: covered
+      - word: layers
+        pronunciationBn: লেয়ার্স
+        meaningBn: স্তর বা পরত (layer-এর বহুবচন)
+      - word: freshly bathed
+        pronunciationBn: ফ্রেশলি বেদড
+        meaningBn: সদ্য স্নান করে ওঠা
+      - word: wave of happiness
+        pronunciationBn: ওয়েভ অফ হ্যাপিনেস
+        meaningBn: মনের মধ্যে আনন্দের প্রবল ঢেউ
+      - word: hurried
+        pronunciationBn: হারিড
+        meaningBn: 'hurry-এর অতীত রূপ: তাড়াতাড়ি চলা'
+      - word: jamun tree
+        pronunciationBn: জামুন ট্রি
+        meaningBn: জামগাছ
+    bodyBn: |
+      গ্রামের কাছে এসে ছেলেটি দেখল, রাস্তা ভেজা। সকালে যে গাছগুলো ছিল ধুলোর চাদরে ঢাকা (**draped**), এখন তারা যেন সদ্য স্নান করে উঠেছে।
+
+      তার মনে আনন্দের ঢেউ উঠল, ইংরেজিতে **a wave of happiness**। এবার সে ছুটল বাড়ির দিকে। উঠোনের জামগাছটা এখন কেমন তাজা আর পরিষ্কার হয়েছে, সেটা দেখতে তার আর তর সইছে না।
+    keyIdeaBn: গ্রামের ভেজা রাস্তা ও ধুলো-ধোয়া সবুজ গাছ দেখে খুশির ঢেউয়ে ছেলেটি বাড়ি ছুটল।
+  - id: eng-2-l3-c5
+    kind: explain
+    title: জামগাছের নিচে ফোঁটা বৃষ্টি আর শূন্য আকাশ
+    visual: fig-clouds-jamun-rain
+    bookPage: 22
+    bilingual:
+      lines:
+      - en: When he got home, he saw that the rain had changed everything.
+        pronBn: হোয়েন হি গট হোম, হি স দ্যাট দ্য রেইন হ্যাড চেঞ্জড এভরিথিং।
+        bn: বাড়ি ফিরে সে দেখল, বৃষ্টি সব কিছু বদলে দিয়েছে।
+      - en: The jamun tree stood clean and scrubbed, freshly showered, and Ammaji was saying," That was a good shower, thank God!"
+        pronBn: দ্য জামুন ট্রি স্টুড ক্লিন অ্যান্ড স্ক্রাব্‌ট, ফ্রেশলি শাওয়ার্ড, অ্যান্ড আম্মাজি ওয়াজ সেইং," দ্যাট ওয়াজ আ গুড শাওয়ার, থ্যাঙ্ক গড!"
+        bn: জামগাছটা একদম পরিষ্কার আর ধোয়া-মোছা হয়ে সতেজ দাঁড়িয়ে আছে, আর আম্মাজি বলছিলেন, "ভালোই বৃষ্টি হলো, খোদার শোকর!"
+      - en: Raindrops were still rolling off the leaves of the jamun.
+        pronBn: রেইনড্রপস ওয়ার স্টিল রোলিং অফ দ্য লিভস অফ দ্য জামুন।
+        bn: জামের পাতা থেকে তখনও বৃষ্টির ফোঁটা গড়িয়ে পড়ছিল।
+      - en: He stood beneath the tree and let them fall on his head and face.
+        pronBn: হি স্টুড বিনিথ দ্য ট্রি অ্যান্ড লেট দেম ফল অন হিজ হেড অ্যান্ড ফেস।
+        bn: সে গাছটার নিচে দাঁড়িয়ে সেই ফোঁটাগুলো মাথায় আর মুখে পড়তে দিল।
+      - en: He raised his eyes to the sky and saw it clear, without even a wisp of cloud.
+        pronBn: হি রেইজড হিজ আইজ টু দ্য স্কাই অ্যান্ড স ইট ক্লিয়ার, উইদাউট ইভেন আ উইস্প অফ ক্লাউড।
+        bn: সে আকাশের দিকে চোখ তুলে দেখল তা একেবারে পরিষ্কার, এক চিলতে মেঘও নেই।
+      - en: He had walked so far in the dust and sun in search of the clouds, and in his absence they had come, shed their rain and gone away!
+        pronBn: হি হ্যাড ওয়াক্‌ট সো ফার ইন দ্য ডাস্ট অ্যান্ড সান ইন সার্চ অফ দ্য ক্লাউডস, অ্যান্ড ইন হিজ অ্যাবসেন্স দে হ্যাড কাম, শেড দেয়ার রেইন অ্যান্ড গন অ্যাওয়ে!
+        bn: মেঘের খোঁজে সে রোদে-ধুলোয় এত দূর হেঁটে গিয়েছিল, আর তার অনুপস্থিতিতেই তারা এসে, বৃষ্টি ঝরিয়ে চলে গেছে!
+      vocab:
+      - word: scrubbed
+        pronunciationBn: স্ক্রাব্‌ট
+        meaningBn: ঘষেমেজে পরিষ্কার করা হয়েছে এমন
+      - word: showered
+        pronunciationBn: শাওয়ার্ড
+        meaningBn: বর্ষণ বা জলে ভেজা
+      - word: rolling off
+        pronunciationBn: রোলিং অফ
+        meaningBn: গড়িয়ে নিচে পড়া
+      - word: beneath
+        pronunciationBn: বিনিথ
+        meaningBn: নিচে বা তলায়
+      - word: wisp
+        pronunciationBn: উইস্প
+        meaningBn: পাতলা বা সরু এক টুকরো অংশ (চিলতে)
+      - word: absence
+        pronunciationBn: অ্যাবসেন্স
+        meaningBn: অনুপস্থিতি
+    bodyBn: |
+      বাড়ি ফিরে দেখে, বৃষ্টি সব বদলে দিয়েছে। জামগাছ ধোয়া-মোছা, পাতা থেকে তখনও ফোঁটা গড়াচ্ছে। আম্মাজি বলছেন, ভালো বৃষ্টি হলো! ছেলেটি গাছের নীচে দাঁড়িয়ে সেই ফোঁটা মাথায় আর মুখে মাখল।
+
+      তারপর আকাশে তাকাল। এক চিলতে মেঘও নেই। সে যখন দূরে মেঘ খুঁজছিল, মেঘ তখন তার বাড়িতেই এসে, বৃষ্টি ঝরিয়ে চলে গেছে। সবটাই হয়েছে **in his absence**, মানে তার অনুপস্থিতিতে।
+    keyIdeaBn: ছেলেটির অনুপস্থিতিতেই মেঘ এসে তার উঠোনে বৃষ্টি ঝরিয়ে, আকাশ খালি করে চলে গেছে।
+  assignment:
+    questions:
+    - id: eng-2-l3-q1
+      promptBn: ছেলেটির প্রশ্নের উত্তরে রহটের পাশের বৃদ্ধ মেঘ নিয়ে কী বললেন? আর কোন কথা শুনে ছেলেটির মুখ হাঁ হয়ে গেল? দুটি ইংরেজি বাক্যে লেখো।
+      marks: 2
+      bookPage: 21
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-2-l3-c1
+      - eng-2-l3-c2
+      modelAnswerBn: The old man told him that when the clouds come, the earth and the sky know of their coming, and that it is not enough for the clouds to come. Hearing that it had not rained for ten years in a place where the old man once lived, the boy was open-mouthed.
+      keyPointsBn:
+      - মেঘ এলে মাটি ও আকাশ জানতে পারে / মেঘ শুধু এলেই যথেষ্ট নয়—বৃদ্ধের এই কথা ইংরেজিতে লেখা আছে
+      - দশ বছর বৃষ্টি না-হওয়ার কথা শুনে ছেলেটি open-mouthed (অবাক হয়ে হাঁ) হয়েছিল তা লেখা আছে
+    - id: eng-2-l3-q2
+      promptBn: 'ফেরার পথে ছেলেটি কীভাবে বুঝল যে বৃষ্টি হয়েছে? তিন জায়গায় সে কী কী দেখল বা টের পেল, ইংরেজিতে লেখো: মাটির ঘরের কাছে, গ্রামের পথে, আর নিজের উঠোনে।'
+      marks: 3
+      bookPage: 21
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-2-l3-c3
+      - eng-2-l3-c4
+      - eng-2-l3-c5
+      modelAnswerBn: Near the mud hut, he felt a nip in the air and found the earth damp underfoot. Near his village, the roads were wet and the dusty trees looked freshly bathed, while at home the jamun tree stood clean and scrubbed with raindrops still rolling off its leaves.
+      keyPointsBn:
+      - মাটির ঘরের কাছে বাতাসে ঠান্ডা (nip) ও ভেজা মাটি (damp underfoot) দেখার কথা আছে
+      - গ্রামের ভেজা রাস্তা, ধোয়া গাছ ও উঠোনের সতেজ জামগাছের (পাতা থেকে ফোঁটা পড়া) বিবরণ ইংরেজিতে আছে
+    - id: eng-2-l3-q3
+      promptBn: refreshed (সতেজ), nip (হালকা ঠান্ডা) আর draped (ঢাকা), এই তিনটি শব্দ দিয়ে তিনটি নতুন ইংরেজি বাক্য লেখো। গল্পের বাক্য নকল কোরো না।
+      marks: 3
+      bookPage: 22
+      answerOn: any
+      kind: apply
+      covers:
+      - eng-2-l3-c1
+      - eng-2-l3-c3
+      - eng-2-l3-c4
+      modelAnswerBn: 1. We felt refreshed after washing our dusty faces with cool well water. 2. There was a gentle nip in the evening breeze after the rain. 3. The green hills were draped in soft white mist at dawn.
+      keyPointsBn:
+      - refreshed, nip ও draped তিনটি শব্দই অর্থপূর্ণভাবে ব্যবহৃত হয়েছে
+      - তিনটি সম্পূর্ণ নতুন ও সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-2-l3-q4
+      promptBn: 'গল্পের শেষ দৃশ্যটা আঁকো: বৃষ্টি-ধোয়া জামগাছ, পাতা থেকে ফোঁটা পড়ছে, নীচে দাঁড়িয়ে খুশি ছেলেটি, ওপরে মেঘহীন আকাশ। অন্তত চারটি ইংরেজি নাম লেখো (যেমন jamun tree, raindrops, clear sky, courtyard)। নীচে নিজের একটি ইংরেজি বাক্য লেখো।'
+      marks: 3
+      bookPage: 22
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-2-l3-c4
+      - eng-2-l3-c5
+      modelAnswerBn: খাতায় জামগাছ, গড়িয়ে পড়া বৃষ্টির ফোঁটা, তার নিচে ছেলেটি, মেঘহীন আকাশ ও আম্মাজির দৃশ্য আঁকা থাকবে এবং jamun tree, raindrops, clear sky, Ammaji-এর মতো লেবেল থাকবে। নিচে বাক্য থাকবে, যেমন "The boy stood happily beneath the clean jamun tree as raindrops rolled off its leaves."
+      keyPointsBn:
+      - জামগাছ, ছেলেটি, বৃষ্টির ফোঁটা ও মেঘহীন আকাশের দৃশ্য হাতে আঁকা আছে
+      - ছবিতে অন্তত চারটি প্রাসঙ্গিক ইংরেজি লেবেল লেখা আছে
+      - ছবির নিচে নিজের বানানো একটি সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-2-l3-q5
+      promptBn: 'ছেলেটি সারাদিন দূরে মেঘ খুঁজল, আর মেঘ এসে ঘুরে গেল তার বাড়ি থেকেই! শেষটা তোমার কেমন লাগল: মজার, দুঃখের, না অবাক করার মতো? গল্পের ঘটনা ধরে কারণ লেখো, 2–3টি বাক্যে, বাংলা বা ইংরেজিতে।'
+      marks: 2
+      bookPage: 22
+      answerOn: any
+      kind: creative
+      covers:
+      - eng-2-l3-c5
+      modelAnswerBn: আমার কাছে এটি একসাথে মজার ও একটু মন-খারাপের মনে হয়েছে। ছেলেটি মেঘ খুঁজতে এত কষ্ট করে দূরে গেল, অথচ সেই বৃষ্টি তার নিজের উঠোনেই ঝরে পড়ল—তবু জামগাছের শেষ ফোঁটাগুলো পেয়ে সে কিছুটা আনন্দ পেল।
+      keyPointsBn:
+      - গল্পের শেষ নিয়ে নিজের অনুভূতি (মজা, দুঃখ বা বিস্ময়) স্পষ্ট লেখা আছে
+      - গল্পের ঘটনার সূত্রে কেন তেমন মনে হলো তা ব্যাখ্যা করা আছে
+- id: eng-2-l4
+  titleBn: 'পুরো গল্প: পথ, মন আর মানে'
+  titleEn: 'Full Story: Journey, Feelings and Meaning'
+  bookPages:
+  - 16
+  - 22
+  estimatedMinutes: 15
+  cards:
+  - id: eng-2-l4-c1
+    kind: explain
+    title: ছেলেটির পুরো যাত্রাপথ
+    visual: fig-clouds-journey
+    bookPage: 16
+    bodyBn: |
+      ছেলেটির পথটা একবার আঙুল দিয়ে ধরে চলো। বাড়ি থেকে গলি পেরিয়ে মাটির ঘর, তারপর ঘাসুড়ে, চাষি, তপ্ত খেত, শেষে রহট আর সেই বৃদ্ধ।
+
+      ফেরাও একই পথে, কিন্তু সব বদলে গেছে। মাটির ঘরের কাছে ভেজা মাটি, গ্রামে ভেজা রাস্তা, উঠোনে ধোয়া জামগাছ। গল্প যেখানে শুরু, সেখানেই শেষ: **নিজের বাড়িতে**।
+    keyIdeaBn: 'বাড়ি → মাটির ঘর → মাঠ → Persian wheel → একই পথে ফিরে সতেজ উঠোন: এই বৃত্তেই ছেলেটির যাত্রা।'
+  - id: eng-2-l4-c2
+    kind: explain
+    title: যাত্রাপথে মনের বদল
+    visual: fig-clouds-feelings
+    bookPage: 19
+    bodyBn: |
+      ছবিতে ছেলেটির মনের ওঠানামা দেখো। সকালে ফাঁকা আকাশ দেখে **saddened**। আম্মাজির বকুনিতে **dejected**। ঘাসুড়ে কিছু বুঝল না, তাই **disappointed**।
+
+      রহটের জলে মন ঘুরল: **refreshed**। দশ বছরের কথা শুনে **open-mouthed**। আর গ্রামে ফিরে ভেজা গাছ দেখে **a wave of happiness**। এই শব্দগুলো মনে রাখলে গল্পটা নিজের ইংরেজিতে বলা সহজ।
+    keyIdeaBn: হতাশা ও দুঃখ দিয়ে শুরু হয়ে, তৃপ্তি ও বিস্ময়ের ভেতর দিয়ে ছেলেটি শেষে খুশিতে ফেরে।
+  - id: eng-2-l4-c3
+    kind: explain
+    title: মেঘ যেন হারানো শিশু
+    visual: fig-clouds-lost-child
+    bookPage: 17
+    bilingual:
+      lines:
+      - en: He was asking after the clouds like a man who has lost a child and asks **wayfarers** if they have seen a child wandering.
+        pronBn: হি ওয়াজ আস্কিং আফটার দ্য ক্লাউডস লাইক আ ম্যান হু হ্যাজ লস্ট আ চাইল্ড অ্যান্ড আস্কস ওয়েফেয়ারার্স ইফ দে হ্যাভ সিন আ চাইল্ড ওয়ানডারিং।
+        bn: সন্তান-হারা মানুষ যেমন পথচারীদের কাছে খোঁজ করে, ছেলেটি তেমন করেই মেঘ খুঁজছিল।
+      vocab:
+      - word: wayfarers
+        pronunciationBn: ওয়েফেয়ারার্স
+        meaningBn: পথচারী
+        meaningEn: travellers
+      - word: asking after
+        pronunciationBn: আস্কিং আফটার
+        meaningBn: খোঁজখবর নেওয়া
+      - word: wandering
+        pronunciationBn: ওয়ানডারিং
+        meaningBn: ঘুরে বেড়ানো
+    bodyBn: |
+      মানুষ পথে হারানো মানুষ বা জিনিস খোঁজে, মেঘ নয়। তাই আম্মাজির কাছে প্রশ্নটা বোকার মতো, ঘাসুড়ের কাছে অদ্ভুত (**peculiar**), আর চাষি তার মানেই বুঝলেন না।
+
+      ছেলেটির চোখে কিন্তু মেঘ শুধু জলের কণা নয়, যেন হারিয়ে যাওয়া শিশু। তাই সে মানুষকেই জিজ্ঞেস করে বেড়ায়। লেখক এই কথাটা বুঝিয়েছেন **like** দিয়ে, একটি [[simile-comparison]] লিখে।
+    keyIdeaBn: বড়োদের কাছে প্রশ্নটা অদ্ভুত, কিন্তু ছেলেটির কাছে মেঘ ছিল হারানো শিশুর মতো।
+  - id: eng-2-l4-c4
+    kind: explain
+    title: বুড়ো মানুষের কথা ও গল্পের শেষের মজা
+    visual: fig-clouds-irony
+    bookPage: 21
+    bilingual:
+      lines:
+      - en: The old man looked closely at him and said, "Son, when the clouds come, the earth and the sky know of their coming."
+        pronBn: দ্য ওল্ড ম্যান লুক্‌ট ক্লোজলি অ্যাট হিম অ্যান্ড সেড, "সান, হোয়েন দ্য ক্লাউডস কাম, দি আর্থ অ্যান্ড দ্য স্কাই নো অফ দেয়ার কামিং।"
+        bn: বৃদ্ধ বললেন, মেঘ এলে মাটি আর আকাশ তা টের পায়।
+      - en: The old man said, "It is not enough for the clouds to come. I once lived in a place where it hadn't rained for ten years."
+        pronBn: দ্য ওল্ড ম্যান সেড, "ইট ইজ নট এনাফ ফর দ্য ক্লাউডস টু কাম। আই ওয়ান্স লিভড ইন আ প্লেস হোয়্যার ইট হ্যাডন্ট রেইন্ড ফর টেন ইয়ার্স।"
+        bn: বৃদ্ধ বললেন, মেঘ শুধু আকাশে এলেই যথেষ্ট হয় না—আসল কাজ হলো বৃষ্টি ঝরানো।
+      vocab:
+      - word: closely
+        pronunciationBn: ক্লোজলি
+        meaningBn: খুঁটিয়ে বা মনোযোগ দিয়ে
+      - word: enough
+        pronunciationBn: এনাফ
+        meaningBn: যথেষ্ট
+    bodyBn: |
+      বৃদ্ধ দুটি কথা বলেছিলেন। এক, মেঘ এলে মাটি আর আকাশ জানে। ফেরার পথে ভেজা মাটি আর ঠান্ডা হাওয়া সেটাই প্রমাণ করল। দুই, শুধু মেঘ এলেই হয় না। আগের রাতের মেঘ বৃষ্টি দেয়নি, তাই কেউ টেরও পায়নি।
+
+      সবচেয়ে মজার কথা: যে মেঘ খুঁজতে সে এত দূর গেল, সেই মেঘ এল তার নিজের বাড়িতেই। যা ভাবি, তার ঠিক উলটো হলে তাকে বলে **irony**।
+    realLifeBn: অনেক সময় আমরা যাকে বাইরে খুঁজি, তা আসলে আমাদের নিজের ঘরেই ঘটে যায়।
+    keyIdeaBn: মেঘের আসা নয়, বৃষ্টি ঝরানোই আসল; আর ছেলেটি যে বৃষ্টির খোঁজে দূরে গেল, তা ঘরেই এসেছিল।
+  assignment:
+    questions:
+    - id: eng-2-l4-q1
+      promptBn: |
+        বৃদ্ধের দুটি কথা:
+
+        (ক) "When the clouds come, the earth and the sky know of their coming."
+
+        (খ) "It is not enough for the clouds to come."
+
+        ছেলেটি ফেরার পথে যা দেখল, তা দিয়ে (ক) বোঝাও। আগের রাতে যা হয়েছিল, তা দিয়ে (খ) বোঝাও। বাংলা বা ইংরেজিতে 3–4টি বাক্য।
+      marks: 3
+      bookPage: 21
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-2-l4-c4
+      modelAnswerBn: (ক) ফেরার পথে ছেলেটি হাওয়ায় ঠান্ডা ভাব পেল, মাটি ছিল ভেজা, গাছগুলো ধোয়া। এগুলো দেখেই বোঝা গেল মেঘ এসেছিল, মানে মাটি তা জানিয়ে দিল। (খ) আগের রাতে ঘন কালো মেঘ এসেছিল, কিন্তু এক ফোঁটা বৃষ্টি না দিয়ে চলে গেল, তাই কেউ টেরও পেল না। মেঘ এলেই হয় না, বৃষ্টি ঝরালে তবেই তা কাজে লাগে।
+      keyPointsBn:
+      - (ক) ভেজা মাটি, ঠান্ডা হাওয়া বা ধোয়া গাছ দেখে বোঝা যায় মেঘ এসেছিল
+      - (খ) আগের রাতে মেঘ এসেও বৃষ্টি দেয়নি, তাই শুধু মেঘ আসা যথেষ্ট নয়
+    - id: eng-2-l4-q2
+      promptBn: |
+        দুটি প্রশ্নের উত্তর ইংরেজিতে লেখো।
+
+        (ক) আম্মাজি, ঘাসুড়ে আর চাষির কাছে ছেলেটির প্রশ্নটা অদ্ভুত লাগল কেন?
+
+        (খ) সকাল থেকে বাড়ি ফেরা পর্যন্ত ছেলেটির মনের অবস্থা কীভাবে বদলাল? কোন ঘটনায় কেমন লাগল, অন্তত তিনটি লেখো।
+      marks: 3
+      bookPage: 17
+      answerOn: paper
+      kind: core
+      covers:
+      - eng-2-l4-c2
+      - eng-2-l4-c3
+      modelAnswerBn: Ammaji, the grass-cutter, and the farmer could not understand him because he asked about clouds as if they were lost children or travellers on the road. At first the boy felt saddened and dejected, then refreshed at the Persian wheel and open-mouthed at the old man's tale, and finally filled with a wave of happiness when he saw his wet village.
+      keyPointsBn:
+      - (ক) মানুষ পথে মেঘের খোঁজ করে না, তাই প্রশ্নটি বড়োদের অদ্ভুত বা অর্থহীন লেগেছিল
+      - (খ) ঘটনাসহ মনের অন্তত তিনটি অবস্থা ঠিক ক্রমে ইংরেজিতে আছে (যেমন dejected/disappointed → refreshed/open-mouthed → happy)
+    - id: eng-2-l4-q3
+      promptBn: ছেলেটির পুরো পথের একটা মানচিত্র আঁকো, বাড়ি থেকে রহট, আবার রহট থেকে বাড়ি। কোন দিকে গেল তীর দিয়ে দেখাও। গল্পের ক্রমে অন্তত ছয়টি ইংরেজি নাম লেখো (যেমন home, mud hut, grass-cutter, farmer, Persian wheel, wet roads, jamun tree)।
+      marks: 3
+      bookPage: 16
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-2-l4-c1
+      modelAnswerBn: খাতায় তীর চিহ্ন দিয়ে বৃত্তাকার বা যাওয়া-আসার যাত্রাপথ আঁকা থাকবে—Home → Mud hut → Grass-cutter → Farmer → Persian wheel (Old man) → Mud hut (damp earth) → Wet village → Jamun tree at home।
+      keyPointsBn:
+      - যাওয়া ও ফিরে আসার পুরো পথটি তীর চিহ্নসহ হাতে আঁকা আছে
+      - গল্পের সঠিক ক্রমে অন্তত ছয়টি ইংরেজি লেবেল লেখা আছে
+    - id: eng-2-l4-q4
+      promptBn: 'ধরো গল্পটার নতুন নাম দিতে হবে। দুটি নাম হাতে আছে: "The Boy Who Looked for Rain" আর "In Search of Clouds"। তুমি কোনটা বাছবে? গল্পের কোনো ঘটনা দেখিয়ে কারণ লেখো, 2–3টি বাক্যে, বাংলা বা ইংরেজিতে।'
+      marks: 2
+      bookPage: 22
+      answerOn: any
+      kind: creative
+      covers:
+      - eng-2-l4-c1
+      - eng-2-l4-c2
+      - eng-2-l4-c4
+      modelAnswerBn: আমি "In Search of Clouds" নামটা বাছব, কারণ পুরো গল্পের শুরু থেকে শেষ পর্যন্ত ছেলেটির চোখে মেঘ যেন একটি জীবন্ত চরিত্রের মতো, যাকে সে হারিয়ে ফেলে খুঁজছে। মেঘ আর বৃষ্টির অপেক্ষাই গল্পের কেন্দ্রবিন্দু।
+      keyPointsBn:
+      - দুটি বা মূল নামের মধ্যে একটি স্পষ্ট পছন্দ জানানো আছে
+      - গল্পের মূল ভাব বা ঘটনার সূত্রে নিজের পছন্দের যুক্তি দেওয়া আছে
+- id: eng-2-l5
+  titleBn: Future Continuous ও Future Perfect
+  titleEn: Future Continuous and Future Perfect Tense
+  bookPages:
+  - 22
+  - 23
+  estimatedMinutes: 16
+  cards:
+  - id: eng-2-l5-c1
+    kind: explain
+    title: 'Future Continuous: ভবিষ্যতে চলতে থাকা কাজ'
+    visual: fig-future-raining
+    bookPage: 22
+    bilingual:
+      lines:
+      - en: It looked as if it **will be raining**.
+        pronBn: ইট লুক্‌ট অ্যাজ ইফ ইট উইল বি রেইনিং।
+        bn: দেখে মনে হচ্ছিল যেন বৃষ্টি পড়তে থাকবে।
+      - en: In the above sentence, the verb (coloured words) denotes an action which will be in progress at a time in the future.
+        pronBn: ইন দি অ্যাবাভ সেন্টেন্স, দ্য ভার্ব (কালার্ড ওয়ার্ডস) ডিনোটস অ্যান অ্যাকশন হুইচ উইল বি ইন প্রগ্রেস অ্যাট আ টাইম ইন দ্য ফিউচার।
+        bn: ওপরের বাক্যে ক্রিয়াপদটি এমন একটি কাজকে বোঝাচ্ছে, যা ভবিষ্যতের কোনো সময়ে চলতে থাকবে।
+      vocab:
+      - word: will be raining
+        pronunciationBn: উইল বি রেইনিং
+        meaningBn: বৃষ্টি পড়তে থাকবে (Future Continuous রূপ)
+      - word: verb
+        pronunciationBn: ভার্ব
+        meaningBn: ক্রিয়াপদ বা কাজ-বোঝানো শব্দ
+      - word: denotes
+        pronunciationBn: ডিনোটস
+        meaningBn: 'denote-এর রূপ: বোঝায় বা নির্দেশ করে'
+      - word: in progress
+        pronunciationBn: ইন প্রগ্রেস
+        meaningBn: চলমান অবস্থায় থাকা
+      - word: future
+        pronunciationBn: ফিউচার
+        meaningBn: ভবিষ্যৎ কাল
+    bodyBn: |
+      মাঝরাতে মেঘ দেখে ছেলেটির মনে হয়েছিল, একটু পরে বৃষ্টি পড়তে থাকবে। ভবিষ্যতের সেই সময়টায় মনে মনে একটা ছবি তোলো। ছবিতে বৃষ্টি শেষ হয়নি, পড়ছেই।
+
+      ভবিষ্যতের কোনো সময়ে একটা কাজ চলতে থাকবে, এটা বোঝাতে বলি **will be raining**। এই কালের নাম [[future-continuous]]।
+    realLifeBn: কাল বিকেলে তুমি তখন খেলতে থাকবে—এমন ভবিষ্যতের চলমান কাজ বোঝাতে এই কাল লাগে।
+    keyIdeaBn: ভবিষ্যতের কোনো নির্দিষ্ট সময়ে কাজটি **চলতে থাকবে** বোঝালে Future Continuous Tense হয়।
+  - id: eng-2-l5-c2
+    kind: explain
+    title: 'গঠন: shall/will be + verb-ing'
+    visual: fig-continuous-train
+    bookPage: 23
+    bilingual:
+      lines:
+      - en: A Future Continuous Tense is a form of a verb that denotes an action which will be in progress at a time in the future.
+        pronBn: আ ফিউচার কনটিনিউয়াস টেন্স ইজ আ ফর্ম অফ আ ভার্ব দ্যাট ডিনোটস অ্যান অ্যাকশন হুইচ উইল বি ইন প্রগ্রেস অ্যাট আ টাইম ইন দ্য ফিউচার।
+        bn: Future Continuous Tense হলো ক্রিয়ার সেই রূপ, যা ভবিষ্যতের কোনো সময়ে চলতে থাকা কাজকে বোঝায়।
+      - en: We shall be waiting for the rain this evening.
+        pronBn: উই শ্যাল বি ওয়েটিং ফর দ্য রেইন দিস ইভনিং।
+        bn: আজ সন্ধ্যায় আমরা বৃষ্টির জন্য অপেক্ষা করতে থাকব।
+      - en: The farmers will be ploughing the wet fields tomorrow morning.
+        pronBn: দ্য ফার্মার্স উইল বি প্লাউইং দ্য ওয়েট ফিল্ডস টুমরো মর্নিং।
+        bn: কাল সকালে চাষিরা ভেজা খেতে লাঙল দিতে থাকবেন।
+      - en: She will be watering the garden plants at five o'clock.
+        pronBn: শি উইল বি ওয়াটারিং দ্য গার্ডেন প্ল্যান্টস অ্যাট ফাইভ ও'ক্লক।
+        bn: সে পাঁচটার সময় বাগানের গাছগুলোতে জল দিতে থাকবে।
+      vocab:
+      - word: waiting
+        pronunciationBn: ওয়েটিং
+        meaningBn: 'wait-এর চলমান রূপ: অপেক্ষা করা'
+      - word: tomorrow
+        pronunciationBn: টুমরো
+        meaningBn: আগামীকাল
+      - word: watering
+        pronunciationBn: ওয়াটারিং
+        meaningBn: 'water-এর চলমান রূপ: গাছে জল দেওয়া'
+    bodyBn: |
+      বাক্যটাকে একটা রেলগাড়ি ভাবো, কামরা চারটি: **Subject + shall/will + be + verb-ing**। কামরার ক্রম কখনও বদলায় না। **I** আর **we**-এর পরে বসে shall (will-ও চলে), বাকি সবার পরে **will**।
+
+      কোন সময়ের কথা, সেটাও বাক্যে বলা থাকে: **at five o'clock**, **tomorrow morning**, **this evening**।
+    keyIdeaBn: 'গঠন: **shall/will + be + verb-ing**; I/we-তে shall be, অন্য সব কর্তায় will be।'
+  - id: eng-2-l5-c3
+    kind: explain
+    title: 'Future Perfect: ভবিষ্যতের সময়ের মধ্যে শেষ হওয়া কাজ'
+    visual: fig-future-ruined
+    bookPage: 23
+    bilingual:
+      lines:
+      - en: Rain will have ruined his sleep, he knew.
+        pronBn: রেইন উইল হ্যাভ রুইন্ড হিজ স্লিপ, হি নিউ।
+        bn: সে জানত, বৃষ্টি তার ঘুম নষ্ট করে দেবে (ঘুম ভেঙে শেষ করে দেবে)।
+      - en: In the above sentence, the verb (coloured words) denotes an action that will be completed at a certain time in the future.
+        pronBn: ইন দি অ্যাবাভ সেন্টেন্স, দ্য ভার্ব (কালার্ড ওয়ার্ডস) ডিনোটস অ্যান অ্যাকশন দ্যাট উইল বি কমপ্লিটেড অ্যাট আ সার্টেন টাইম ইন দ্য ফিউচার।
+        bn: ওপরের বাক্যে ক্রিয়াপদটি এমন একটি কাজকে বোঝাচ্ছে, যা ভবিষ্যতের একটি নির্দিষ্ট সময়ের মধ্যে সম্পূর্ণ হবে।
+      vocab:
+      - word: ruined
+        pronunciationBn: রুইন্ড
+        meaningBn: 'ruin-এর past participle: নষ্ট করে দেওয়া'
+      - word: completed
+        pronunciationBn: কমপ্লিটেড
+        meaningBn: 'complete-এর রূপ: সম্পূর্ণ বা শেষ হওয়া'
+      - word: certain
+        pronunciationBn: সার্টেন
+        meaningBn: নির্দিষ্ট
+    bodyBn: |
+      ছেলেটি এটাও ভেবেছিল যে বৃষ্টি এসে তার ঘুমটা নষ্ট করে দেবে। ভবিষ্যতের একটা সময়ে দাঁড়িয়ে পিছনে তাকাও। ঘুম নষ্ট হওয়ার কাজটা ততক্ষণে শেষ।
+
+      ভবিষ্যতের কোনো সময়ের মধ্যে একটা কাজ শেষ হয়ে যাবে, এটা বোঝাতে বলি **will have ruined**। এই কালের নাম [[future-perfect]]।
+    keyIdeaBn: ভবিষ্যতের একটি নির্দিষ্ট সময় বা কাজের আগেই কিছু **সম্পূর্ণ হয়ে যাবে** বোঝালে Future Perfect Tense হয়।
+  - id: eng-2-l5-c4
+    kind: explain
+    title: 'গঠন: shall/will have + past participle'
+    visual: fig-perfect-train
+    bookPage: 23
+    bilingual:
+      lines:
+      - en: A Future Perfect Tense is a form of a verb that denotes an action that will be completed by a certain time in the future.
+        pronBn: আ ফিউচার পারফেক্ট টেন্স ইজ আ ফর্ম অফ আ ভার্ব দ্যাট ডিনোটস অ্যান অ্যাকশন দ্যাট উইল বি কমপ্লিটেড বাই আ সার্টেন টাইম ইন দ্য ফিউচার।
+        bn: Future Perfect Tense হলো ক্রিয়ার সেই রূপ, যা ভবিষ্যতের কোনো নির্দিষ্ট সময়ের মধ্যে সম্পূর্ণ হয়ে-যাওয়া কাজকে বোঝায়।
+      - en: The dark clouds will have crossed the sky by sunrise.
+        pronBn: দ্য ডার্ক ক্লাউডস উইল হ্যাভ ক্রস্‌ট দ্য স্কাই বাই সানরাইজ।
+        bn: সূর্যোদয়ের মধ্যেই কালো মেঘগুলো আকাশ পেরিয়ে চলে যাবে।
+      - en: We shall have finished our homework by seven o'clock.
+        pronBn: উই শ্যাল হ্যাভ ফিনিশ্‌ট আওয়ার হোমওয়ার্ক বাই সেভেন ও'ক্লক।
+        bn: সাতটার আগেই আমরা আমাদের বাড়ির কাজ শেষ করে ফেলব।
+      - en: The boy will have reached his village before evening.
+        pronBn: দ্য বয় উইল হ্যাভ রিচ্‌ট হিজ ভিলেজ বিফোর ইভনিং।
+        bn: সন্ধ্যার আগেই ছেলেটি তার গ্রামে পৌঁছে যাবে।
+      vocab:
+      - word: crossed
+        pronunciationBn: ক্রস্‌ট
+        meaningBn: 'cross-এর past participle: পেরিয়ে যাওয়া'
+      - word: sunrise
+        pronunciationBn: সানরাইজ
+        meaningBn: সূর্যোদয়
+      - word: finished
+        pronunciationBn: ফিনিশ্‌ট
+        meaningBn: 'finish-এর past participle: শেষ করা'
+      - word: reached
+        pronunciationBn: রিচ্‌ট
+        meaningBn: 'reach-এর past participle: পৌঁছে যাওয়া'
+    bodyBn: |
+      এই রেলগাড়িতেও কামরা চারটি: **Subject + shall/will + have + V3**। V3 মানে verb-এর তৃতীয় রূপ বা past participle, যেমন finished, reached, crossed।
+
+      এখানে বাক্যে একটা শেষ সীমা বলা থাকে: **by sunrise**, **by seven o'clock**, **before evening**। মানে, ওই সময়ের মধ্যেই কাজটা শেষ। আর মনে রেখো, he বা she হলেও will-এর পরে **have** বসে।
+    keyIdeaBn: 'গঠন: **shall/will + have + past participle**; সীমারেখা বোঝাতে **by / before** থাকে।'
+  - id: eng-2-l5-c5
+    kind: explain
+    title: 'কোনটা কখন বসবে: চলমান বনাম সম্পূর্ণ'
+    visual: fig-future-tenses
+    bookPage: 23
+    bilingual:
+      lines:
+      - en: At six o'clock, the farmer will be walking home across the field.
+        pronBn: অ্যাট সিক্স ও'ক্লক, দ্য ফার্মার উইল বি ওয়াকিং হোম অ্যাক্রস দ্য ফিল্ড।
+        bn: ছ-টার সময় চাষি মাঠ পেরিয়ে বাড়ির দিকে হাঁটতে থাকবেন (কাজ চলমান)।
+      - en: By seven o'clock, the farmer will have reached his mud hut.
+        pronBn: বাই সেভেন ও'ক্লক, দ্য ফার্মার উইল হ্যাভ রিচ্‌ট হিজ মাড হাট।
+        bn: সাতটার মধ্যে চাষি তাঁর মাটির কুঁড়েঘরে পৌঁছে যাবেন (কাজ সম্পূর্ণ)।
+      vocab:
+      - word: walking
+        pronunciationBn: ওয়াকিং
+        meaningBn: 'walk-এর চলমান রূপ: হাঁটা'
+      - word: across
+        pronunciationBn: অ্যাক্রস
+        meaningBn: এক প্রান্ত থেকে অন্য প্রান্তে
+    bodyBn: |
+      চাষির দুটি ছবি দেখো। ঠিক 6টায় তিনি খেত পেরিয়ে হাঁটছেন, কাজ চলছে। তাই **will be walking**। 7টার মধ্যে তিনি ঘরে পৌঁছে গেছেন, কাজ শেষ। তাই **will have reached**।
+
+      বাক্যে সময়ের শব্দটা আগে খোঁজো। **at** দিয়ে ঠিক একটা মুহূর্ত বোঝালে Future Continuous। **by** বা **before** দিয়ে শেষ সীমা বোঝালে Future Perfect।
+    keyIdeaBn: ভবিষ্যতের মুহূর্তে কাজ **চললে** Future Continuous (**be + -ing**); তার আগে **শেষ হলে** Future Perfect (**have + V3**)।
+  assignment:
+    questions:
+    - id: eng-2-l5-q1
+      promptBn: 'গল্পের দুটি ক্রিয়াপদ: **will be raining** আর **will have ruined**। ভবিষ্যতের সেই সময়ে কোন কাজটা তখনও চলছে, আর কোন কাজটা শেষ হয়ে গেছে? দুটির তফাত নিজের ভাষায় বুঝিয়ে লেখো, বাংলা বা ইংরেজিতে।'
+      marks: 2
+      bookPage: 22
+      answerOn: any
+      kind: core
+      covers:
+      - eng-2-l5-c1
+      - eng-2-l5-c3
+      modelAnswerBn: 'will be raining (Future Continuous) বোঝায় ভবিষ্যতের কোনো সময়ে বৃষ্টি পড়ার কাজ চলতে থাকবে; আর will have ruined (Future Perfect) বোঝায় ভবিষ্যতের কোনো সময়ের মধ্যেই বৃষ্টি তার ঘুম নষ্ট করার কাজটি সম্পূর্ণ করে ফেলবে।'
+      keyPointsBn:
+      - will be raining ভবিষ্যতে কাজ চলতে থাকা বোঝায় তা লেখা আছে
+      - will have ruined ভবিষ্যতের একটি সময়ের মধ্যে কাজ সম্পূর্ণ হয়ে যাওয়া বোঝায় তা লেখা আছে
+    - id: eng-2-l5-q2
+      promptBn: |
+        বন্ধনীর verb-টি Future Continuous না Future Perfect হবে, ঠিক করে পুরো বাক্যগুলো লেখো। প্রতিটির পাশে এক লাইনে কারণ লেখো।
+
+        (i) At 4 p.m. tomorrow, Rina ____ a picture of the garden. (paint)
+
+        (ii) By next Sunday, the workers ____ the old mud wall. (repair = সারানো)
+
+        (iii) Before the train arrives, we ____ our tickets. (collect = সংগ্রহ করা)
+      marks: 3
+      bookPage: 23
+      answerOn: paper
+      kind: apply
+      covers:
+      - eng-2-l5-c2
+      - eng-2-l5-c4
+      - eng-2-l5-c5
+      modelAnswerBn: (i) will be painting — Future Continuous, because at a specific future time (at 4 p.m. tomorrow) the action will be in progress. (ii) will have repaired — Future Perfect, because by next Sunday the action will be completed. (iii) shall have collected (or will have collected) — Future Perfect, because before the train arrives the action will be completed.
+      keyPointsBn:
+      - (i)-তে will be painting এবং নির্দিষ্ট ভবিষ্যৎ সময়ে কাজ চলতে থাকার কারণ লেখা আছে
+      - (ii)-তে will have repaired এবং by next Sunday সময়ের মধ্যে কাজ শেষ হওয়ার কারণ লেখা আছে
+      - (iii)-তে shall/will have collected এবং before the train arrives-এর আগে শেষ হওয়ার কারণ লেখা আছে
+    - id: eng-2-l5-q3
+      promptBn: দুটি সময়-রেখা আঁকো, দুটিতেই NOW লেখো। প্রথমটিতে দেখাও, বিকেল 5টায় (at 5 p.m.) একটা কাজ চলছে। দ্বিতীয়টিতে দেখাও, সন্ধ্যা 6টার মধ্যে (by 6 p.m.) একটা কাজ শেষ। প্রতিটির পাশে মানানসই একটি করে নতুন ইংরেজি বাক্য লেখো।
+      marks: 3
+      bookPage: 23
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-2-l5-c1
+      - eng-2-l5-c3
+      - eng-2-l5-c5
+      modelAnswerBn: খাতায় দুটি timeline আঁকা থাকবে—প্রথমটিতে NOW-এর পর ভবিষ্যতের নির্দিষ্ট সময়ে চলমান চিহ্ন ও একটি বাক্য (যেমন At 5 p.m., my brother will be watering the plants.), দ্বিতীয়টিতে ভবিষ্যতের সীমার আগে সম্পূর্ণ হওয়া চিহ্ন ও একটি বাক্য (যেমন By 6 p.m., we shall have finished our evening study.)।
+      keyPointsBn:
+      - Future Continuous ও Future Perfect-এর দুটি সময়-রেখা হাতে আঁকা আছে
+      - প্রথমটিতে ভবিষ্যতে চলমান মুহূর্ত ও দ্বিতীয়টিতে ভবিষ্যতের সীমারেখায় সম্পূর্ণ হওয়া দেখানো আছে
+      - পাশে দুটি নতুন ও সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-2-l5-q4
+      promptBn: আগামী কাল ছুটি! তোমার পরিকল্পনা নিয়ে দুটি ইংরেজি বাক্য লেখো। একটিতে বলো, ঠিক কোন সময়ে তুমি কী করতে থাকবে (Future Continuous)। অন্যটিতে বলো, কোন সময়ের মধ্যে তুমি কী শেষ করে ফেলবে (Future Perfect, by বা before দিয়ে)।
+      marks: 2
+      bookPage: 23
+      answerOn: paper
+      kind: creative
+      covers:
+      - eng-2-l5-c2
+      - eng-2-l5-c4
+      modelAnswerBn: 1. Tomorrow at ten o'clock, I shall be helping my grandfather in his vegetable garden. 2. By four in the afternoon, I shall have completed my science drawing.
+      keyPointsBn:
+      - Future Continuous গঠনে (shall/will be + verb-ing) একটি সঠিক নতুন বাক্য আছে
+      - Future Perfect গঠনে (shall/will have + V3 ও by/before) একটি সঠিক নতুন বাক্য আছে
+- id: eng-2-l6
+  titleBn: উপসর্গে বিপরীত শব্দ ও লেখা
+  titleEn: Prefix Antonyms and Writing
+  bookPages:
+  - 24
+  - 24
+  estimatedMinutes: 15
+  cards:
+  - id: eng-2-l6-c1
+    kind: explain
+    title: 'dis-, un-, im-, il- উপসর্গে বিপরীত শব্দ'
+    visual: fig-prefix-opposites
+    bookPage: 24
+    bilingual:
+      lines:
+      - en: He felt unhappy when the morning sky looked empty.
+        pronBn: হি ফেল্ট আনহ্যাপি হোয়েন দ্য মর্নিং স্কাই লুক্‌ট এম্পটি।
+        bn: সকালের আকাশ ফাঁকা দেখায় সে অখুশি বোধ করেছিল। (un- + happy = unhappy)
+      - en: The thirsty boy grew impatient in the fierce heat.
+        pronBn: দ্য থার্স্টি বয় গ্রু ইমপেশেন্ট ইন দ্য ফিয়ার্স হিট।
+        bn: প্রচণ্ড গরমে তৃষ্ণার্ত ছেলেটি অধৈর্য হয়ে উঠেছিল। (im- + patient = impatient)
+      - en: Good friends may disagree, but they never stop talking.
+        pronBn: গুড ফ্রেন্ডস মে ডিসঅ্যাগ্রি, বাট দে নেভার স্টপ টকিং।
+        bn: ভালো বন্ধুদের মতের অমিল হতে পারে, কিন্তু তারা কথা বলা বন্ধ করে না।
+      - en: Cutting down green trees without permission is illegal.
+        pronBn: কাটিং ডাউন গ্রিন ট্রিজ উইদাউট পারমিশন ইজ ইললিগ্যাল।
+        bn: অনুমতি ছাড়া সবুজ গাছ কাটা বেআইনি। (il- + legal = illegal)
+      vocab:
+      - word: unhappy
+        pronunciationBn: আনহ্যাপি
+        meaningBn: অখুশি বা দুঃখিত (happy-এর বিপরীত)
+      - word: impatient
+        pronunciationBn: ইমপেশেন্ট
+        meaningBn: অধৈর্য (patient-এর বিপরীত)
+      - word: disagree
+        pronunciationBn: ডিসঅ্যাগ্রি
+        meaningBn: দ্বিমত হওয়া বা রাজি না হওয়া (agree-এর বিপরীত)
+      - word: illegal
+        pronunciationBn: ইললিগ্যাল
+        meaningBn: বেআইনি (legal-এর বিপরীত)
+      - word: permission
+        pronunciationBn: পারমিশন
+        meaningBn: অনুমতি
+    bodyBn: |
+      happy-র সামনে দুটি অক্ষর বসাও: **un**happy। মানে একেবারে উলটে গেল! শব্দের সামনে বসা এমন ছোটো টুকরোর নাম prefix বা উপসর্গ, আর উলটো মানের শব্দটি [[prefix-antonym]]।
+
+      চারটি চেনা টুকরো: **dis-** (like → dislike), **un-** (happy → unhappy), **im-** (patient → impatient) আর **il-** (legal → illegal)। im- সাধারণত বসে p বা m-এর আগে, il- বসে l-এর আগে।
+    keyIdeaBn: 'শব্দের শুরুতে **dis-, un-, im-, il-** বসিয়ে বিপরীত শব্দ হয়; p/m-এ সাধারণত **im-** ও l-এ **il-** বসে।'
+  - id: eng-2-l6-c2
+    kind: explain
+    title: 'ইঙ্গিত থেকে গল্প লেখা: চার ধাপ'
+    visual: fig-story-steps
+    bookPage: 24
+    bilingual:
+      lines:
+      - en: One rainy afternoon, Rina found a tiny sparrow with a wet wing near her gate.
+        pronBn: ওয়ান রেইনি আফটারনুন, রিনা ফাউন্ড আ টাইনি স্প্যারো উইথ আ ওয়েট উইং নিয়ার হার গেট।
+        bn: '**1. কে ও কোথায়:** এক বৃষ্টির বিকেলে রিনা তাদের গেটের কাছে ভেজা ডানাওয়ালা ছোট্ট এক চড়ুই পেল।'
+      - en: The little bird could not fly back to its nest high in the mango tree.
+        pronBn: দ্য লিটল বার্ড কুড নট ফ্লাই ব্যাক টু ইটস নেস্ট হাই ইন দ্য ম্যাঙ্গো ট্রি।
+        bn: '**2. সমস্যা:** ছোট্ট পাখিটা উঁচু আমগাছের বাসায় উড়ে ফিরতে পারছিল না।'
+      - en: Rina dried its feathers gently with a cloth and placed it in a warm basket.
+        pronBn: রিনা ড্রাইড ইটস ফেদার্স জেন্টলি উইথ আ ক্লথ অ্যান্ড প্লেস্‌ট ইট ইন আ ওয়ার্ম বাস্কেট।
+        bn: '**3. কী করল:** রিনা নরম কাপড় দিয়ে তার পালক মুছে গরম ঝুড়িতে রাখল।'
+      - en: Next morning, the bird flew happily away, teaching Rina that kindness saves lives.
+        pronBn: নেক্সট মর্নিং, দ্য বার্ড ফ্লু হ্যাপিলি অ্যাওয়ে, টিচিং রিনা দ্যাট কাইন্ডনেস সেভস লাইভস।
+        bn: '**4. শেষ ও শিক্ষা:** পরদিন সকালে পাখিটা খুশিতে উড়ে গেল, রিনাকে শিখিয়ে গেল দয়া প্রাণ বাঁচায়।'
+      vocab:
+      - word: sparrow
+        pronunciationBn: স্প্যারো
+        meaningBn: চড়ুই পাখি
+      - word: feathers
+        pronunciationBn: ফেদার্স
+        meaningBn: পাখির পালক
+      - word: gently
+        pronunciationBn: জেন্টলি
+        meaningBn: আদর করে বা আলতোভাবে
+      - word: kindness
+        pronunciationBn: কাইন্ডনেস
+        meaningBn: দয়া বা সহানুভূতি
+    bodyBn: |
+      ইঙ্গিত থেকে গল্প লেখা মানে চারটে ছবি আঁকা, শুধু রঙের বদলে শব্দে: (1) **কে, কোথায়**, (2) **কী সমস্যা হলো**, (3) **কে কী করল**, (4) **কীভাবে শেষ হলো, কী শিখলাম**।
+
+      ওপরের চারটি ইংরেজি বাক্য ঠিক এই ক্রমে লেখা। ঘটনা আগে ঘটে গেছে, তাই **Past Tense** (found, dried, flew)। সব শেষে মাথায় বসাও একটা ছোটো **title**।
+    keyIdeaBn: 'ইঙ্গিত থেকে গল্প: **শিরোনাম** + Past Tense-এ **কারা/কোথায় → সমস্যা → কাজ → শেষ ও শিক্ষা**।'
+  - id: eng-2-l6-c3
+    kind: explain
+    title: 'অপেক্ষার অভিজ্ঞতা: চার ভাগের অনুচ্ছেদ'
+    visual: fig-waiting-steps
+    bookPage: 24
+    bilingual:
+      lines:
+      - en: Last winter, I waited eagerly at the school gate for our picnic bus.
+        pronBn: লাস্ট উইন্টার, আই ওয়েটেড ইগারলি অ্যাট দ্য স্কুল গেট ফর আওয়ার পিকনিক বাস।
+        bn: '**1. কিসের অপেক্ষা:** গত শীতে স্কুলের গেটে আমি আমাদের পিকনিক বাসের জন্য ব্যাকুলভাবে অপেক্ষা করছিলাম।'
+      - en: While waiting, I checked my bag twice and chatted quietly with my classmates.
+        pronBn: হোয়াইল ওয়েটিং, আই চেক্‌ট মাই ব্যাগ টোয়াইস অ্যান্ড চ্যাটেড কোয়াইটলি উইথ মাই ক্লাসমেটস।
+        bn: '**2. অপেক্ষায় কী করলে:** অপেক্ষার সময় আমি দু-বার ব্যাগ গুছিয়ে দেখলাম আর সহপাঠীদের সাথে নিচু স্বরে গল্প করলাম।'
+      - en: After twenty minutes, the bright yellow bus finally turned the corner and stopped.
+        pronBn: আফটার টোয়েন্টি মিনিটস, দ্য ব্রাইট ইয়েলো বাস ফাইনালি টার্নড দ্য কর্নার অ্যান্ড স্টপ্‌ট।
+        bn: '**3. কী ঘটল:** কুড়ি মিনিট পর উজ্জ্বল হলুদ বাসটা মোড় ঘুরে এসে থামল।'
+      - en: I felt thrilled and relieved as we climbed inside together.
+        pronBn: আই ফেল্ট থ্রিলড অ্যান্ড রিলিভড অ্যাজ উই ক্লাইমব্‌ড ইনসাইড টুগেদার।
+        bn: '**4. অনুভূতি:** আমরা সবাই একসাথে ওঠার সময় আমার খুব আনন্দ আর স্বস্তি লাগল।'
+      vocab:
+      - word: eagerly
+        pronunciationBn: ইগারলি
+        meaningBn: ব্যাকুল বা আগ্রহী হয়ে
+      - word: classmates
+        pronunciationBn: ক্লাসমেটস
+        meaningBn: সহপাঠীরা
+      - word: thrilled
+        pronunciationBn: থ্রিলড
+        meaningBn: ভীষণ রোমাঞ্চিত বা আনন্দিত
+      - word: relieved
+        pronunciationBn: রিলিভড
+        meaningBn: স্বস্তি-পাওয়া বা নিশ্চিন্ত
+    bodyBn: |
+      অপেক্ষার কথা লিখতে বসে কী লিখবে ভেবে না পেলে চারটি প্রশ্নের উত্তর দাও: **কিসের জন্য অপেক্ষা**, **তখন কী করলে**, **শেষে কী ঘটল**, **কেমন লাগল**।
+
+      ওপরের চারটি ইংরেজি বাক্য পিকনিকের বাসের অপেক্ষা নিয়ে, প্রতিটি একটি প্রশ্নের উত্তর। প্রতি ভাগে একটা-দুটো করে বাক্য লিখলেই প্রায় 80 শব্দের অনুচ্ছেদ তৈরি।
+    keyIdeaBn: 'অপেক্ষার অনুচ্ছেদে চার ভাগ: **কিসের অপেক্ষা → কী করলে → কী ঘটল → নিজের অনুভূতি**।'
+  - id: eng-2-l6-c4
+    kind: explain
+    title: ছবি দেখে চার বাক্যে বর্ণনা
+    visual: fig-rainy-village
+    bookPage: 24
+    bilingual:
+      lines:
+      - en: Dark grey clouds cover the sky above the green village pond.
+        pronBn: ডার্ক গ্রে ক্লাউডস কাভার দ্য স্কাই অ্যাবাভ দ্য গ্রিন ভিলেজ পন্ড।
+        bn: '**1. কী দেখছ:** গাঢ় ধূসর মেঘ সবুজ গ্রাম্য পুকুরের ওপরের আকাশ ঢেকে ফেলেছে।'
+      - en: Raindrops splash on the tin roof, and the wet earth smells fresh.
+        pronBn: রেইনড্রপস স্প্ল্যাশ অন দ্য টিন রুফ, অ্যান্ড দ্য ওয়েট আর্থ স্মেলস ফ্রেশ।
+        bn: '**2. শব্দ ও গন্ধ:** টিনের চালে বৃষ্টির ফোঁটা ছিটকে পড়ছে, আর ভেজা মাটি থেকে তাজা গন্ধ বেরোচ্ছে।'
+      - en: Children float paper boats along the lane while elders carry umbrellas.
+        pronBn: চিলড্রেন ফ্লোট পেপার বোটস অ্যালং দ্য লেন হোয়াইল এলডার্স ক্যারি আমব্রেলাস।
+        bn: '**3. কে কী করছে:** ছোটোরা গলিতে কাগজের নৌকা ভাসাচ্ছে আর বড়োরা ছাতা নিয়ে চলছেন।'
+      - en: The cool breeze makes the whole scene look peaceful and lively.
+        pronBn: দ্য কুল ব্রিজ মেকস দ্য হোল সিন লুক পিসফুল অ্যান্ড লাইভলি।
+        bn: '**4. মনের ভাব:** ঠান্ডা হাওয়ায় পুরো দৃশ্যটি শান্ত ও প্রাণবন্ত দেখাচ্ছে।'
+      vocab:
+      - word: pond
+        pronunciationBn: পন্ড
+        meaningBn: পুকুর
+      - word: splash
+        pronunciationBn: স্প্ল্যাশ
+        meaningBn: ছিটকে পড়া
+      - word: float
+        pronunciationBn: ফ্লোট
+        meaningBn: জলে ভাসানো
+      - word: breeze
+        pronunciationBn: ব্রিজ
+        meaningBn: মৃদু ঠান্ডা বাতাস
+    bodyBn: |
+      ছবি দেখে লেখার সহজ উপায়: চোখ, কান, নাক আর মন, সব কাজে লাগাও। প্রথম বাক্যে **চোখে কী দেখছ**। দ্বিতীয় বাক্যে **শব্দ বা গন্ধ**। তৃতীয় বাক্যে **কে কী করছে**। চতুর্থ বাক্যে **জায়গাটা কেমন লাগছে**।
+
+      ওপরের চারটি ইংরেজি বাক্য বৃষ্টির এই গ্রামটি নিয়েই লেখা। ছবির নম্বর মিলিয়ে পড়ো, দেখবে কোনো দিক বাদ পড়েনি।
+    keyIdeaBn: 'ছবির চার বাক্য: **দৃশ্য → শব্দ/গন্ধ → কাজ → পরিবেশ ও অনুভূতি**।'
+  assignment:
+    questions:
+    - id: eng-2-l6-q1
+      promptBn: |
+        dis-, un-, im-, il-, চারটি টুকরো একবার করে ব্যবহার করে এই চারটি শব্দের উলটো শব্দ বানাও:
+
+        (ক) honest (সৎ),
+
+        (খ) safe (নিরাপদ),
+
+        (গ) polite (ভদ্র),
+
+        (ঘ) logical (যুক্তিসঙ্গত)।
+
+        তারপর যে-কোনো দুটি উলটো শব্দ দিয়ে দুটি নতুন ইংরেজি বাক্য লেখো।
+      marks: 3
+      bookPage: 24
+      answerOn: any
+      kind: core
+      covers:
+      - eng-2-l6-c1
+      modelAnswerBn: 'Antonyms: (a) dishonest, (b) unsafe, (c) impolite, (d) illogical. Sentences: 1. Walking on a broken bridge during a storm is unsafe. 2. It is impolite to interrupt when an elder is speaking.'
+      keyPointsBn:
+      - চারটি সঠিক বিপরীত শব্দ (dishonest, unsafe, impolite, illogical) লেখা আছে
+      - তৈরি দুটি বিপরীত শব্দ ব্যবহার করে দুটি নতুন সঠিক ইংরেজি বাক্য লেখা আছে
+    - id: eng-2-l6-q2
+      promptBn: 'ইঙ্গিতগুলো দিয়ে 60–80 শব্দের একটি ইংরেজি গল্প লেখো। চার ধাপ মানো, Past Tense-এ লেখো আর একটা শিরোনাম দাও। ইঙ্গিত: a thirsty dog on a hot day — village pond dry — finds a water tap, but it is closed — an old woman opens the tap — the dog drinks, then guards her gate every night. (thirsty = তৃষ্ণার্ত, tap = কল, guards = পাহারা দেয়)'
+      marks: 5
+      bookPage: 24
+      answerOn: paper
+      kind: creative
+      covers:
+      - eng-2-l6-c2
+      modelAnswerBn: A Friend at the Gate | One hot day, a thirsty dog walked through a village. The village pond was dry. At last it found a water tap, but the tap was closed. The dog sat beside it and cried softly. An old woman heard the sound and opened the tap. The dog drank happily and wagged its tail. From that day, it guarded her gate every night. A small kindness can win a true friend.
+      keyPointsBn:
+      - একটি উপযুক্ত শিরোনাম আছে এবং গল্পটি Past Tense-এ লেখা
+      - সব কটি ইঙ্গিত আছে (গরমে তৃষ্ণার্ত কুকুর, শুকনো পুকুর, বন্ধ কল, বৃদ্ধার কল খোলা, কুকুরের পাহারা)
+      - দৈর্ঘ্য প্রায় 50–95 ইংরেজি শব্দ
+    - id: eng-2-l6-q3
+      promptBn: 'তুমি কখনও কোনো কিছুর জন্য অপেক্ষা করেছ, যেমন লোডশেডিংয়ের পর আলো আসা, বা বৃষ্টি থেমে মাঠে নামা? সেই কথা নিয়ে 60–80 শব্দের একটি ইংরেজি অনুচ্ছেদ লেখো। চারটি কথা যেন থাকে: কিসের অপেক্ষা, তখন কী করলে, শেষে কী ঘটল, কেমন লাগল।'
+      marks: 5
+      bookPage: 24
+      answerOn: paper
+      kind: apply
+      covers:
+      - eng-2-l6-c3
+      modelAnswerBn: Last July, heavy rain flooded our school ground, and I waited impatiently at the window for the sky to clear so we could play football. While waiting, I made paper boats with my little sister and watched raindrops drip from the trees. After an hour, the sun peeked through the clouds and the ground dried quickly. I felt joyful and excited as my friends called me out to the field.
+      keyPointsBn:
+      - কিসের অপেক্ষা, অপেক্ষার সময় কী করলে, কী ঘটল এবং নিজের অনুভূতি—চারটি দিকই লেখা আছে
+      - প্রায় 50–95 ইংরেজি শব্দে সুসংগঠিত অনুচ্ছেদ লেখা আছে
+    - id: eng-2-l6-q4
+      promptBn: 'বৃষ্টির দিনে একটা গ্রামের ছবি আঁকো। অন্তত চারটি ইংরেজি নাম লেখো (যেমন dark clouds, tin roof, paper boat, umbrella)। তারপর ছবিটা নিয়ে চারটি সহজ ইংরেজি বাক্য লেখো: কী দেখছ, কী শব্দ বা গন্ধ, কে কী করছে, আর কেমন লাগছে।'
+      marks: 3
+      bookPage: 24
+      answerOn: draw
+      kind: apply
+      covers:
+      - eng-2-l6-c4
+      modelAnswerBn: 'খাতায় বর্ষার গ্রামের ছবি আঁকা থাকবে এবং dark clouds, tin roof, paper boat, umbrella-এর মতো চারটি ইংরেজি লেবেল থাকবে। নিচে চারটি বাক্য: 1. Dark clouds hang over the green trees and small huts of the village. 2. Raindrops patter on the tin roof, and the wet soil smells sweet. 3. Two children float paper boats while a farmer walks past under an umbrella. 4. The cool rainy evening looks joyful and fresh.'
+      keyPointsBn:
+      - বর্ষার গ্রামের দৃশ্য হাতে আঁকা আছে
+      - অন্তত চারটি প্রাসঙ্গিক ইংরেজি লেবেল দেওয়া আছে
+      - দৃশ্য, শব্দ/গন্ধ, কাজ ও অনুভূতি—এই চার দিক মেনে চারটি সঠিক সহজ ইংরেজি বাক্য লেখা আছে

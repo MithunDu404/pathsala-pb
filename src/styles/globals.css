@@ -1,0 +1,183 @@
+@import '@fontsource/noto-sans-bengali/bengali-400.css';
+@import '@fontsource/noto-sans-bengali/bengali-500.css';
+@import '@fontsource/noto-sans-bengali/bengali-600.css';
+@import '@fontsource/hind-siliguri/bengali-600.css';
+@import '@fontsource/hind-siliguri/bengali-700.css';
+@import '@fontsource/atkinson-hyperlegible-next/latin-400.css';
+@import '@fontsource/atkinson-hyperlegible-next/latin-500.css';
+@import '@fontsource/atkinson-hyperlegible-next/latin-600.css';
+@import '@fontsource/jetbrains-mono/latin-500.css';
+@import 'katex/dist/katex.min.css';
+@import 'tailwindcss';
+@import './tokens.css';
+@import './play.css';
+
+@theme {
+  --color-paper: var(--bg-paper);
+  --color-stage: var(--bg-stage);
+  --color-card: var(--bg-card);
+  --color-muted: var(--bg-muted);
+  --color-line: var(--border-subtle);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--ink-primary);
+  --color-ink-2: var(--ink-secondary);
+  --color-ink-3: var(--ink-muted);
+  --color-input: var(--sem-input);
+  --color-input-tint: var(--sem-input-tint);
+  --color-input-ink: var(--sem-input-ink);
+  --color-ok: var(--sem-success);
+  --color-ok-tint: var(--sem-success-tint);
+  --color-ok-ink: var(--sem-success-ink);
+  --color-hint: var(--sem-hint);
+  --color-hint-tint: var(--sem-hint-tint);
+  --color-hint-ink: var(--sem-hint-ink);
+  --color-wrong: var(--sem-wrong);
+  --color-wrong-tint: var(--sem-wrong-tint);
+  --color-wrong-ink: var(--sem-wrong-ink);
+  --color-step: var(--sem-step);
+  --color-step-tint: var(--sem-step-tint);
+  --color-step-ink: var(--sem-step-ink);
+  --font-bn: var(--font-bn);
+  --font-display: var(--font-bn-display);
+  --font-en: var(--font-en);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  scrollbar-gutter: stable;
+  overflow-x: clip;
+  background: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-bn);
+  font-size: 17px;
+  line-height: 1.72;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  overflow-x: clip;
+}
+
+/* Phones zoom in on any field under 16px and iOS never zooms back out, so pages after it look "stuck" zoomed. */
+@layer base {
+  input,
+  select,
+  textarea {
+    font-size: max(16px, 1em);
+  }
+}
+
+/* No double-tap zoom on controls (pinch-zoom still works). */
+a,
+button,
+input,
+select,
+textarea,
+label,
+summary {
+  touch-action: manipulation;
+}
+
+@layer base {
+  img,
+  svg,
+  video,
+  canvas,
+  pre {
+    max-width: 100%;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::placeholder {
+    color: var(--ink-muted);
+    opacity: 1;
+  }
+}
+
+pre {
+  overflow-x: auto;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-bn-display);
+  line-height: 1.32;
+  font-weight: 700;
+}
+
+[lang='en'] {
+  font-family: var(--font-en);
+  line-height: 1.62;
+}
+
+:focus-visible {
+  outline: 3px solid var(--sem-input);
+  outline-offset: 2px;
+}
+
+.tactile {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-bottom: 3px solid var(--border-strong);
+  border-radius: 16px;
+  transition: transform 120ms var(--ease-out), border-bottom-width 120ms var(--ease-out);
+}
+
+.tactile:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+}
+
+@layer components {
+  .btn-primary {
+    background: var(--accent, var(--subject-science));
+    color: var(--bg-card);
+    border-radius: 14px;
+    border-bottom: 3px solid color-mix(in srgb, var(--accent, var(--subject-science)) 65%, black);
+    font-weight: 600;
+    min-height: 48px;
+    padding: 0 20px;
+  }
+
+  .btn-primary:active {
+    transform: translateY(2px);
+    border-bottom-width: 1px;
+  }
+
+  .btn-primary:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.katex {
+  font-size: 1.05em;
+}
+
+@keyframes star-pop {
+  0% { transform: scale(0) rotate(-30deg); opacity: 0; }
+  100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+
+.star-pop {
+  animation: star-pop 500ms var(--ease-pop) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Flowing liquid in a lesson figure: a dashed line, not moving. */
+.fig-flow { stroke-dasharray: 8 4; }

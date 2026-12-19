@@ -1,0 +1,25 @@
+# Science Figures Review — বল ও চাপ (23 files)
+
+- `FigAllDirections`: replaced `fig-flow` with static dashed lines; moved side-pressure labels beside side jets.
+- `FigArchimedes`: replaced `fig-flow`; added equal weight arrow in water; widened vessel to fit `প্লবতা` inside; un-squished right spring.
+- `FigBarometer`: Western digits; moved right `বায়ুর চাপ` label next to dish arrows; stacked bottom density labels cleanly.
+- `FigBlockFaces`: deepened sand bed slightly (`184`) and adjusted `বালি` spacing from `ওজন` labels.
+- `FigBottleTub`: replaced `fig-flow` with static dashed lines; Western digits; explained `h` and `H` in bottom labels.
+- `FigConnectedVessels`: replaced `fig-flow` with split static dashed line around tap; added `(চাপ বেশি)`/`(চাপ কম)` in stage 0.
+- `FigContactArea`: shifted right setup `9px` right for breathing room from center divider.
+- `FigDensityCubes`: Western digits; widened cubes (`36→46px`) so `1 সেমি` fits cleanly inside.
+- `FigDensityPressure`: replaced `fig-flow` with static dashed lines.
+- `FigFloatingForces`: Western digits; equalized `ওজন` and `প্লবতা` arrows (`52px`); lightened `C` fill; replaced `N` with `নিউটন`.
+- `FigFma`: Western digits; lightened `1 কেজি` block (`#CFCBC2`); switched speed arrows to amber dashed (`C.highlight`).
+- `FigForceEffects`: fixed `নতুন দিক` overlap with circle; tightened viewBox; replaced `চাপ` with `বল`; amber dashed motion arrows.
+- `FigHandWeight`: side-by-side `360x232` layout; Western digits; lightened `1 কেজি` block; equal `48px` force arrows.
+- `FigNailBowl`: thickened nail slightly; updated floating label to `ওজন = প্লবতা → ভাসে`.
+- `FigNewtonLaws`: Western digits; fixed `বেগ ধীরে বাড়ে` overlap; connected skaters' hands in 3rd law; amber dashed speed arrows.
+- `FigOilFloat`: side-by-side `360x220` layout (removed `420px` tall stack) for crisp mobile sizing.
+- `FigPushDown`: lengthened `ঠেলা` arrows (`26/40/54px`) and balanced `প্লবতা` lengths (`28/48/68px`).
+- `FigRoughSurfaces`: converted `442px` stack to 2 tap stages (`360x220`); Western digits; lightened `10 কেজি` block; added reaction arrow.
+- `FigSaltWater`: widened bottles (`42→48px`) for `নুনজল` label; added left-bottle weight arrow.
+- `FigSpringBalance`: Western digits; lightened weight blocks; made weight arrow `1:2` proportional (`22/44px`); tightened viewBox.
+- `FigSpringTwoSides`: Western digits; equalized all 4 force arrows (`60px`); added `0`/`3 কেজি` dial labels and wall link.
+- `FigStaticKinetic`: Western digits; proportional pull (`26/52/78px`) vs friction (`56px` kinetic); labeled `গতিশীল ঘর্ষণ`.
+- `FigStrawFinger`: replaced `fig-flow` with static dashed line; moved `নিচ থেকে বায়ুর চাপ` and `জল পড়ে যাচ্ছে` clear of tube wall.
