@@ -38,7 +38,8 @@ Pathshala 8 turns each chapter into short lessons a child can read on a cheap ph
 - An **English** story with every line in English, how it sounds in Bengali letters, and its Bengali meaning.
 - The **chapter list**, where lessons unlock in order.
 
-Everything you see is drawn in code. There are no photos or scans from the textbook.
+The figures are drawn in code and the story scenes were painted for the app. Nothing is scanned or copied from the
+textbook's pictures.
 
 </td>
 </tr>
