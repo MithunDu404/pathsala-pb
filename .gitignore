@@ -7,3 +7,4 @@ authoring/**/*.png
 actual-books/
 .vercel
 .env*
+!.env.example

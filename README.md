@@ -9,6 +9,8 @@ check what the student wrote in their notebook.**
 
 [Live site](https://pathsala-bay.vercel.app) &nbsp;·&nbsp; [Try it](#try-it) &nbsp;·&nbsp; [How it works](#how-it-is-built) &nbsp;·&nbsp; [Run it locally](#run-it-locally)
 
+[![ci](https://github.com/MithunDu404/pathsala-pb/actions/workflows/ci.yml/badge.svg)](https://github.com/MithunDu404/pathsala-pb/actions/workflows/ci.yml)
+
 </div>
 
 ---
@@ -140,8 +142,9 @@ npm run dev        # http://localhost:5173, no login and no database needed
 npm run check      # content check, tests, type check, build
 ```
 
-Without keys, lessons work but answers cannot be graded. To grade, put `OPENROUTER_API_KEY` in `.env.local` or
-type a key in the app's Settings (local mode only). For the full setup with logins, see [`db/SETUP.md`](db/SETUP.md).
+Without keys, lessons work but answers cannot be graded. To grade, copy [`.env.example`](.env.example) to
+`.env.local` and set `OPENROUTER_API_KEY`, or type a key in the app's Settings (local mode only). For the full setup
+with logins, see [`db/SETUP.md`](db/SETUP.md).
 
 ```
 src/content/            lessons as YAML, one folder per chapter
@@ -154,6 +157,27 @@ docs/, authoring/       design notes, teaching rules, chapter plans and transcri
 ```
 
 `AGENTS.md` lists every command and the rules the code follows.
+
+## Testing
+
+`npm run check` runs on every push (the badge at the top): the content validator, 144 Vitest tests, the TypeScript
+check and a production build. The tests cover:
+
+- **Who may call what:** students reach only their own data, a mentor only their own students (another mentor's
+  student is a 404), and only the admin sees AI keys and other mentors. Account creation goes through the server's
+  own admin login, never a mentor's.
+- **The examiner:** prompts, strict reading of the model's reply, photo checks, the lesson gate, and answers the
+  mentor counts as right.
+- **The voice tutor:** cutting a streamed reply into sentences, what is spoken and what is hidden, and the question
+  helper that must never give the answer away.
+- **Sync:** merging progress from two devices, and what a child sees when something fails.
+
+The server tests run against an in-memory copy of the database and fake AI providers, so they need no keys.
+
+## About this repository
+
+This is a public copy of the app's code, made for sharing. Development happens in a private repository, whose history
+also holds the textbook scans, so that history is not included here.
 
 ## Textbook content
 
