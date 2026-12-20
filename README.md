@@ -47,6 +47,28 @@ textbook's pictures.
 </tr>
 </table>
 
+<table>
+<tr>
+<td>
+
+**The AI examiner and Didi, recorded live**
+
+- The student types an answer to "what does a force change when you ride a bicycle?" and covers three of the
+  four cases.
+- The **examiner** checks each key point. It says what was right and names the one case that is missing: turning
+  the handle.
+- The student taps **Ask Didi**. The tutor already knows the question, the answer and the examiner's words. She
+  explains what turning the handle changes and asks the student to write it in their own words.
+- The fixed answer goes back and **passes**, and question 1 gets its tick.
+
+This is the app making real AI calls, and the replies are not edited. The captions were added for the recording, and
+the wait while the examiner reads is sped up. [Video version (MP4)](docs/media/ai-demo.mp4).
+
+</td>
+<td width="40%" align="center"><img src="docs/media/ai-demo.gif" alt="Recording: a student answers a science question in Bengali, the AI examiner names the missing point, the student asks Didi the tutor, fixes the answer and passes" width="300"></td>
+</tr>
+</table>
+
 <p align="center">
   <img src="docs/media/screens.jpg" alt="Four phone screens: home, a science lesson, a maths worked example, an English story page" width="100%">
 </p>
