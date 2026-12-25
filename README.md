@@ -23,7 +23,7 @@ Pathshala 8 turns each chapter into short lessons a child can read on a cheap ph
 1. **Read.** Each page teaches one idea: a drawn figure, the cause in a few lines, an everyday example, the key point.
 2. **Write.** At the end of a lesson the student answers 2–5 questions on paper, photographs the page and sends it.
 3. **Get checked.** An AI examiner reads the handwriting, checks every key point and says what is missing, in simple
-   Bengali. The next lesson opens only when every answer passes.
+   Bengali. A lesson counts as passed only when every answer passes.
 4. **Ask.** Stuck? "Didi", the AI tutor, answers by voice or text. She explains the idea, but won't write the assignment answer for them.
 
 <table>
@@ -38,7 +38,7 @@ Pathshala 8 turns each chapter into short lessons a child can read on a cheap ph
   turning and getting squashed.
 - A **maths** page that counts floor tiles to reach *area = length × width*, then a worked example with one move per step.
 - An **English** story with every line in English, how it sounds in Bengali letters, and its Bengali meaning.
-- The **chapter list**, where lessons unlock in order.
+- The **chapter list**. Every lesson is open to read; a mentor can make a student go in order instead.
 
 The figures are drawn in code and the story scenes were painted for the app. Nothing is scanned or copied from the
 textbook's pictures.
@@ -83,7 +83,7 @@ the wait while the examiner reads is sped up. [Video version (MP4)](docs/media/a
 | Assignment questions | 195, each with a model answer and checkable key points |
 | Automated tests | 144 |
 
-More chapters are written the same way. A chapter starts from a typed transcript of the book pages, so no lesson
+These numbers are for this copy. The live site has 21 chapters and 231 lessons, written the same way. A chapter starts from a typed transcript of the book pages, so no lesson
 states a fact that is not in the textbook.
 
 <p align="center">
